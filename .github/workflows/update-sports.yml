@@ -26,7 +26,7 @@ jobs:
     timeout-minutes: 30
 
     steps:
-      - name: Checkout repository
+      - name: Checkout Sport API repository
         uses: actions/checkout@v4
         with:
           ref: ${{ github.ref }}
@@ -43,7 +43,7 @@ jobs:
       - name: Update sports playlist, sources and EPG
         run: python scripts/update.py
 
-      - name: Commit updated data files
+      - name: Commit updated data files to Sport API repository
         shell: bash
         run: |
           set -euo pipefail
@@ -51,15 +51,14 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          # Playlist tổng bị .gitignore loại trừ, nên cần git add -f.
+          # Playlist tổng và dữ liệu có thể bị .gitignore loại trừ.
           git add -f -- thethao.m3u epg.xml sources.json
 
-          # Cache Referer có thể không tồn tại ở một số bản cấu hình.
           if [[ -f referer_cache.json ]]; then
             git add -f -- referer_cache.json
           fi
 
-          # Thêm playlist riêng của từng nhà đài (thethao-<source>.m3u).
+          # Lưu playlist riêng của từng nhà đài nếu script tạo ra.
           shopt -s nullglob
           source_playlists=(thethao-*.m3u)
           if (( ${#source_playlists[@]} )); then
@@ -67,12 +66,62 @@ jobs:
           fi
 
           if git diff --cached --quiet; then
-            echo "Không có thay đổi dữ liệu để commit."
+            echo "Không có thay đổi dữ liệu trong repository Sport API."
+          else
+            git commit -m "chore: update sports playlists, sources and EPG"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Verify destination repository token
+        shell: bash
+        env:
+          M3U_DEST_TOKEN: ${{ secrets.M3U_DEST_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [[ -z "${M3U_DEST_TOKEN}" ]]; then
+            echo "ERROR: Chưa cấu hình GitHub Secret M3U_DEST_TOKEN."
+            echo "Hãy thêm token có quyền Contents: Read and write cho repository xiaomi308hd/hinh-nen."
+            exit 1
+          fi
+
+      - name: Checkout hinh-nen repository
+        uses: actions/checkout@v4
+        with:
+          repository: xiaomi308hd/hinh-nen
+          ref: main
+          token: ${{ secrets.M3U_DEST_TOKEN }}
+          path: hinh-nen
+          fetch-depth: 0
+
+      - name: Publish thethao.m3u to xiaomi308hd/hinh-nen
+        shell: bash
+        env:
+          M3U_DEST_TOKEN: ${{ secrets.M3U_DEST_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          SOURCE_FILE="${GITHUB_WORKSPACE}/thethao.m3u"
+          DEST_DIR="${GITHUB_WORKSPACE}/hinh-nen"
+          DEST_FILE="${DEST_DIR}/thethao.m3u"
+
+          if [[ ! -s "${SOURCE_FILE}" ]]; then
+            echo "ERROR: thethao.m3u không tồn tại hoặc đang rỗng; không xuất bản dữ liệu."
+            exit 1
+          fi
+
+          cp "${SOURCE_FILE}" "${DEST_FILE}"
+          cd "${DEST_DIR}"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -- thethao.m3u
+          if git diff --cached --quiet; then
+            echo "thethao.m3u trên xiaomi308hd/hinh-nen đã mới nhất; không cần commit."
             exit 0
           fi
 
-          git commit -m "chore: update sports playlists, sources and EPG"
-
-          # Đồng bộ với commit mới phát sinh trên remote trước khi push.
-          git pull --rebase origin "${GITHUB_REF_NAME}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          git commit -m "chore: update sports playlist"
+          git pull --rebase origin main
+          git push origin HEAD:main
