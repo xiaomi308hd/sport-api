@@ -163,3 +163,6 @@ URL nguồn công khai dành cho MHD Sports:
 ## Team-logo metadata for MHD Sports match cards
 
 Generated `#EXTINF` rows include `x-home-logo`, `x-away-logo`, `x-home-name`, `x-away-name`, and `x-league` when available from the normalized match data. These fields let MHD Sports render two separate team crests, team names, and the competition name without changing the broadcaster grouping or stream URL/header behavior.
+### Lương Sơn TV
+
+Nguồn Lương Sơn TV lấy lịch và các link phát từ endpoint `streams-range`, tự động phân trang theo khoảng ngày hôm trước đến ngày mai. Playlist riêng được xuất ra `thethao-luongson.m3u`. Link HLS được ưu tiên, sau đó mới dùng URL HLS gốc hoặc FLV; các luồng được gắn `Referer: https://luongson8.org/` để hỗ trợ máy chủ yêu cầu kiểm tra nguồn nhúng.
