@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:53:08.380038+00:00",
+  "updated_at": "2026-12-08T05:59:44.214773+00:00",
   "sources": [
     {
       "id": "chuoichientv",
@@ -2792,8 +2792,8 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 30,
-      "stream_count": 60,
+      "match_count": 42,
+      "stream_count": 84,
       "leagues": [
         {
           "name": "La Liga",
@@ -3196,6 +3196,19 @@
               "status": "Chưa bắt đầu",
               "score": "",
               "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6a8b8a6f4d3de1ad3e0d954a",
+              "title": "Al Ahli Jeddah vs Shabab Al Ahli",
+              "home": "Al Ahli Jeddah",
+              "away": "Shabab Al Ahli",
+              "home_logo": "https://images.keovip88.net/images/teams/al-ahli-sfc.png",
+              "away_logo": "https://images.keovip88.net/images/teams/shabab-al-ahli.png",
+              "time": "2026-12-09T01:15:00+07:00",
+              "time_label": "09/12 01:15",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
             }
           ]
         },
@@ -3257,6 +3270,155 @@
               "away_logo": "https://images.keovip88.net/images/teams/east-bengal.png",
               "time": "2026-12-08T23:00:00+07:00",
               "time_label": "08/12 23:00",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6a87960ee207814bf00bf3ae",
+              "title": "Arkadag FK vs Al-Jazira(UAE)",
+              "home": "Arkadag FK",
+              "away": "Al-Jazira(UAE)",
+              "home_logo": "https://images.keovip88.net/images/teams/arkadag-fk.png",
+              "away_logo": "https://images.keovip88.net/images/teams/al-jazirauae.png",
+              "time": "2026-12-09T20:45:00+07:00",
+              "time_label": "09/12 20:45",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6a8b8a724d3de1ad3e0d955d",
+              "title": "Gol Gohar FC vs Al-Muharraq",
+              "home": "Gol Gohar FC",
+              "away": "Al-Muharraq",
+              "home_logo": "https://images.keovip88.net/images/teams/gol-gohar-fc.png",
+              "away_logo": "https://images.keovip88.net/images/teams/al-muharraq.png",
+              "time": "2026-12-09T20:45:00+07:00",
+              "time_label": "09/12 20:45",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "C1",
+          "logo": "https://images.keovip88.net/images/league/uefa-champions-league.png",
+          "matches": [
+            {
+              "id": "mhd-match-6a94c4cd164566b7f70b4349",
+              "title": "Villarreal vs Sabah FK",
+              "home": "Villarreal",
+              "away": "Sabah FK",
+              "home_logo": "https://images.keovip88.net/images/teams/villarreal.png",
+              "away_logo": "https://images.keovip88.net/images/teams/sabah-fk-baku.png",
+              "time": "2026-12-09T00:45:00+07:00",
+              "time_label": "09/12 00:45",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6a94c4cd164566b7f70b434a",
+              "title": "Viking vs Feyenoord Rotterdam",
+              "home": "Viking",
+              "away": "Feyenoord Rotterdam",
+              "home_logo": "https://images.keovip88.net/images/teams/viking.png",
+              "away_logo": "https://images.keovip88.net/images/teams/feyenoord.png",
+              "time": "2026-12-09T00:45:00+07:00",
+              "time_label": "09/12 00:45",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6a94c4cd164566b7f70b434c",
+              "title": "Napoli vs Club Brugge",
+              "home": "Napoli",
+              "away": "Club Brugge",
+              "home_logo": "https://images.keovip88.net/images/teams/napoli.png",
+              "away_logo": "https://images.keovip88.net/images/teams/club-brugge.png",
+              "time": "2026-12-09T03:00:00+07:00",
+              "time_label": "09/12 03:00",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6a94c4cd164566b7f70b434b",
+              "title": "Manchester United vs RB Leipzig",
+              "home": "Manchester United",
+              "away": "RB Leipzig",
+              "home_logo": "https://images.keovip88.net/images/teams/manchester-united.png",
+              "away_logo": "https://images.keovip88.net/images/teams/rb-leipzig.png",
+              "time": "2026-12-09T03:00:00+07:00",
+              "time_label": "09/12 03:00",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6a94c4cd164566b7f70b434d",
+              "title": "Bayern Munich vs Slavia Praha",
+              "home": "Bayern Munich",
+              "away": "Slavia Praha",
+              "home_logo": "https://images.keovip88.net/images/teams/bayern-munchen.png",
+              "away_logo": "https://images.keovip88.net/images/teams/slavia-praha.png",
+              "time": "2026-12-09T03:00:00+07:00",
+              "time_label": "09/12 03:00",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6a92220607a55a68f709da8f",
+              "title": "Barcelona vs Manchester City",
+              "home": "Barcelona",
+              "away": "Manchester City",
+              "home_logo": "https://images.keovip88.net/images/teams/fc-barcelona.png",
+              "away_logo": "https://images.keovip88.net/images/teams/manchester-city.png",
+              "time": "2026-12-09T03:00:00+07:00",
+              "time_label": "09/12 03:00",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6a93737afccd5ecc44060e21",
+              "title": "Aston Villa vs Paris Saint Germain",
+              "home": "Aston Villa",
+              "away": "Paris Saint Germain",
+              "home_logo": "https://images.keovip88.net/images/teams/aston-villa.png",
+              "away_logo": "https://images.keovip88.net/images/teams/paris-saint-germain-psg.png",
+              "time": "2026-12-09T03:00:00+07:00",
+              "time_label": "09/12 03:00",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6a93737afccd5ecc44060e30",
+              "title": "AS Roma vs Sporting CP",
+              "home": "AS Roma",
+              "away": "Sporting CP",
+              "home_logo": "https://images.keovip88.net/images/teams/as-roma.png",
+              "away_logo": "https://images.keovip88.net/images/teams/sporting-cp.png",
+              "time": "2026-12-09T03:00:00+07:00",
+              "time_label": "09/12 03:00",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6a93737afccd5ecc44060e1f",
+              "title": "AEK Athens vs Galatasaray",
+              "home": "AEK Athens",
+              "away": "Galatasaray",
+              "home_logo": "https://images.keovip88.net/images/teams/aek-athens.png",
+              "away_logo": "https://images.keovip88.net/images/teams/galatasaray.png",
+              "time": "2026-12-09T03:00:00+07:00",
+              "time_label": "09/12 03:00",
               "status": "Chưa bắt đầu",
               "score": "",
               "stream_count": 2
@@ -3438,13 +3600,26 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 3,
-      "stream_count": 3,
+      "match_count": 4,
+      "stream_count": 4,
       "leagues": [
         {
           "name": "𝗚𝗶𝗮̉𝗶 𝗱𝗮̂́𝘂 𝗦𝗶𝗲̂𝘂 𝗕𝗶̣𝗽 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗧𝗩 𝘅 𝟵𝟵 𝗕𝗶𝗹𝗹𝗶𝗮𝗿𝗱",
           "logo": "",
           "matches": [
+            {
+              "id": "mhd-match-choangtv-11075",
+              "title": "Văn Sinh vs Bình Chuẩn",
+              "home": "Văn Sinh",
+              "away": "Bình Chuẩn",
+              "home_logo": "https://cdn-choangtv.com/img/logo/1796689857906_VÄn Sinh.jpg",
+              "away_logo": "https://cdn-choangtv.com/img/logo/1796689855333_BÃNH CHUáº¨N.jpg",
+              "time": "2026-12-08T13:00:00+07:00",
+              "time_label": "08/12 13:00",
+              "status": "live",
+              "score": "0-0",
+              "stream_count": 1
+            },
             {
               "id": "mhd-match-choangtv-11074",
               "title": "Tkon Siêu Bịp vs Phong Nam",
