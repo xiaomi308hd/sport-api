@@ -2,12 +2,14 @@ name: Update Sports M3U + XMLTV EPG
 
 on:
   workflow_dispatch:
+
   schedule:
-    # 160 phút = 2h40. 1440 phút/ngày chia hết cho 160 => 9 lần/ngày, khoảng cách luôn đúng 160 phút (giờ UTC)
-    - cron: "0 0,8,16 * * *"    # 00:00, 08:00, 16:00 UTC
-    - cron: "40 2,10,18 * * *"  # 02:40, 10:40, 18:40 UTC
-    - cron: "20 5,13,21 * * *"  # 05:20, 13:20, 21:20 UTC
+    # Chạy mỗi 2 giờ (UTC). Việt Nam là UTC+7.
+    - cron: "0 */2 * * *"
+
   push:
+    branches:
+      - main
     paths:
       - "config.json"
       - "scripts/**"
@@ -17,44 +19,68 @@ permissions:
   contents: write
 
 concurrency:
-  group: update-sports-playlist
+  group: update-mhd-sports
   cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 58
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           ref: ${{ github.ref }}
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: "pip"
 
       - name: Install dependencies
-        run: python -m pip install certifi
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install certifi
 
-      - name: Update playlist and EPG
+      - name: Update sports data
+        env:
+          PYTHONUNBUFFERED: "1"
+          LOG_LEVEL: "INFO"
         run: |
           python scripts/update.py
 
-      - name: Commit updated files to this repository
+      - name: Verify generated files
         run: |
+          test -s thethao.m3u
+          test -s epg.xml
+          test -s sources.json
+          echo "Playlist, EPG và sources.json đã được tạo."
+
+      - name: Commit and push updated data
+        run: |
+          set -e
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add -f thethao.m3u
-          [ ! -f epg.xml ] || git add -f epg.xml
-          [ ! -f referer_cache.json ] || git add -f referer_cache.json
+          # Đồng bộ nhánh trước khi tạo commit để giảm nguy cơ push bị từ chối.
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+
+          # Playlist tổng, playlist từng nguồn, EPG và trạng thái nguồn.
+          git add -f -- thethao.m3u epg.xml sources.json
+          git add -f -- thethao-*.m3u
+
+          # Cache Referer là tùy chọn.
+          if [ -f referer_cache.json ]; then
+            git add -f -- referer_cache.json
+          fi
 
           if git diff --cached --quiet; then
-            echo "Không có thay đổi để commit."
+            echo "Không có dữ liệu mới, bỏ qua commit."
           else
             git commit -m "chore: update sports playlist and EPG"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-            git push
+            git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
