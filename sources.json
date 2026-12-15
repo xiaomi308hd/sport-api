@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:15:49.994757+00:00",
+  "updated_at": "2026-12-15T04:43:04.632289+00:00",
   "sources": [
     {
       "id": "chuoichientv",
@@ -11,23 +11,132 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 11,
-      "stream_count": 99,
+      "match_count": 15,
+      "stream_count": 135,
       "leagues": [
         {
-          "name": "Indian Super League",
-          "logo": "https://media.chuoichientv.net/media/20251115_115705_cfea5ed5.png",
+          "name": "FA Cup",
+          "logo": "https://media.chuoichientv.net/media/20251115_115537_746251d9.png",
           "matches": [
             {
               "id": "",
-              "title": "Kerala Blasters vs Minerva Punjab",
-              "home": "Kerala Blasters",
-              "away": "Minerva Punjab",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134732_a038a95b.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134730_1dfa7d00.png",
-              "time": "2026-12-14T21:00:00+07:00",
-              "time_label": "14/12 21:00",
-              "status": "2h",
+              "title": "Udon Banjan United vs Phitsanulok",
+              "home": "Udon Banjan United",
+              "away": "Phitsanulok",
+              "home_logo": "https://media.api-sports.io/football/teams/27279.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132619_2cd0b5b2.png",
+              "time": "2026-12-15T15:00:00+07:00",
+              "time_label": "15/12 15:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Phetchaburi vs Khon Kaen United",
+              "home": "Phetchaburi",
+              "away": "Khon Kaen United",
+              "home_logo": "https://media.api-sports.io/football/teams/28521.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_131736_b7bb6a28.png",
+              "time": "2026-12-15T17:00:00+07:00",
+              "time_label": "15/12 17:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Chiangrai United vs Mahasarakham United",
+              "home": "Chiangrai United",
+              "away": "Mahasarakham United",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_131731_d975d9b1.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_131744_98ca82b9.png",
+              "time": "2026-12-15T19:00:00+07:00",
+              "time_label": "15/12 19:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            }
+          ]
+        },
+        {
+          "name": "A-League",
+          "logo": "https://media.chuoichientv.net/media/20251115_115449_831c0031.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Adelaide United vs Brisbane Roar",
+              "home": "Adelaide United",
+              "away": "Brisbane Roar",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_7beb7455.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130442_411732ef.png",
+              "time": "2026-12-15T15:30:00+07:00",
+              "time_label": "15/12 15:30",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            }
+          ]
+        },
+        {
+          "name": "Hạng Nhất Ả Rập",
+          "logo": "https://media.chuoichientv.net/media/20251115_112818_2f043d95.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Al Bukayriyah vs Jeddah Club",
+              "home": "Al Bukayriyah",
+              "away": "Jeddah Club",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134012_80dd0a9a.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134010_3974743e.png",
+              "time": "2026-12-15T19:20:00+07:00",
+              "time_label": "15/12 19:20",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Damac vs Al-Raed",
+              "home": "Damac",
+              "away": "Al-Raed",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134005_f85c2439.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134003_b597a05b.png",
+              "time": "2026-12-15T19:30:00+07:00",
+              "time_label": "15/12 19:30",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            }
+          ]
+        },
+        {
+          "name": "Saudi Pro League",
+          "logo": "https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Al-Hazm vs Al-Qadisiyah FC",
+              "home": "Al-Hazm",
+              "away": "Al-Qadisiyah FC",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134009_2a638385.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134002_4cd99b1a.png",
+              "time": "2026-12-15T21:50:00+07:00",
+              "time_label": "15/12 21:50",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Al-Ahli Jeddah vs Al-Ettifaq",
+              "home": "Al-Ahli Jeddah",
+              "away": "Al-Ettifaq",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133413_e6842fb5.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134002_0bf3cede.png",
+              "time": "2026-12-16T00:30:00+07:00",
+              "time_label": "16/12 00:30",
+              "status": "ns",
               "score": "",
               "stream_count": 9
             }
@@ -39,96 +148,26 @@
           "matches": [
             {
               "id": "",
-              "title": "Smouha SC vs Zamalek SC",
-              "home": "Smouha SC",
-              "away": "Zamalek SC",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130126_bb68da1f.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130125_c3717b5d.png",
-              "time": "2026-12-14T22:00:00+07:00",
-              "time_label": "14/12 22:00",
-              "status": "1h",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "",
-              "title": "Masr vs Petrojet",
-              "home": "Masr",
-              "away": "Petrojet",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130128_a8132095.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130126_76efc2e9.png",
-              "time": "2026-12-14T22:00:00+07:00",
-              "time_label": "14/12 22:00",
-              "status": "1h",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
-        {
-          "name": "Qatar Cup",
-          "logo": "https://media.chuoichientv.net/media/20251115_120116_c3ca2671.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "Al Sadd vs Al-Rayyan SC",
-              "home": "Al Sadd",
-              "away": "Al-Rayyan SC",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130843_c56f6979.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130843_fb02d191.png",
-              "time": "2026-12-14T23:00:00+07:00",
-              "time_label": "14/12 23:00",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
-        {
-          "name": "VĐQG Thổ Nhĩ Kì",
-          "logo": "https://media.chuoichientv.net/media/20251115_115429_91fc8840.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "Gazişehir Gaziantep vs Besiktas",
-              "home": "Gazişehir Gaziantep",
-              "away": "Besiktas",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125845_b0359f3e.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125841_74b065d0.png",
-              "time": "2026-12-15T00:00:00+07:00",
-              "time_label": "15/12 00:00",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
-        {
-          "name": "Serie A",
-          "logo": "https://media.chuoichientv.net/media/20251115_113434_59a0fece.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "Atalanta vs Genoa",
-              "home": "Atalanta",
-              "away": "Genoa",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125603_d3cec98d.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125601_0fe8ee77.png",
-              "time": "2026-12-15T00:30:00+07:00",
-              "time_label": "15/12 00:30",
+              "title": "El Gouna FC vs Abu Qair Semad",
+              "home": "El Gouna FC",
+              "away": "Abu Qair Semad",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130127_d5250566.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_141702_b93128f5.png",
+              "time": "2026-12-15T22:00:00+07:00",
+              "time_label": "15/12 22:00",
               "status": "ns",
               "score": "",
               "stream_count": 9
             },
             {
               "id": "",
-              "title": "Juventus vs Monza",
-              "home": "Juventus",
-              "away": "Monza",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125602_ea0cc895.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125607_c0e38448.png",
-              "time": "2026-12-15T02:45:00+07:00",
-              "time_label": "15/12 02:45",
+              "title": "Wadi Degla vs Ceramica Cleopatra",
+              "home": "Wadi Degla",
+              "away": "Ceramica Cleopatra",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_141659_628c1ec3.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130129_9aae3cbc.png",
+              "time": "2026-12-16T01:00:00+07:00",
+              "time_label": "16/12 01:00",
               "status": "ns",
               "score": "",
               "stream_count": 9
@@ -136,18 +175,44 @@
           ]
         },
         {
-          "name": "Ngoại Hạng Anh",
-          "logo": "https://media.chuoichientv.net/media/20251115_112438_ee162444.png",
+          "name": "Copa del Rey",
+          "logo": "https://media.chuoichientv.net/media/20251115_115714_ac7e3867.png",
           "matches": [
             {
               "id": "",
-              "title": "Hull City vs Tottenham",
-              "home": "Hull City",
-              "away": "Tottenham",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_a24442be.png",
-              "time": "2026-12-15T03:00:00+07:00",
-              "time_label": "15/12 03:00",
+              "title": "Zamora vs Real Betis",
+              "home": "Zamora",
+              "away": "Real Betis",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134959_9927d258.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125626_d7a3c828.png",
+              "time": "2026-12-16T01:00:00+07:00",
+              "time_label": "16/12 01:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Antequera vs Villarreal",
+              "home": "Antequera",
+              "away": "Villarreal",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_140025_c649cb54.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125623_b5012a41.png",
+              "time": "2026-12-16T03:00:00+07:00",
+              "time_label": "16/12 03:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Zaragoza vs Barcelona",
+              "home": "Zaragoza",
+              "away": "Barcelona",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133421_4d885b5f.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
+              "time": "2026-12-16T03:00:00+07:00",
+              "time_label": "16/12 03:00",
               "status": "ns",
               "score": "",
               "stream_count": 9
@@ -155,18 +220,18 @@
           ]
         },
         {
-          "name": "La Liga",
-          "logo": "https://media.chuoichientv.net/media/20251115_113435_320106f9.png",
+          "name": "Cúp Liên đoàn Anh",
+          "logo": "https://media.chuoichientv.net/media/20251115_115507_b8bf4969.png",
           "matches": [
             {
               "id": "",
-              "title": "Espanyol vs Celta Vigo",
-              "home": "Espanyol",
-              "away": "Celta Vigo",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125624_d0355588.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125624_eb9360f5.png",
-              "time": "2026-12-15T03:00:00+07:00",
-              "time_label": "15/12 03:00",
+              "title": "Manchester City vs Bradford",
+              "home": "Manchester City",
+              "away": "Bradford",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130905_89fbef97.png",
+              "time": "2026-12-16T03:00:00+07:00",
+              "time_label": "16/12 03:00",
               "status": "ns",
               "score": "",
               "stream_count": 9
@@ -174,37 +239,18 @@
           ]
         },
         {
-          "name": "VĐQG Bồ Đào Nha",
-          "logo": "https://media.chuoichientv.net/media/20251115_113434_bf202ae5.png",
+          "name": "Cúp Colombia",
+          "logo": "https://media.chuoichientv.net/media/20251115_115842_cfba228c.png",
           "matches": [
             {
               "id": "",
-              "title": "Benfica vs SC Braga",
-              "home": "Benfica",
-              "away": "SC Braga",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125615_d2992d75.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125616_ba3508c7.png",
-              "time": "2026-12-15T03:15:00+07:00",
-              "time_label": "15/12 03:15",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
-        {
-          "name": "Nữ Mexico",
-          "logo": "https://media.chuoichientv.net/media/20251115_120046_00fdc725.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "América W vs Pumas UNAM W",
-              "home": "América W",
-              "away": "Pumas UNAM W",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_143651_2226422e.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_143652_72f0bbb2.png",
-              "time": "2026-12-15T08:00:00+07:00",
-              "time_label": "15/12 08:00",
+              "title": "America de Cali vs Once Caldas",
+              "home": "America de Cali",
+              "away": "Once Caldas",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133535_5cc2515d.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133535_9251abf9.png",
+              "time": "2026-12-16T07:30:00+07:00",
+              "time_label": "16/12 07:30",
               "status": "ns",
               "score": "",
               "stream_count": 9
@@ -223,397 +269,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 45,
-      "stream_count": 90,
+      "match_count": 26,
+      "stream_count": 52,
       "leagues": [
-        {
-          "name": "Indian Super League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Kerala Blasters FC vs Minerva Punjab",
-              "home": "Kerala Blasters FC",
-              "away": "Minerva Punjab",
-              "home_logo": "https://img.cltvap.cc/football/team/b3aa22f8a2dec46b030d43c4df1b255a.png",
-              "away_logo": "https://img.cltvap.cc/football/team/4e120222885562430b61627e85374a80.png",
-              "time": "2026-12-14T21:00:00+07:00",
-              "time_label": "14/12 21:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Odisha FC vs SC Delhi",
-              "home": "Odisha FC",
-              "away": "SC Delhi",
-              "home_logo": "https://img.cltvap.cc/football/team/0a4ee95c786c21ca8d55cc3e01bae44f.png",
-              "away_logo": "https://img.cltvap.cc/football/team/361a7ca53936507117d9b3d5d9f018a5.png",
-              "time": "2026-12-16T21:00:00+07:00",
-              "time_label": "16/12 21:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Kuwaiti Premier League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Al Kuwait SC vs Al Fahaheel SC",
-              "home": "Al Kuwait SC",
-              "away": "Al Fahaheel SC",
-              "home_logo": "https://img.cltvap.cc/football/team/b292fe77f1c6c63d12782e565ea3e92f.png",
-              "away_logo": "https://img.cltvap.cc/football/team/807ed0a936bb4d9a8de9810fb66f8ccf.png",
-              "time": "2026-12-14T21:20:00+07:00",
-              "time_label": "14/12 21:20",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Egyptian Premier League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Smouha SC vs Zamalek SC",
-              "home": "Smouha SC",
-              "away": "Zamalek SC",
-              "home_logo": "https://img.cltvap.cc/football/team/2859c6dc44290631fe151b7d306dfde6.png",
-              "away_logo": "https://img.cltvap.cc/football/team/6ad4e821a96f050ba29f431fbf57801e.png",
-              "time": "2026-12-14T22:00:00+07:00",
-              "time_label": "14/12 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "ZED FC vs Petrojet",
-              "home": "ZED FC",
-              "away": "Petrojet",
-              "home_logo": "https://img.cltvap.cc/football/team/a08754ab96c283bacbf148154a50c7fc.png",
-              "away_logo": "https://img.cltvap.cc/football/team/f81f7bb9cf129a0f1c66880d7fba5d7b.png",
-              "time": "2026-12-14T22:00:00+07:00",
-              "time_label": "14/12 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "El Gounah vs Abou Qir Fertilizers SC",
-              "home": "El Gounah",
-              "away": "Abou Qir Fertilizers SC",
-              "home_logo": "https://img.cltvap.cc/football/team/35e665fa4086e183fda582249d625c2b.png",
-              "away_logo": "https://img.cltvap.cc/football/team/1250ea0fb6814e71bb08eb9996a01c99.png",
-              "time": "2026-12-15T22:00:00+07:00",
-              "time_label": "15/12 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Azerbaijan Premier League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "FC Neftci Baku vs İmişli FK",
-              "home": "FC Neftci Baku",
-              "away": "İmişli FK",
-              "home_logo": "https://img.cltvap.cc/football/team/2d9ea2234c3ada82b3d0355791c45669.png",
-              "away_logo": "https://img.cltvap.cc/football/team/22fa18548e3651bad37de2fb9fcad603.png",
-              "time": "2026-12-14T22:15:00+07:00",
-              "time_label": "14/12 22:15",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Bulgarian Cup",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Slavia Sofia vs CSKA Sofia",
-              "home": "Slavia Sofia",
-              "away": "CSKA Sofia",
-              "home_logo": "https://img.cltvap.cc/football/team/e087c9b939975c0cb726253fc3c3e418.png",
-              "away_logo": "https://img.cltvap.cc/football/team/3b19cae478679881554914e45d318742.png",
-              "time": "2026-12-14T23:00:00+07:00",
-              "time_label": "14/12 23:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Levski Sofia vs Ludogorets Razgrad",
-              "home": "Levski Sofia",
-              "away": "Ludogorets Razgrad",
-              "home_logo": "https://img.cltvap.cc/football/team/8dbd61602ca445f0b51ab75962031d4a.png",
-              "away_logo": "https://img.cltvap.cc/football/team/3cd0dc57966a8b1f8536dd0016179664.png",
-              "time": "2026-12-15T23:00:00+07:00",
-              "time_label": "15/12 23:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Turkish Super League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Gaziantep Futbol Kulübü vs Besiktas JK",
-              "home": "Gaziantep Futbol Kulübü",
-              "away": "Besiktas JK",
-              "home_logo": "https://img.cltvap.cc/football/team/1d590fbc66db477bb5cb14304cd00c84.png",
-              "away_logo": "https://img.cltvap.cc/football/team/12f2f63f8c3bda08b4a9f0a68ff1be85.png",
-              "time": "2026-12-15T00:00:00+07:00",
-              "time_label": "15/12 00:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Greek Super League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "AE Kifisias vs OFI Crete FC",
-              "home": "AE Kifisias",
-              "away": "OFI Crete FC",
-              "home_logo": "https://img.cltvap.cc/football/team/0bbce158fb187362aefb912cefc731c4.png",
-              "away_logo": "https://img.cltvap.cc/football/team/140cf7a2a4354a4a9f9ead6c9a4de6fa.png",
-              "time": "2026-12-15T00:00:00+07:00",
-              "time_label": "15/12 00:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Italian Serie A",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Atalanta vs Genoa",
-              "home": "Atalanta",
-              "away": "Genoa",
-              "home_logo": "https://img.cltvap.cc/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
-              "away_logo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
-              "time": "2026-12-15T00:30:00+07:00",
-              "time_label": "15/12 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Juventus vs Monza",
-              "home": "Juventus",
-              "away": "Monza",
-              "home_logo": "https://img.cltvap.cc/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png",
-              "away_logo": "https://img.cltvap.cc/football/team/4acf18ef058c463a85204bb7ea49dbc7.png",
-              "time": "2026-12-15T02:45:00+07:00",
-              "time_label": "15/12 02:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Romanian Super Liga",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "FC Otelul Galati vs Petrolul Ploiesti",
-              "home": "FC Otelul Galati",
-              "away": "Petrolul Ploiesti",
-              "home_logo": "https://img.cltvap.cc/football/team/92157b3833b66ce1be772afeb73fc0e1.png",
-              "away_logo": "https://img.cltvap.cc/football/team/a568766c6a9883fa021d0469ec813dc2.png",
-              "time": "2026-12-15T00:30:00+07:00",
-              "time_label": "15/12 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "PKO Bank Polski EKSTRAKLASA",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Piast Gliwice vs Zaglebie Lubin",
-              "home": "Piast Gliwice",
-              "away": "Zaglebie Lubin",
-              "home_logo": "https://img.cltvap.cc/football/team/66a25bb6cfc9a26807a1fa30fcb0caf5.png",
-              "away_logo": "https://img.cltvap.cc/football/team/9d70c0303c9942dc0be30cc7e1fe4673.png",
-              "time": "2026-12-15T01:00:00+07:00",
-              "time_label": "15/12 01:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Spanish Segunda Division",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Eldense vs Andorra CF",
-              "home": "Eldense",
-              "away": "Andorra CF",
-              "home_logo": "https://img.cltvap.cc/football/team/1d6e461df015562ab49d5b6af780d256.png",
-              "away_logo": "https://img.cltvap.cc/football/team/87b05db9f90fc41e0faa409474ada50c.png",
-              "time": "2026-12-15T02:30:00+07:00",
-              "time_label": "15/12 02:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "French Ligue 2",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Sochaux vs Montpellier Hérault SC",
-              "home": "Sochaux",
-              "away": "Montpellier Hérault SC",
-              "home_logo": "https://img.cltvap.cc/football/team/a1591aae4ee4d750684ee71c6c78a332.png",
-              "away_logo": "https://img.cltvap.cc/football/team/4b77ef88894a9e3f6be8544c4528c6c9.png",
-              "time": "2026-12-15T02:45:00+07:00",
-              "time_label": "15/12 02:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "English Premier League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Hull City vs Tottenham Hotspur",
-              "home": "Hull City",
-              "away": "Tottenham Hotspur",
-              "home_logo": "https://img.cltvap.cc/football/team/3ea224dc0d114b898a52b6bf2c525d29.png",
-              "away_logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
-              "time": "2026-12-15T03:00:00+07:00",
-              "time_label": "15/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Spanish La Liga",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "RCD Espanyol de Barcelona vs RC Celta",
-              "home": "RCD Espanyol de Barcelona",
-              "away": "RC Celta",
-              "home_logo": "https://img.cltvap.cc/football/team/4cafa9091c17436c940653e5d9982aed.png",
-              "away_logo": "https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png",
-              "time": "2026-12-15T03:00:00+07:00",
-              "time_label": "15/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Portuguese Primeria Liga",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Benfica vs Sporting Braga",
-              "home": "Benfica",
-              "away": "Sporting Braga",
-              "home_logo": "https://img.cltvap.cc/football/team/c7b9623315a04acbbb4666f4b6518845.png",
-              "away_logo": "https://img.cltvap.cc/football/team/1fe75f826dab40e6e89cbe961c7e9116.png",
-              "time": "2026-12-15T03:15:00+07:00",
-              "time_label": "15/12 03:15",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "CHI Liga de Primera",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Univ Catolica vs Everton CD",
-              "home": "Univ Catolica",
-              "away": "Everton CD",
-              "home_logo": "https://img.cltvap.cc/football/team/d2c51e33f6e7a7a3eed10d03fdb9ffb8.png",
-              "away_logo": "https://img.cltvap.cc/football/team/a15d3c8133c8468043cc3ba9ad2dd4e9.png",
-              "time": "2026-12-15T06:00:00+07:00",
-              "time_label": "15/12 06:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Mexico Liga MX Femenil",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Club America Women vs Unam Pumas Women",
-              "home": "Club America Women",
-              "away": "Unam Pumas Women",
-              "home_logo": "https://img.cltvap.cc/football/team/e9f797958c647b62a4fc004c20e48a05.png",
-              "away_logo": "https://img.cltvap.cc/football/team/920c76f9a745c87b6d43aaeb8483a960.png",
-              "time": "2026-12-15T08:00:00+07:00",
-              "time_label": "15/12 08:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
         {
           "name": "Australia A-League",
           "logo": "",
@@ -869,8 +527,8 @@
               "away": "Al Ettifaq",
               "home_logo": "https://img.cltvap.cc/football/team/a0a227a6100628d3213e1fc321acd4f2.png",
               "away_logo": "https://img.cltvap.cc/football/team/381dd852484f06350b771097612cf08e.png",
-              "time": "2026-12-16T00:30:00+07:00",
-              "time_label": "16/12 00:30",
+              "time": "2026-12-16T00:00:00+07:00",
+              "time_label": "16/12 00:00",
               "status": "scheduled",
               "score": "",
               "stream_count": 2
@@ -884,6 +542,44 @@
               "away_logo": "https://img.cltvap.cc/football/team/e5516d35314acec9169f33834a199842.png",
               "time": "2026-12-16T21:45:00+07:00",
               "time_label": "16/12 21:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Egyptian Premier League",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "El Gounah vs Abou Qir Fertilizers SC",
+              "home": "El Gounah",
+              "away": "Abou Qir Fertilizers SC",
+              "home_logo": "https://img.cltvap.cc/football/team/35e665fa4086e183fda582249d625c2b.png",
+              "away_logo": "https://img.cltvap.cc/football/team/1250ea0fb6814e71bb08eb9996a01c99.png",
+              "time": "2026-12-15T22:00:00+07:00",
+              "time_label": "15/12 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Bulgarian Cup",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Levski Sofia vs Ludogorets Razgrad",
+              "home": "Levski Sofia",
+              "away": "Ludogorets Razgrad",
+              "home_logo": "https://img.cltvap.cc/football/team/8dbd61602ca445f0b51ab75962031d4a.png",
+              "away_logo": "https://img.cltvap.cc/football/team/3cd0dc57966a8b1f8536dd0016179664.png",
+              "time": "2026-12-15T23:00:00+07:00",
+              "time_label": "15/12 23:00",
               "status": "scheduled",
               "score": "",
               "stream_count": 2
@@ -972,6 +668,25 @@
               "stream_count": 2
             }
           ]
+        },
+        {
+          "name": "Indian Super League",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Odisha FC vs SC Delhi",
+              "home": "Odisha FC",
+              "away": "SC Delhi",
+              "home_logo": "https://img.cltvap.cc/football/team/0a4ee95c786c21ca8d55cc3e01bae44f.png",
+              "away_logo": "https://img.cltvap.cc/football/team/361a7ca53936507117d9b3d5d9f018a5.png",
+              "time": "2026-12-16T21:00:00+07:00",
+              "time_label": "16/12 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
         }
       ]
     },
@@ -986,47 +701,47 @@
       "stale": false,
       "error": "",
       "match_count": 100,
-      "stream_count": 314,
+      "stream_count": 306,
       "leagues": [
         {
-          "name": "Vô địch bóng đá Ấn Độ",
-          "logo": "https://img.cltvap.cc/football/competition/05ea1c39d93c06d82aca0c3b95f8b49c.png!w80",
+          "name": "Hiệp hội Bóng rổ Quốc gia",
+          "logo": "https://img.cltvap.cc/basketball/competition/061f5ab5b1a975fc1004529ec3f11fca.png!w80",
           "matches": [
             {
-              "id": "mhd-match-o17pji46gzjiy7j",
-              "title": "Kerala Blasters vs Punjab",
-              "home": "Kerala Blasters",
-              "away": "Punjab",
-              "home_logo": "https://img.cltvap.cc/football/team/b3aa22f8a2dec46b030d43c4df1b255a.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/4e120222885562430b61627e85374a80.png!w80",
-              "time": "2026-12-14T21:00:00+07:00",
-              "time_label": "14/12 21:00",
+              "id": "mhd-match-8lk2ys6z4gvfz73",
+              "title": "Los Angeles Lakers vs New Orleans Pelicans",
+              "home": "Los Angeles Lakers",
+              "away": "New Orleans Pelicans",
+              "home_logo": "https://img.cltvap.cc/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80",
+              "away_logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
+              "time": "2026-12-15T10:00:00+07:00",
+              "time_label": "15/12 10:00",
               "status": "live",
               "score": "",
-              "stream_count": 4
+              "stream_count": 3
             },
             {
-              "id": "mhd-match-jr7owiyx9jpagq0",
-              "title": "Chennaiyin vs Inter Kashi",
-              "home": "Chennaiyin",
-              "away": "Inter Kashi",
-              "home_logo": "https://img.cltvap.cc/football/team/df0b08035001e18bf074031afaf69d29.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/ef47a299ed88735ebf75770b11597127.png!w80",
-              "time": "2026-12-16T18:30:00+07:00",
-              "time_label": "16/12 18:30",
+              "id": "mhd-match-63kvlsoprmvux7e",
+              "title": "Cleveland Cavaliers vs San Antonio Spurs",
+              "home": "Cleveland Cavaliers",
+              "away": "San Antonio Spurs",
+              "home_logo": "https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80",
+              "away_logo": "https://img.cltvap.cc/basketball/team/5305d1a7b721b5bef418041eff53ba82.png!w80",
+              "time": "2026-12-16T08:00:00+07:00",
+              "time_label": "16/12 08:00",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
             },
             {
-              "id": "mhd-match-9gklzi5l235hm7x",
-              "title": "Odisha vs Hyderabad",
-              "home": "Odisha",
-              "away": "Hyderabad",
-              "home_logo": "https://img.cltvap.cc/football/team/0a4ee95c786c21ca8d55cc3e01bae44f.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/361a7ca53936507117d9b3d5d9f018a5.png!w80",
-              "time": "2026-12-16T21:00:00+07:00",
-              "time_label": "16/12 21:00",
+              "id": "mhd-match-jek3psd4g61t9qo",
+              "title": "Portland Trail Blazers vs Denver Nuggets",
+              "home": "Portland Trail Blazers",
+              "away": "Denver Nuggets",
+              "home_logo": "https://img.cltvap.cc/basketball/team/4512175b1415f69816e816160093bcc0.png!w80",
+              "away_logo": "https://img.cltvap.cc/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80",
+              "time": "2026-12-16T11:00:00+07:00",
+              "time_label": "16/12 11:00",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
@@ -1034,31 +749,18 @@
           ]
         },
         {
-          "name": "Giải vô địch quốc gia Kuwait",
-          "logo": "https://img.cltvap.cc/football/competition/f23bcbfce2377bfc2019a10007e393a2.png!w80",
+          "name": "Giải Bóng Rổ Chuyên Nghiệp Nữ Úc",
+          "logo": "https://img.cltvap.cc/basketball/competition/adfacd9ff5bd3d2c98649d33a48acd92.png!w80",
           "matches": [
             {
-              "id": "mhd-match-zrkn6i1rde3iwql",
-              "title": "Al Kuwait vs Al-Fahaheel",
-              "home": "Al Kuwait",
-              "away": "Al-Fahaheel",
-              "home_logo": "https://img.cltvap.cc/football/team/b292fe77f1c6c63d12782e565ea3e92f.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/807ed0a936bb4d9a8de9810fb66f8ccf.png!w80",
-              "time": "2026-12-14T21:20:00+07:00",
-              "time_label": "14/12 21:20",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "mhd-match-jr7owiyx21pagq0",
-              "title": "Al Sahel vs Al Jahra",
-              "home": "Al Sahel",
-              "away": "Al Jahra",
-              "home_logo": "https://img.cltvap.cc/football/team/83a14d3578e012f160a41a96eac1dcc0.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/e186752c6355e2afd565fa0c4bc7a755.png!w80",
-              "time": "2026-12-14T23:35:00+07:00",
-              "time_label": "14/12 23:35",
+              "id": "mhd-match-l6kersmdl43ivq5",
+              "title": "UC Capitals W vs Sydney W",
+              "home": "UC Capitals W",
+              "away": "Sydney W",
+              "home_logo": "https://img.cltvap.cc/basketball/team/0bf8d00e9a4df141d819d0be02302d42.png!w80",
+              "away_logo": "https://img.cltvap.cc/basketball/team/47e10372ce2979b896bb30fae79dde8d.png!w80",
+              "time": "2026-12-15T15:00:00+07:00",
+              "time_label": "15/12 15:00",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
@@ -1066,96 +768,82 @@
           ]
         },
         {
-          "name": "Giải Ngoại hạng Ai Cập",
-          "logo": "https://img.cltvap.cc/football/competition/c840aa9f8b4c65b1441bb36459a40642.png!w80",
+          "name": "Giải vô địch quốc gia Úc",
+          "logo": "https://img.cltvap.cc/football/competition/76722a157176d354a952c671bb46cc7e.png!w80",
           "matches": [
             {
-              "id": "mhd-match-zrkn6i4x6g1uwql",
-              "title": "ZED FC vs CLB Petrojet",
-              "home": "ZED FC",
-              "away": "CLB Petrojet",
-              "home_logo": "https://img.cltvap.cc/football/team/a08754ab96c283bacbf148154a50c7fc.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/f81f7bb9cf129a0f1c66880d7fba5d7b.png!w80",
-              "time": "2026-12-14T22:00:00+07:00",
-              "time_label": "14/12 22:00",
-              "status": "live",
+              "id": "mhd-match-g6763i5zv53co7r",
+              "title": "CLB Adelaide United vs CLB Brisbane Roar",
+              "home": "CLB Adelaide United",
+              "away": "CLB Brisbane Roar",
+              "home_logo": "https://img.cltvap.cc/football/team/e5f515e5720cd281a1a53ce2950992b1.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/a6bdb997f37f85a411b14348fb35c2ee.png!w80",
+              "time": "2026-12-15T15:30:00+07:00",
+              "time_label": "15/12 15:30",
+              "status": "scheduled",
               "score": "",
-              "stream_count": 4
-            },
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải bóng rổ nam Hàn Quốc",
+          "logo": "https://img.cltvap.cc/basketball/competition/f841aa3bd3c2aeffca04f78bfaeecaf7.png!w80",
+          "matches": [
             {
-              "id": "mhd-match-xvkjoi84jy0t879",
-              "title": "Smouha vs Zamalek",
-              "home": "Smouha",
-              "away": "Zamalek",
-              "home_logo": "https://img.cltvap.cc/football/team/2859c6dc44290631fe151b7d306dfde6.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/6ad4e821a96f050ba29f431fbf57801e.png!w80",
-              "time": "2026-12-14T22:00:00+07:00",
-              "time_label": "14/12 22:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "mhd-match-m2q15izvlxzae76",
-              "title": "Pyramids vs NBE SC",
-              "home": "Pyramids",
-              "away": "NBE SC",
-              "home_logo": "https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/31f3149a6e207008059cd6bb40a4a423.png!w80",
-              "time": "2026-12-15T01:00:00+07:00",
-              "time_label": "15/12 01:00",
+              "id": "mhd-match-8lk2ys6zrl2tz73",
+              "title": "Seoul Knights vs Busan KTF Sonicboom",
+              "home": "Seoul Knights",
+              "away": "Busan KTF Sonicboom",
+              "home_logo": "https://img.cltvap.cc/basketball/team/2ff3c6a0bc1b8b688fb0b8fa15c34b0a.png!w80",
+              "away_logo": "https://img.cltvap.cc/basketball/team/624b1a84ff50919f44835640108bdd42.png!w80",
+              "time": "2026-12-15T17:00:00+07:00",
+              "time_label": "15/12 17:00",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
             },
             {
-              "id": "mhd-match-oj7x9ix5pjva47g",
-              "title": "Al Ahly vs Asyut Petroleum",
-              "home": "Al Ahly",
-              "away": "Asyut Petroleum",
-              "home_logo": "https://img.cltvap.cc/football/team/e40a14044c93d0e5e2f9d558aa1640fa.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/8ae657d992b70843447d0e50108cbf37.png!w80",
-              "time": "2026-12-15T01:00:00+07:00",
-              "time_label": "15/12 01:00",
+              "id": "mhd-match-vmqy6sn1vnjfgk9",
+              "title": "KCC Egis vs Anyang KGC",
+              "home": "KCC Egis",
+              "away": "Anyang KGC",
+              "home_logo": "https://img.cltvap.cc/basketball/team/0add24fc964de3ea25e83417aa301f81.png!w80",
+              "away_logo": "https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",
+              "time": "2026-12-16T17:00:00+07:00",
+              "time_label": "16/12 17:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải bóng đá hạng nhất Ấn Độ",
+          "logo": "https://img.cltvap.cc/football/competition/fd3a8019ad4593e751abe7c1fbaab83a.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-9gklzi50y6msm7x",
+              "title": "FC Chanmari vs Gokulam",
+              "home": "FC Chanmari",
+              "away": "Gokulam",
+              "home_logo": "https://img.cltvap.cc/football/team/205111004b08c5b99ee531ade038964e.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/de93947f56982669438acc9e0dfe8e76.png!w80",
+              "time": "2026-12-15T17:30:00+07:00",
+              "time_label": "15/12 17:30",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
             },
             {
-              "id": "mhd-match-vmqy9iv439ohgk9",
-              "title": "El Gouna vs CLB Abo Qair Semads",
-              "home": "El Gouna",
-              "away": "CLB Abo Qair Semads",
-              "home_logo": "https://img.cltvap.cc/football/team/35e665fa4086e183fda582249d625c2b.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/1250ea0fb6814e71bb08eb9996a01c99.png!w80",
-              "time": "2026-12-15T22:00:00+07:00",
-              "time_label": "15/12 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-o17pjioxgmmay7j",
-              "title": "CLB Olympic El Qanal vs Al Ittihad Alexandria",
-              "home": "CLB Olympic El Qanal",
-              "away": "Al Ittihad Alexandria",
-              "home_logo": "https://img.cltvap.cc/football/team/5001f3461f97fc8f251c2ccaa73d76bc.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/56484f26eac26f8e279ea2172c48632d.png!w80",
-              "time": "2026-12-16T01:00:00+07:00",
-              "time_label": "16/12 01:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-jr7owip0984hgq0",
-              "title": "CLB Wadi Degla vs Ceramica Cleopatra",
-              "home": "CLB Wadi Degla",
-              "away": "Ceramica Cleopatra",
-              "home_logo": "https://img.cltvap.cc/football/team/0b565bf79378453da0982dfcf95ccc98.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/8dee40fb1b26ee38a0d8e8a8333f89a8.png!w80",
-              "time": "2026-12-16T01:00:00+07:00",
-              "time_label": "16/12 01:00",
+              "id": "mhd-match-ndkz6i2z8n6uxq3",
+              "title": "Nagaland vs Sreenidi Deccan",
+              "home": "Nagaland",
+              "away": "Sreenidi Deccan",
+              "home_logo": "https://img.cltvap.cc/football/team/0d3bb2d6888675737416820204aa951f.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/ac0943dbb5e9a5b3efa8fe762e23330e.png!w80",
+              "time": "2026-12-15T20:00:00+07:00",
+              "time_label": "15/12 20:00",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
@@ -1166,19 +854,6 @@
           "name": "Giải bóng đá U23 Bồ Đào Nha",
           "logo": "https://img.cltvap.cc/football/competition/0b3d4c605b5a516dd91b09b6719e453e.png!w80",
           "matches": [
-            {
-              "id": "mhd-match-xvkjoi84n34c879",
-              "title": "Uniao Leiria U23 vs Braga U23",
-              "home": "Uniao Leiria U23",
-              "away": "Braga U23",
-              "home_logo": "https://img.cltvap.cc/football/team/0dcf33de2f32bb2d72fe50250c612c31.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/b6a144b441bfd3ff6d4179d4b04b9693.png!w80",
-              "time": "2026-12-14T22:00:00+07:00",
-              "time_label": "14/12 22:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            },
             {
               "id": "mhd-match-zrkn6i4x5rnfwql",
               "title": "Farense U23 vs Felgueiras U23",
@@ -1286,624 +961,6 @@
           ]
         },
         {
-          "name": "Giải Bóng đá Ngoại hạng Azerbaijan",
-          "logo": "https://img.cltvap.cc/football/competition/fef1f81febbe012e11f987726f8fef15.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-ezk96i32gjnt1kn",
-              "title": "FC Neftci Baku vs Mil-Mugan FK",
-              "home": "FC Neftci Baku",
-              "away": "Mil-Mugan FK",
-              "home_logo": "https://img.cltvap.cc/football/team/2d9ea2234c3ada82b3d0355791c45669.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/22fa18548e3651bad37de2fb9fcad603.png!w80",
-              "time": "2026-12-14T22:15:00+07:00",
-              "time_label": "14/12 22:15",
-              "status": "live",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Cúp Bulgaria",
-          "logo": "https://img.cltvap.cc/football/competition/8eaa58b38bd530dbd09409dd201bae3c.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-xvkjoi2mm9xi879",
-              "title": "Slavia Sofia vs CSKA Sofia",
-              "home": "Slavia Sofia",
-              "away": "CSKA Sofia",
-              "home_logo": "https://img.cltvap.cc/football/team/e087c9b939975c0cb726253fc3c3e418.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/3b19cae478679881554914e45d318742.png!w80",
-              "time": "2026-12-14T23:00:00+07:00",
-              "time_label": "14/12 23:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-m2q15i8ee25be76",
-              "title": "Levski vs Ludogorets Razgrad",
-              "home": "Levski",
-              "away": "Ludogorets Razgrad",
-              "home_logo": "https://img.cltvap.cc/football/team/fe56623a71d6056e9e1a93a6241e033f.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/3cd0dc57966a8b1f8536dd0016179664.png!w80",
-              "time": "2026-12-15T23:00:00+07:00",
-              "time_label": "15/12 23:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải Ngoại hạng Ukraina",
-          "logo": "https://img.cltvap.cc/football/competition/9422aa91b72373c4d69f6dcf477aceb2.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-jr7owip4py6agq0",
-              "title": "FC Karpaty Lviv vs Kryvbas",
-              "home": "FC Karpaty Lviv",
-              "away": "Kryvbas",
-              "home_logo": "https://img.cltvap.cc/football/team/62961bbc4f9d58add4d6f1658bbfe09c.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/7e6cbc5c2a1f5b507eab5ac95eee454b.png!w80",
-              "time": "2026-12-14T23:00:00+07:00",
-              "time_label": "14/12 23:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải Vô địch Bóng đá Hy Lạp",
-          "logo": "https://img.cltvap.cc/football/competition/37a57bd4441b06ee2f59c99f4a96fbf5.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-wv78xiv4pl5fokr",
-              "title": "Kifisias vs OFI Crete",
-              "home": "Kifisias",
-              "away": "OFI Crete",
-              "home_logo": "https://img.cltvap.cc/football/team/0bbce158fb187362aefb912cefc731c4.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/01d8746ddbb161bab93cb42dd8f1d1db.png!w80",
-              "time": "2026-12-15T00:00:00+07:00",
-              "time_label": "15/12 00:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải Bóng đá Vô địch Quốc gia Thổ Nhĩ Kỳ",
-          "logo": "https://img.cltvap.cc/football/competition/d09a3b1ab92ce378a5277b79a98dac59.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-o07dni595zdimkn",
-              "title": "CLB Belediye Vanspor vs Erokspor",
-              "home": "CLB Belediye Vanspor",
-              "away": "Erokspor",
-              "home_logo": "https://img.cltvap.cc/football/team/1775a3cc03d54d5cee9731d9df7c4e87.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/c4eafa3dcc19ce535ed62a0b3278476a.png!w80",
-              "time": "2026-12-15T00:00:00+07:00",
-              "time_label": "15/12 00:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải bóng đá Nữ Đức",
-          "logo": "https://img.cltvap.cc/football/competition/c56fab654754907a2937799af0d26d87.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-jr7owip90petgq0",
-              "title": "Bayer Leverkusen Nữ vs Koln Nữ",
-              "home": "Bayer Leverkusen Nữ",
-              "away": "Koln Nữ",
-              "home_logo": "https://img.cltvap.cc/football/team/a27b039192b7b72a31a1c3f9c93fe731.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/84e6861585c86b14524292db07d3a9e1.png!w80",
-              "time": "2026-12-15T00:00:00+07:00",
-              "time_label": "15/12 00:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải Ngoại hạng Thổ Nhĩ Kỳ",
-          "logo": "https://img.cltvap.cc/football/competition/88c3b85732ee112ba91f7868272d1aa1.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-ezk96i3969zb1kn",
-              "title": "Gaziantep Buyuksehir Belediyesi vs Besiktas JK",
-              "home": "Gaziantep Buyuksehir Belediyesi",
-              "away": "Besiktas JK",
-              "home_logo": "https://img.cltvap.cc/football/team/1d590fbc66db477bb5cb14304cd00c84.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/83ba0474d144e49f060789cfa904e226.png!w80",
-              "time": "2026-12-15T00:00:00+07:00",
-              "time_label": "15/12 00:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải bóng đá vô địch quốc gia Croatia",
-          "logo": "https://img.cltvap.cc/football/competition/b9bfe8624aff65b2eee29962961d457c.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-ndqmliwnj24trkv",
-              "title": "Lok. Zagreb vs Câu lạc bộ bóng đá Dinamo Zagreb",
-              "home": "Lok. Zagreb",
-              "away": "Câu lạc bộ bóng đá Dinamo Zagreb",
-              "home_logo": "https://img.cltvap.cc/football/team/3a628a345b4aefdab4111cf683ec36d6.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/b22d9b2c5fc8d98df9194a9c5d66ec83.png!w80",
-              "time": "2026-12-15T00:00:00+07:00",
-              "time_label": "15/12 00:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải bóng đá Serie A Italia",
-          "logo": "https://img.cltvap.cc/football/competition/6b38f4015a6b3309ad9462e6ce27ae99.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-ezk96i3rn4lt1kn",
-              "title": "Atalanta B.C. vs CLB Genoa",
-              "home": "Atalanta B.C.",
-              "away": "CLB Genoa",
-              "home_logo": "https://img.cltvap.cc/football/team/45c9647899b8bf2fb6f988c6c33b964c.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/51474fb68c7da46b9c20ebddccec7766.png!w80",
-              "time": "2026-12-15T00:30:00+07:00",
-              "time_label": "15/12 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-8lk2dirpgj2cz73",
-              "title": "Juventus F.C. vs A.C. Monza",
-              "home": "Juventus F.C.",
-              "away": "A.C. Monza",
-              "home_logo": "https://img.cltvap.cc/football/team/dc0e43b95c6676c54415bac168472aa4.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/18ccab720cfda6be0c39fef579c13c5a.png!w80",
-              "time": "2026-12-15T02:45:00+07:00",
-              "time_label": "15/12 02:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải Vô địch quốc gia Romania",
-          "logo": "https://img.cltvap.cc/football/competition/3888349404e5d5d09f977b30df0ee151.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-g6763i58r3obo7r",
-              "title": "Otelul vs Petrolul",
-              "home": "Otelul",
-              "away": "Petrolul",
-              "home_logo": "https://img.cltvap.cc/football/team/92157b3833b66ce1be772afeb73fc0e1.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/a568766c6a9883fa021d0469ec813dc2.png!w80",
-              "time": "2026-12-15T00:30:00+07:00",
-              "time_label": "15/12 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Cúp Bóng đá Đan Mạch",
-          "logo": "https://img.cltvap.cc/football/competition/6fdba8e8d9fdd6cdf1243a2113bc5850.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-zrkn6i1lr81iwql",
-              "title": "Nordsjaelland vs Lyngby",
-              "home": "Nordsjaelland",
-              "away": "Lyngby",
-              "home_logo": "https://img.cltvap.cc/football/team/d63099fdff083541d1ebef9beae90f63.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/9deba7b0f9ec5e04d2e3db91ae681d91.png!w80",
-              "time": "2026-12-15T01:00:00+07:00",
-              "time_label": "15/12 01:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải vô địch quốc gia Ba Lan",
-          "logo": "https://img.cltvap.cc/football/competition/889c19181d34b5f3c2369456d5cd94bc.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-j374oi0yx6lugqo",
-              "title": "CLB Piast Gliwice vs Zaglebie Lubin",
-              "home": "CLB Piast Gliwice",
-              "away": "Zaglebie Lubin",
-              "home_logo": "https://img.cltvap.cc/football/team/66a25bb6cfc9a26807a1fa30fcb0caf5.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/9d70c0303c9942dc0be30cc7e1fe4673.png!w80",
-              "time": "2026-12-15T01:00:00+07:00",
-              "time_label": "15/12 01:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải hạng nhất quốc gia Séc",
-          "logo": "https://img.cltvap.cc/football/competition/655a653b185409499428a52f7cbf2f45.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-g6763i5860nco7r",
-              "title": "Teplice vs Sparta",
-              "home": "Teplice",
-              "away": "Sparta",
-              "home_logo": "https://img.cltvap.cc/football/team/6465c97da88f0a0e10284f4a493aa896.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/5b8479ebddd13feeef3165a1393aad19.png!w80",
-              "time": "2026-12-15T01:00:00+07:00",
-              "time_label": "15/12 01:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải bóng đá Hạng nhì Tây Ban Nha",
-          "logo": "https://img.cltvap.cc/football/competition/e8d38514cbb040848b373ab571a0f11c.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-xvkjoi8pv0ji879",
-              "title": "Eldense vs Andorra",
-              "home": "Eldense",
-              "away": "Andorra",
-              "home_logo": "https://img.cltvap.cc/football/team/1d6e461df015562ab49d5b6af780d256.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/87b05db9f90fc41e0faa409474ada50c.png!w80",
-              "time": "2026-12-15T02:30:00+07:00",
-              "time_label": "15/12 02:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải Bóng đá hạng Hai Pháp",
-          "logo": "https://img.cltvap.cc/football/competition/79b7bbc74fab92edf125a270bfe07c19.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-ezk96i3rm43t1kn",
-              "title": "Sochaux vs Montpellier HSC",
-              "home": "Sochaux",
-              "away": "Montpellier HSC",
-              "home_logo": "https://img.cltvap.cc/football/team/a1591aae4ee4d750684ee71c6c78a332.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/4b77ef88894a9e3f6be8544c4528c6c9.png!w80",
-              "time": "2026-12-15T02:45:00+07:00",
-              "time_label": "15/12 02:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải bóng đá Ngoại hạng Anh",
-          "logo": "https://img.cltvap.cc/football/competition/https://oss-logo-hk.oss-accelerate.aliyuncs.com/admin/image/admin/5MlF58WMTJOmYkjkSjhtKQ.png",
-          "matches": [
-            {
-              "id": "mhd-match-wv78xivzr3dsokr",
-              "title": "CLB Hull City vs Câu lạc bộ Tottenham Hotspur",
-              "home": "CLB Hull City",
-              "away": "Câu lạc bộ Tottenham Hotspur",
-              "home_logo": "https://img.cltvap.cc/football/team/262691204102d2200797f0ac34efb316.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/8b22ab4041e666b996a2d96f20dea707.png!w80",
-              "time": "2026-12-15T03:00:00+07:00",
-              "time_label": "15/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
-        {
-          "name": "Giải Bóng đá Vô địch Quốc gia Tây Ban Nha",
-          "logo": "https://img.cltvap.cc/football/competition/1fbbb4be3b47d9465c5badecc3122e07.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-g6763i5846wuo7r",
-              "title": "CLB Espanyol vs Celta Vigo",
-              "home": "CLB Espanyol",
-              "away": "Celta Vigo",
-              "home_logo": "https://img.cltvap.cc/football/team/214049d4df11756a2eb21bbd8266e2a1.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/fd954d083ee85a6f1a3f2471dc756242.png!w80",
-              "time": "2026-12-15T03:00:00+07:00",
-              "time_label": "15/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha",
-          "logo": "https://img.cltvap.cc/football/competition/944fcefc160f78322ddcc68ec995040e.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-g6763i5j232fo7r",
-              "title": "Benfica vs Braga",
-              "home": "Benfica",
-              "away": "Braga",
-              "home_logo": "https://img.cltvap.cc/football/team/78360445c12fa3fdc8b489486fff4eb6.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/1fe75f826dab40e6e89cbe961c7e9116.png!w80",
-              "time": "2026-12-15T03:15:00+07:00",
-              "time_label": "15/12 03:15",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải vô địch quốc gia Chile",
-          "logo": "https://img.cltvap.cc/football/competition/fee37a97f3d0e08209e4846fcff45cba.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-l6kegirxmelbv75",
-              "title": "U. Catolica vs Everton",
-              "home": "U. Catolica",
-              "away": "Everton",
-              "home_logo": "https://img.cltvap.cc/football/team/d2c51e33f6e7a7a3eed10d03fdb9ffb8.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/a15d3c8133c8468043cc3ba9ad2dd4e9.png!w80",
-              "time": "2026-12-15T06:00:00+07:00",
-              "time_label": "15/12 06:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Hiệp hội Bóng rổ Quốc gia",
-          "logo": "https://img.cltvap.cc/basketball/competition/061f5ab5b1a975fc1004529ec3f11fca.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-jr7o9s3g1xetg70",
-              "title": "Orlando Magic vs Philadelphia 76ers",
-              "home": "Orlando Magic",
-              "away": "Philadelphia 76ers",
-              "home_logo": "https://img.cltvap.cc/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png!w80",
-              "time": "2026-12-15T07:00:00+07:00",
-              "time_label": "15/12 07:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-9gkl6s6xr0lcmkx",
-              "title": "Đội bóng rổ Boston Celtics vs Washington Wizards",
-              "home": "Đội bóng rổ Boston Celtics",
-              "away": "Washington Wizards",
-              "home_logo": "https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/ac18ecfecac3af349477383866cf8ef5.png!w80",
-              "time": "2026-12-15T07:30:00+07:00",
-              "time_label": "15/12 07:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-wv784sx4mpjsoqr",
-              "title": "Memphis Grizzlies vs Golden State Warriors",
-              "home": "Memphis Grizzlies",
-              "away": "Golden State Warriors",
-              "home_logo": "https://img.cltvap.cc/basketball/team/5150102b33043405b63b2e7c72759fa8.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80",
-              "time": "2026-12-15T08:00:00+07:00",
-              "time_label": "15/12 08:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-edq0esdrom0fekx",
-              "title": "Houston Rockets vs New York Knicks",
-              "home": "Houston Rockets",
-              "away": "New York Knicks",
-              "home_logo": "https://img.cltvap.cc/basketball/team/bcfe797437f18526ff4e62177021f638.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
-              "time": "2026-12-15T08:30:00+07:00",
-              "time_label": "15/12 08:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-6975lsnpz38ugk2",
-              "title": "Utah Jazz vs Minnesota Timberwolves",
-              "home": "Utah Jazz",
-              "away": "Minnesota Timberwolves",
-              "home_logo": "https://img.cltvap.cc/basketball/team/8c88df221129169246c5b8a82955fa34.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/38794d0ac418d8f2d03bd17a2623f3ed.png!w80",
-              "time": "2026-12-15T09:00:00+07:00",
-              "time_label": "15/12 09:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-8lk2ys6z4gvfz73",
-              "title": "Los Angeles Lakers vs New Orleans Pelicans",
-              "home": "Los Angeles Lakers",
-              "away": "New Orleans Pelicans",
-              "home_logo": "https://img.cltvap.cc/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
-              "time": "2026-12-15T10:00:00+07:00",
-              "time_label": "15/12 10:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-63kvlsoprmvux7e",
-              "title": "Cleveland Cavaliers vs San Antonio Spurs",
-              "home": "Cleveland Cavaliers",
-              "away": "San Antonio Spurs",
-              "home_logo": "https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/5305d1a7b721b5bef418041eff53ba82.png!w80",
-              "time": "2026-12-16T08:00:00+07:00",
-              "time_label": "16/12 08:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-jek3psd4g61t9qo",
-              "title": "Portland Trail Blazers vs Denver Nuggets",
-              "home": "Portland Trail Blazers",
-              "away": "Denver Nuggets",
-              "home_logo": "https://img.cltvap.cc/basketball/team/4512175b1415f69816e816160093bcc0.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/403a12aa187f47045c18d137cd8103dc.png!w80",
-              "time": "2026-12-16T11:00:00+07:00",
-              "time_label": "16/12 11:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải bóng đá nữ cao cấp Mexico",
-          "logo": "https://img.cltvap.cc/football/competition/a6350b03022c4e5344c808657c3282bb.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-o07dnindrpvamkn",
-              "title": "Club America Nữ vs U.N.A.M.- Pumas Nữ",
-              "home": "Club America Nữ",
-              "away": "U.N.A.M.- Pumas Nữ",
-              "home_logo": "https://img.cltvap.cc/football/team/988d4c293006d45d1f453c9ee2884022.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/920c76f9a745c87b6d43aaeb8483a960.png!w80",
-              "time": "2026-12-15T08:00:00+07:00",
-              "time_label": "15/12 08:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải Bóng Rổ Chuyên Nghiệp Nữ Úc",
-          "logo": "https://img.cltvap.cc/basketball/competition/adfacd9ff5bd3d2c98649d33a48acd92.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-l6kersmdl43ivq5",
-              "title": "UC Capitals Women vs Đại học Sydney Nữ",
-              "home": "UC Capitals Women",
-              "away": "Đại học Sydney Nữ",
-              "home_logo": "https://img.cltvap.cc/basketball/team/0bf8d00e9a4df141d819d0be02302d42.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/47e10372ce2979b896bb30fae79dde8d.png!w80",
-              "time": "2026-12-15T15:00:00+07:00",
-              "time_label": "15/12 15:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải vô địch quốc gia Úc",
-          "logo": "https://img.cltvap.cc/football/competition/76722a157176d354a952c671bb46cc7e.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-g6763i5zv53co7r",
-              "title": "CLB Adelaide United vs CLB Brisbane Roar",
-              "home": "CLB Adelaide United",
-              "away": "CLB Brisbane Roar",
-              "home_logo": "https://img.cltvap.cc/football/team/e5f515e5720cd281a1a53ce2950992b1.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/a6bdb997f37f85a411b14348fb35c2ee.png!w80",
-              "time": "2026-12-15T15:30:00+07:00",
-              "time_label": "15/12 15:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải bóng rổ nam Hàn Quốc",
-          "logo": "https://img.cltvap.cc/basketball/competition/f841aa3bd3c2aeffca04f78bfaeecaf7.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-8lk2ys6zrl2tz73",
-              "title": "Seoul Knights vs Busan KTF Sonicboom",
-              "home": "Seoul Knights",
-              "away": "Busan KTF Sonicboom",
-              "home_logo": "https://img.cltvap.cc/basketball/team/2ff3c6a0bc1b8b688fb0b8fa15c34b0a.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/624b1a84ff50919f44835640108bdd42.png!w80",
-              "time": "2026-12-15T17:00:00+07:00",
-              "time_label": "15/12 17:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-vmqy6sn1vnjfgk9",
-              "title": "KCC Egis vs Anyang KGC",
-              "home": "KCC Egis",
-              "away": "Anyang KGC",
-              "home_logo": "https://img.cltvap.cc/basketball/team/0add24fc964de3ea25e83417aa301f81.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",
-              "time": "2026-12-16T17:00:00+07:00",
-              "time_label": "16/12 17:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải bóng đá hạng nhất Ấn Độ",
-          "logo": "https://img.cltvap.cc/football/competition/fd3a8019ad4593e751abe7c1fbaab83a.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-9gklzi50y6msm7x",
-              "title": "FC Chanmari vs Gokulam",
-              "home": "FC Chanmari",
-              "away": "Gokulam",
-              "home_logo": "https://img.cltvap.cc/football/team/205111004b08c5b99ee531ade038964e.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/de93947f56982669438acc9e0dfe8e76.png!w80",
-              "time": "2026-12-15T17:30:00+07:00",
-              "time_label": "15/12 17:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-ndkz6i2z8n6uxq3",
-              "title": "Nagaland vs Sreenidi Deccan",
-              "home": "Nagaland",
-              "away": "Sreenidi Deccan",
-              "home_logo": "https://img.cltvap.cc/football/team/0d3bb2d6888675737416820204aa951f.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/ac0943dbb5e9a5b3efa8fe762e23330e.png!w80",
-              "time": "2026-12-15T20:00:00+07:00",
-              "time_label": "15/12 20:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
           "name": "Giải vô địch trẻ 1 Ý",
           "logo": "https://img.cltvap.cc/football/competition/b0ee786578f1e9c7c648c9536197b452.png!w80",
           "matches": [
@@ -1955,6 +1012,71 @@
               "away_logo": "https://img.cltvap.cc/football/team/6ddaee2ef625140617089308645a29eb.png!w80",
               "time": "2026-12-16T20:00:00+07:00",
               "time_label": "16/12 20:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-ndkz6i30d6xcxq3",
+              "title": "CLB trẻ Atalanta vs Juventus U19",
+              "home": "CLB trẻ Atalanta",
+              "away": "Juventus U19",
+              "home_logo": "https://img.cltvap.cc/football/team/89b05358a5e89a4c2e355014f39347ac.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/df779a10612c24a6fcd4885ba3767f7e.png!w80",
+              "time": "2026-12-16T22:00:00+07:00",
+              "time_label": "16/12 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-jr7owip4omjcgq0",
+              "title": "AC Milan U19 vs Parma U19",
+              "home": "AC Milan U19",
+              "away": "Parma U19",
+              "home_logo": "https://img.cltvap.cc/football/team/f5ba4b2e365f97788217773698d9ac75.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/bc7b022f17fc8c1ada066d3370f5aecb.png!w80",
+              "time": "2026-12-17T00:00:00+07:00",
+              "time_label": "17/12 00:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-wv78xivrye3fokr",
+              "title": "Fiorentina U19 vs Bologna U19",
+              "home": "Fiorentina U19",
+              "away": "Bologna U19",
+              "home_logo": "https://img.cltvap.cc/football/team/bf14f28a61e7603d6c49f992906da4e1.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/3382469846f4403e21bd1150b2623a0e.png!w80",
+              "time": "2026-12-17T00:00:00+07:00",
+              "time_label": "17/12 00:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-8lk2dirldy6fz73",
+              "title": "Torino U19 vs Thanh niên Lazio",
+              "home": "Torino U19",
+              "away": "Thanh niên Lazio",
+              "home_logo": "https://img.cltvap.cc/football/team/9e8bf3759f711459b127ba5e47736ae2.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/325ada043edc25d44d3e82c6b20088dd.png!w80",
+              "time": "2026-12-17T18:00:00+07:00",
+              "time_label": "17/12 18:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-9gklzi1djpoum7x",
+              "title": "AS Roma U19 vs Bạch tạngLeffe Youth",
+              "home": "AS Roma U19",
+              "away": "Bạch tạngLeffe Youth",
+              "home_logo": "https://img.cltvap.cc/football/team/261520ec471d97c80855e6fb3eb03aea.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/63186f06af72c7ae6d53baff9cbfe9c8.png!w80",
+              "time": "2026-12-17T18:00:00+07:00",
+              "time_label": "17/12 18:00",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
@@ -2145,6 +1267,19 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "mhd-match-jr7owipg088cgq0",
+              "title": "Al Wehda vs Al Ula FC",
+              "home": "Al Wehda",
+              "away": "Al Ula FC",
+              "home_logo": "https://img.cltvap.cc/football/team/b510505e58cd138df949e152ab1c85f4.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/549d4646fcb8ca785a05d18da7a1c9b7.png!w80",
+              "time": "2026-12-16T22:15:00+07:00",
+              "time_label": "16/12 22:15",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
             }
           ]
         },
@@ -2187,6 +1322,135 @@
               "away_logo": "https://img.cltvap.cc/football/team/068aa9b10aa4d47ab3a8fdbe8b716518.png!w80",
               "time": "2026-12-16T21:30:00+07:00",
               "time_label": "16/12 21:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-l6kegi82n86iv75",
+              "title": "Al-Shabab vs NEOM Sports Club",
+              "home": "Al-Shabab",
+              "away": "NEOM Sports Club",
+              "home_logo": "https://img.cltvap.cc/football/team/b16d1e3b04364c5cd64203d8b4ef76e2.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/e5516d35314acec9169f33834a199842.png!w80",
+              "time": "2026-12-16T21:45:00+07:00",
+              "time_label": "16/12 21:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-vrqwni4d54ei4qn",
+              "title": "CLB Al Fayha vs Al-Nassr",
+              "home": "CLB Al Fayha",
+              "away": "Al-Nassr",
+              "home_logo": "https://img.cltvap.cc/football/team/2b0b85fcec97994a4758002512957d7a.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png!w80",
+              "time": "2026-12-17T00:30:00+07:00",
+              "time_label": "17/12 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải Ngoại hạng Ai Cập",
+          "logo": "https://img.cltvap.cc/football/competition/c840aa9f8b4c65b1441bb36459a40642.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-vmqy9iv439ohgk9",
+              "title": "El Gouna vs CLB Abo Qair Semads",
+              "home": "El Gouna",
+              "away": "CLB Abo Qair Semads",
+              "home_logo": "https://img.cltvap.cc/football/team/35e665fa4086e183fda582249d625c2b.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/1250ea0fb6814e71bb08eb9996a01c99.png!w80",
+              "time": "2026-12-15T22:00:00+07:00",
+              "time_label": "15/12 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-o17pjioxgmmay7j",
+              "title": "CLB Olympic El Qanal vs Al Ittihad Alexandria",
+              "home": "CLB Olympic El Qanal",
+              "away": "Al Ittihad Alexandria",
+              "home_logo": "https://img.cltvap.cc/football/team/5001f3461f97fc8f251c2ccaa73d76bc.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/56484f26eac26f8e279ea2172c48632d.png!w80",
+              "time": "2026-12-16T01:00:00+07:00",
+              "time_label": "16/12 01:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-jr7owip0984hgq0",
+              "title": "CLB Wadi Degla vs Ceramica Cleopatra",
+              "home": "CLB Wadi Degla",
+              "away": "Ceramica Cleopatra",
+              "home_logo": "https://img.cltvap.cc/football/team/0b565bf79378453da0982dfcf95ccc98.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/8dee40fb1b26ee38a0d8e8a8333f89a8.png!w80",
+              "time": "2026-12-16T01:00:00+07:00",
+              "time_label": "16/12 01:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-9gklzi182e2fm7x",
+              "title": "Arab Contractors vs FC tương lai",
+              "home": "Arab Contractors",
+              "away": "FC tương lai",
+              "home_logo": "https://img.cltvap.cc/football/team/d2ba8945533ebbda0bcccf6cf21a4bd4.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/53f4bc55c48cd39be78fa4fa69645f31.png!w80",
+              "time": "2026-12-16T22:00:00+07:00",
+              "time_label": "16/12 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-ndkz6i3w4ypcxq3",
+              "title": "El Masry vs Ghazl El Mahallah",
+              "home": "El Masry",
+              "away": "Ghazl El Mahallah",
+              "home_logo": "https://img.cltvap.cc/football/team/1e724366f6bee2eb1e7dd707a3f7f671.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/dc6da5d579f4ffcc2574f14a19ce7a98.png!w80",
+              "time": "2026-12-17T01:00:00+07:00",
+              "time_label": "17/12 01:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-527r3i4g2xgs47e",
+              "title": "Enppi vs El Gaish",
+              "home": "Enppi",
+              "away": "El Gaish",
+              "home_logo": "https://img.cltvap.cc/football/team/1bd9415259f9b04af4c6164660af9a48.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/bacc15441ed99eaad038d4ceb86751d6.png!w80",
+              "time": "2026-12-17T01:00:00+07:00",
+              "time_label": "17/12 01:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Cúp Bulgaria",
+          "logo": "https://img.cltvap.cc/football/competition/8eaa58b38bd530dbd09409dd201bae3c.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-m2q15i8ee25be76",
+              "title": "Levski vs Ludogorets Razgrad",
+              "home": "Levski",
+              "away": "Ludogorets Razgrad",
+              "home_logo": "https://img.cltvap.cc/football/team/fe56623a71d6056e9e1a93a6241e033f.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/3cd0dc57966a8b1f8536dd0016179664.png!w80",
+              "time": "2026-12-15T23:00:00+07:00",
+              "time_label": "15/12 23:00",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
@@ -2280,6 +1544,97 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "mhd-match-oj7x9imw9l2a47g",
+              "title": "Castellon vs CLB Albacete",
+              "home": "Castellon",
+              "away": "CLB Albacete",
+              "home_logo": "https://img.cltvap.cc/football/team/ff7fc9b2fbb5adb548b62c8a1d342d16.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/a2f731e9147f64082f22b9a561425308.png!w80",
+              "time": "2026-12-17T01:00:00+07:00",
+              "time_label": "17/12 01:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-xvkjoi2mlp8f879",
+              "title": "CLB Girona vs Alaves",
+              "home": "CLB Girona",
+              "away": "Alaves",
+              "home_logo": "https://img.cltvap.cc/football/team/006ce259b33ef72dd5570cfa8dc39f38.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/fffbebaa7a0c3c2db7e8d637a3de1811.png!w80",
+              "time": "2026-12-17T01:00:00+07:00",
+              "time_label": "17/12 01:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-ndkz6i28xywuxq3",
+              "title": "Reus FC Reddis vs Real Sociedad",
+              "home": "Reus FC Reddis",
+              "away": "Real Sociedad",
+              "home_logo": "https://img.cltvap.cc/football/team/9cbf9acbfe6fea03015207e2b5d97a84.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/579db6e95905545973035e6eab8df2cd.png!w80",
+              "time": "2026-12-17T01:00:00+07:00",
+              "time_label": "17/12 01:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-9gklzi5ynexhm7x",
+              "title": "Arosa SC vs Atlético Madrid",
+              "home": "Arosa SC",
+              "away": "Atlético Madrid",
+              "home_logo": "https://img.cltvap.cc/football/team/99c6d02ae9b1b187e31da97826d74660.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/390977b0421bce136c562057ea171ecf.png!w80",
+              "time": "2026-12-17T03:00:00+07:00",
+              "time_label": "17/12 03:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-69759iryj4yhgk2",
+              "title": "Rayo Majadahonda vs Osasuna",
+              "home": "Rayo Majadahonda",
+              "away": "Osasuna",
+              "home_logo": "https://img.cltvap.cc/football/team/98d4aee27f0e1cbb21f11a3dee3a6c2d.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/c2050b940076df70b2ad0a6103c50df4.png!w80",
+              "time": "2026-12-17T03:00:00+07:00",
+              "time_label": "17/12 03:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-edq09i2pgzxceqx",
+              "title": "Luqa St. Andrew's vs Valencia CF",
+              "home": "Luqa St. Andrew's",
+              "away": "Valencia CF",
+              "home_logo": "https://img.cltvap.cc/football/team/99b1eb3a482066667ca2a108310c8a07.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/3b54543c1a584e2e9948d655142996d3.png!w80",
+              "time": "2026-12-17T03:00:00+07:00",
+              "time_label": "17/12 03:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-34kgmigyx62beko",
+              "title": "CLB Mirandes vs Dep. La Coruna",
+              "home": "CLB Mirandes",
+              "away": "Dep. La Coruna",
+              "home_logo": "https://img.cltvap.cc/football/team/1b64e442df24728c214ea6e741a6d0bc.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80",
+              "time": "2026-12-17T03:00:00+07:00",
+              "time_label": "17/12 03:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
             }
           ]
         },
@@ -2299,6 +1654,32 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "mhd-match-zrkn6i1m261fwql",
+              "title": "Crystal Palace vs Sunderland",
+              "home": "Crystal Palace",
+              "away": "Sunderland",
+              "home_logo": "https://img.cltvap.cc/football/team/42396d18444156e640c37476c2b41b93.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/957bdc50c307e2a9b526b34b3792da1a.png!w80",
+              "time": "2026-12-17T02:30:00+07:00",
+              "time_label": "17/12 02:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-oj7x9imr8pvb47g",
+              "title": "Liverpool vs Câu lạc bộ bóng đá Bournemouth",
+              "home": "Liverpool",
+              "away": "Câu lạc bộ bóng đá Bournemouth",
+              "home_logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/240b30d333c97d293752ab7afd77ccd6.png!w80",
+              "time": "2026-12-17T03:00:00+07:00",
+              "time_label": "17/12 03:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 6
             }
           ]
         },
@@ -2375,6 +1756,19 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "mhd-match-edq09il3jgyfeqx",
+              "title": "Dewa United FC vs Adhyaksa FC Banten",
+              "home": "Dewa United FC",
+              "away": "Adhyaksa FC Banten",
+              "home_logo": "https://img.cltvap.cc/football/team/76db1148a0e8a7c8e98ab05814cab691.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/c8fc1bb845b85502f27270af01647337.png!w80",
+              "time": "2026-12-17T19:00:00+07:00",
+              "time_label": "17/12 19:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
             }
           ]
         },
@@ -2439,6 +1833,19 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "mhd-match-ndkz6i35wo2ixq3",
+              "title": "Gabriel FC vs Mingachevir",
+              "home": "Gabriel FC",
+              "away": "Mingachevir",
+              "home_logo": "https://img.cltvap.cc/football/team/e7fcb477b12cf7fa73ebaa19d43cad23.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/f6cdc0f1e80f650662078b0c273a6a7e.png!w80",
+              "time": "2026-12-16T22:00:00+07:00",
+              "time_label": "16/12 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
             }
           ]
         },
@@ -2490,6 +1897,32 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "mhd-match-69759ig20e8cgk2",
+              "title": "Hồng Lĩnh Hà Tĩnh vs Phu Dong Ninh Binh",
+              "home": "Hồng Lĩnh Hà Tĩnh",
+              "away": "Phu Dong Ninh Binh",
+              "home_logo": "https://img.cltvap.cc/football/team/83dd94c5ca68e8f9a3980f036afcb511.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/5452226660be0829fdb40967dd4b0b77.png!w80",
+              "time": "2026-12-17T18:00:00+07:00",
+              "time_label": "17/12 18:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-8lk2direypvcz73",
+              "title": "Cong An Ha Noi FC vs CLB XM Hai Phong",
+              "home": "Cong An Ha Noi FC",
+              "away": "CLB XM Hai Phong",
+              "home_logo": "https://img.cltvap.cc/football/team/f3dde7370cf875e4e657b4331b1b4a31.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/fed18f35e0d187fb4c812f24a97c3e6a.png!w80",
+              "time": "2026-12-17T19:15:00+07:00",
+              "time_label": "17/12 19:15",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
             }
           ]
         },
@@ -2535,6 +1968,64 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "mhd-match-ndqmli94oxoarkv",
+              "title": "Sơn Vương vs Port FC",
+              "home": "Sơn Vương",
+              "away": "Port FC",
+              "home_logo": "https://img.cltvap.cc/football/team/81591ca25d2179a9877ec9c24bbe59e3.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/fb00f7ae0bf4530e86baf7bec110f69f.png!w80",
+              "time": "2026-12-17T18:30:00+07:00",
+              "time_label": "17/12 18:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-jr7owip8e59tgq0",
+              "title": "CLB Persib Bandung vs CLB Johor Darul Takzim",
+              "home": "CLB Persib Bandung",
+              "away": "CLB Johor Darul Takzim",
+              "home_logo": "https://img.cltvap.cc/football/team/b2004093bf25a5a8d1768970d6e49d71.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/3ab85cf20a3ed001a60a9fcd8ec09afe.png!w80",
+              "time": "2026-12-17T19:00:00+07:00",
+              "time_label": "17/12 19:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Vô địch bóng đá Ấn Độ",
+          "logo": "https://img.cltvap.cc/football/competition/05ea1c39d93c06d82aca0c3b95f8b49c.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-jr7owiyx9jpagq0",
+              "title": "Chennaiyin vs Inter Kashi",
+              "home": "Chennaiyin",
+              "away": "Inter Kashi",
+              "home_logo": "https://img.cltvap.cc/football/team/df0b08035001e18bf074031afaf69d29.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/ef47a299ed88735ebf75770b11597127.png!w80",
+              "time": "2026-12-16T18:30:00+07:00",
+              "time_label": "16/12 18:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-9gklzi5l235hm7x",
+              "title": "Odisha vs Hyderabad",
+              "home": "Odisha",
+              "away": "Hyderabad",
+              "home_logo": "https://img.cltvap.cc/football/team/0a4ee95c786c21ca8d55cc3e01bae44f.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/361a7ca53936507117d9b3d5d9f018a5.png!w80",
+              "time": "2026-12-16T21:00:00+07:00",
+              "time_label": "16/12 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
             }
           ]
         },
@@ -2554,6 +2045,19 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 6
+            },
+            {
+              "id": "mhd-match-9gklzi50glebm7x",
+              "title": "Sporting vs Câu lạc bộ Atletico Bồ Đào Nha",
+              "home": "Sporting",
+              "away": "Câu lạc bộ Atletico Bồ Đào Nha",
+              "home_logo": "https://img.cltvap.cc/football/team/6a5153c73922a32013b9bc6cfbc20b26.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/ce242b932d5ff7d5341dfd1c63203ecf.png!w80",
+              "time": "2026-12-17T03:45:00+07:00",
+              "time_label": "17/12 03:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
             }
           ]
         },
@@ -2575,6 +2079,127 @@
               "stream_count": 3
             }
           ]
+        },
+        {
+          "name": "Intercontinental Cup",
+          "logo": "https://img.cltvap.cc/football/competition/6e09341bd753021088d8304b435fc087.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-m2q15i82lgvte76",
+              "title": "Paris Saint-Germain vs CLB Mamelodi Sundowns",
+              "home": "Paris Saint-Germain",
+              "away": "CLB Mamelodi Sundowns",
+              "home_logo": "https://img.cltvap.cc/football/team/3b720f181ce9993f9422d276acf7b292.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/1579ee7d5947bb905db011d22c0e9cd2.png!w80",
+              "time": "2026-12-16T23:00:00+07:00",
+              "time_label": "16/12 23:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải Vô địch Bóng đá Hy Lạp",
+          "logo": "https://img.cltvap.cc/football/competition/37a57bd4441b06ee2f59c99f4a96fbf5.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-wv78xiv4p9jhokr",
+              "title": "Atromitos vs AEK Athens FC",
+              "home": "Atromitos",
+              "away": "AEK Athens FC",
+              "home_logo": "https://img.cltvap.cc/football/team/71fc6cf6d852d63fd4a4c6aa42337a3c.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/12dcc69bef67aa2a93107e940ee89144.png!w80",
+              "time": "2026-12-17T00:00:00+07:00",
+              "time_label": "17/12 00:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Cúp bóng đá Hà Lan",
+          "logo": "https://img.cltvap.cc/football/competition/586b92fac30a40698596b596577f4121.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-63kv9i6moleax7e",
+              "title": "GVVV Veenendaal vs Feyenoord",
+              "home": "GVVV Veenendaal",
+              "away": "Feyenoord",
+              "home_logo": "https://img.cltvap.cc/football/team/080dafeea114546ffaeedfc632e03604.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/44073f2d2c979a9388f98505ac3b754d.png!w80",
+              "time": "2026-12-17T00:45:00+07:00",
+              "time_label": "17/12 00:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-o07dnindmz9amkn",
+              "title": "Hoek vs AZ Alkmaar",
+              "home": "Hoek",
+              "away": "AZ Alkmaar",
+              "home_logo": "https://img.cltvap.cc/football/team/4bfe273a36f260e9b6cd3394c103b3a1.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/e52b745126bbb6bdddc90b91b44413ae.png!w80",
+              "time": "2026-12-17T02:00:00+07:00",
+              "time_label": "17/12 02:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải vô địch quốc gia Ba Lan",
+          "logo": "https://img.cltvap.cc/football/competition/889c19181d34b5f3c2369456d5cd94bc.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-jek33i8r010a9ko",
+              "title": "Jagiellonia Bialystok vs CLB Pogon",
+              "home": "Jagiellonia Bialystok",
+              "away": "CLB Pogon",
+              "home_logo": "https://img.cltvap.cc/football/team/b0fa01690e4a5c944c861b245b42d5b4.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/7b7d2b65c1ee63aee9e79ebafb2f0bc7.png!w80",
+              "time": "2026-12-17T02:00:00+07:00",
+              "time_label": "17/12 02:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải Bóng đá Ngoại hạng Azerbaijan",
+          "logo": "https://img.cltvap.cc/football/competition/fef1f81febbe012e11f987726f8fef15.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-l6kegi8266ouv75",
+              "title": "Sabah FC vs Sumgayit FK",
+              "home": "Sabah FC",
+              "away": "Sumgayit FK",
+              "home_logo": "https://img.cltvap.cc/football/team/44cc5a54d7859b9d062a6f56a39819f8.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/46e02b8dea22b2951976d1262dd0279f.png!w80",
+              "time": "2026-12-17T18:00:00+07:00",
+              "time_label": "17/12 18:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-ezk96i32gg2t1kn",
+              "title": "Qarabag vs FK Kapaz Ganca",
+              "home": "Qarabag",
+              "away": "FK Kapaz Ganca",
+              "home_logo": "https://img.cltvap.cc/football/team/7f7d00906d511bcf48f9a600580ff953.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/6e7d0a85acba4a7748913610852cc9cc.png!w80",
+              "time": "2026-12-17T21:30:00+07:00",
+              "time_label": "17/12 21:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
         }
       ]
     },
@@ -2588,67 +2213,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 3,
-      "stream_count": 3,
-      "leagues": [
-        {
-          "name": "Indian Super League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-6ypq3nhk6yz3md7",
-              "title": "Kerala Blasters FC vs Punjab FC",
-              "home": "Kerala Blasters FC",
-              "away": "Punjab FC",
-              "home_logo": "https://imgts.sportpulseapiz.com/football/team/23xmvkhog7zqg8n/image/small",
-              "away_logo": "https://imgts.sportpulseapiz.com/football/team/23xmvkh3d1kqg8n/image/small",
-              "time": "2026-12-14T21:00:00+07:00",
-              "time_label": "14/12 21:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Egyptian Premier League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-jw2r09hkoyd2rz8",
-              "title": "Smouha SC vs Zamalek",
-              "home": "Smouha SC",
-              "away": "Zamalek",
-              "home_logo": "https://imgts.sportpulseapiz.com/football/team/jw2r09hnjo6rz84/image/small",
-              "away_logo": "https://imgts.sportpulseapiz.com/football/team/4wyrn4h8889q86p/image/small",
-              "time": "2026-12-14T22:00:00+07:00",
-              "time_label": "14/12 22:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Qatar Crown Prince Cup",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-vjxm8ghkg2d8r6o",
-              "title": "Al Sadd vs Al-Rayyan SC",
-              "home": "Al Sadd",
-              "away": "Al-Rayyan SC",
-              "home_logo": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhdn6ryk0/image/small",
-              "away_logo": "https://imgts.sportpulseapiz.com/football/team/y39mp1h391pmojx/image/small",
-              "time": "2026-12-14T23:00:00+07:00",
-              "time_label": "14/12 23:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 1
-            }
-          ]
-        }
-      ]
+      "match_count": 0,
+      "stream_count": 0,
+      "leagues": []
     },
     {
       "id": "giovang",
@@ -2660,65 +2227,13 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 71,
-      "stream_count": 142,
+      "match_count": 37,
+      "stream_count": 74,
       "leagues": [
         {
           "name": "Seria A",
           "logo": "https://images.keovip88.net/images/league/vdqg-y.png",
           "matches": [
-            {
-              "id": "mhd-match-6b13543324d46db870017cca",
-              "title": "Lecce vs US Sassuolo Calcio",
-              "home": "Lecce",
-              "away": "US Sassuolo Calcio",
-              "home_logo": "https://images.keovip88.net/images/teams/lecce.png",
-              "away_logo": "https://images.keovip88.net/images/teams/sassuolo.png",
-              "time": "2026-12-13T00:00:00+07:00",
-              "time_label": "13/12 00:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b13543524d46db870017f7e",
-              "title": "Como vs Bologna",
-              "home": "Como",
-              "away": "Bologna",
-              "home_logo": "https://images.keovip88.net/images/teams/como.png",
-              "away_logo": "https://images.keovip88.net/images/teams/bologna.png",
-              "time": "2026-12-13T02:45:00+07:00",
-              "time_label": "13/12 02:45",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5a865527268f9e9a8ef",
-              "title": "Lazio vs AS Roma",
-              "home": "Lazio",
-              "away": "AS Roma",
-              "home_logo": "https://images.keovip88.net/images/teams/lazio.png",
-              "away_logo": "https://images.keovip88.net/images/teams/as-roma.png",
-              "time": "2026-12-13T18:30:00+07:00",
-              "time_label": "13/12 18:30",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5a965527268f9e9aa00",
-              "title": "Inter Milan vs Torino",
-              "home": "Inter Milan",
-              "away": "Torino",
-              "home_logo": "https://images.keovip88.net/images/teams/inter-milan.png",
-              "away_logo": "https://images.keovip88.net/images/teams/torino.png",
-              "time": "2026-12-13T21:00:00+07:00",
-              "time_label": "13/12 21:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
             {
               "id": "mhd-match-6b14a5ad65527268f9e9ae3b",
               "title": "Parma vs Fiorentina",
@@ -2754,7 +2269,7 @@
               "away_logo": "https://images.keovip88.net/images/teams/genoa.png",
               "time": "2026-12-15T00:30:00+07:00",
               "time_label": "15/12 00:30",
-              "status": "Chưa bắt đầu",
+              "status": "Kết thúc",
               "score": "",
               "stream_count": 2
             },
@@ -2767,161 +2282,6 @@
               "away_logo": "https://images.keovip88.net/images/teams/monza.png",
               "time": "2026-12-15T02:45:00+07:00",
               "time_label": "15/12 02:45",
-              "status": "Chưa bắt đầu",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Ngoại hạng Anh",
-          "logo": "https://images.keovip88.net/images/league/ngoai-hang-anh.png",
-          "matches": [
-            {
-              "id": "mhd-match-6ab1e59ae5e6975d550f0722",
-              "title": "Manchester City vs Chelsea FC",
-              "home": "Manchester City",
-              "away": "Chelsea FC",
-              "home_logo": "https://images.keovip88.net/images/teams/manchester-city.png",
-              "away_logo": "https://images.keovip88.net/images/teams/chelsea.png",
-              "time": "2026-12-13T00:30:00+07:00",
-              "time_label": "13/12 00:30",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5a965527268f9e9a9f5",
-              "title": "Arsenal vs AFC Bournemouth",
-              "home": "Arsenal",
-              "away": "AFC Bournemouth",
-              "home_logo": "https://images.keovip88.net/images/teams/arsenal.png",
-              "away_logo": "https://images.keovip88.net/images/teams/afc-bournemouth.png",
-              "time": "2026-12-13T21:00:00+07:00",
-              "time_label": "13/12 21:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6ab1e59ae5e6975d550f0723",
-              "title": "Sunderland vs Nottingham Forest",
-              "home": "Sunderland",
-              "away": "Nottingham Forest",
-              "home_logo": "https://images.keovip88.net/images/teams/sunderland-afc.png",
-              "away_logo": "https://images.keovip88.net/images/teams/nottingham-forest.png",
-              "time": "2026-12-13T21:00:00+07:00",
-              "time_label": "13/12 21:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5a965527268f9e9a9f9",
-              "title": "Brighton   Hove Albion vs Everton",
-              "home": "Brighton   Hove Albion",
-              "away": "Everton",
-              "home_logo": "https://images.keovip88.net/images/teams/brighton-hove-albion.png",
-              "away_logo": "https://images.keovip88.net/images/teams/everton.png",
-              "time": "2026-12-13T21:00:00+07:00",
-              "time_label": "13/12 21:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5ac65527268f9e9adfc",
-              "title": "Coventry vs Aston Villa",
-              "home": "Coventry",
-              "away": "Aston Villa",
-              "home_logo": "https://images.keovip88.net/images/teams/coventry-city.png",
-              "away_logo": "https://images.keovip88.net/images/teams/aston-villa.png",
-              "time": "2026-12-13T23:30:00+07:00",
-              "time_label": "13/12 23:30",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5af65527268f9e9b059",
-              "title": "Crystal Palace vs Manchester United",
-              "home": "Crystal Palace",
-              "away": "Manchester United",
-              "home_logo": "https://images.keovip88.net/images/teams/crystal-palace.png",
-              "away_logo": "https://images.keovip88.net/images/teams/manchester-united.png",
-              "time": "2026-12-14T02:00:00+07:00",
-              "time_label": "14/12 02:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b15f73965527268f99c952a",
-              "title": "Hull City vs Tottenham Hotspur",
-              "home": "Hull City",
-              "away": "Tottenham Hotspur",
-              "home_logo": "https://images.keovip88.net/images/teams/hull-city.png",
-              "away_logo": "https://images.keovip88.net/images/teams/tottenham-hotspur.png",
-              "time": "2026-12-15T03:00:00+07:00",
-              "time_label": "15/12 03:00",
-              "status": "Chưa bắt đầu",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Bundesliga",
-          "logo": "https://images.keovip88.net/images/league/vdqg-duc.png",
-          "matches": [
-            {
-              "id": "mhd-match-6b13543424d46db870017e0c",
-              "title": "Monchengladbach vs Eintracht Frankfurt",
-              "home": "Monchengladbach",
-              "away": "Eintracht Frankfurt",
-              "home_logo": "https://images.keovip88.net/images/teams/borussia-monchengladbach.png",
-              "away_logo": "https://images.keovip88.net/images/teams/eintracht-frankfurt.png",
-              "time": "2026-12-13T00:30:00+07:00",
-              "time_label": "13/12 00:30",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5a965527268f9e9aaa5",
-              "title": "Mainz vs SC Freiburg",
-              "home": "Mainz",
-              "away": "SC Freiburg",
-              "home_logo": "https://images.keovip88.net/images/teams/fsv-mainz-05.png",
-              "away_logo": "https://images.keovip88.net/images/teams/sc-freiburg.png",
-              "time": "2026-12-13T21:30:00+07:00",
-              "time_label": "13/12 21:30",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5ac65527268f9e9ae00",
-              "title": "Hoffenheim vs Bayern Munich",
-              "home": "Hoffenheim",
-              "away": "Bayern Munich",
-              "home_logo": "https://images.keovip88.net/images/teams/tsg-hoffenheim.png",
-              "away_logo": "https://images.keovip88.net/images/teams/bayern-munchen.png",
-              "time": "2026-12-13T23:30:00+07:00",
-              "time_label": "13/12 23:30",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5af65527268f9e9b043",
-              "title": "Werder Bremen vs Bayer Leverkusen",
-              "home": "Werder Bremen",
-              "away": "Bayer Leverkusen",
-              "home_logo": "https://images.keovip88.net/images/teams/werder-bremen.png",
-              "away_logo": "https://images.keovip88.net/images/teams/bayer-leverkusen.png",
-              "time": "2026-12-14T01:30:00+07:00",
-              "time_label": "14/12 01:30",
               "status": "Kết thúc",
               "score": "",
               "stream_count": 2
@@ -2932,58 +2292,6 @@
           "name": "La Liga",
           "logo": "https://images.keovip88.net/images/league/vdqg-tay-ban-nha.png",
           "matches": [
-            {
-              "id": "mhd-match-6b13543424d46db870017e08",
-              "title": "Malaga vs Barcelona",
-              "home": "Malaga",
-              "away": "Barcelona",
-              "home_logo": "https://images.keovip88.net/images/teams/malaga.png",
-              "away_logo": "https://images.keovip88.net/images/teams/fc-barcelona.png",
-              "time": "2026-12-13T00:30:00+07:00",
-              "time_label": "13/12 00:30",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b13543524d46db870017fa7",
-              "title": "Real Betis vs Racing Santander",
-              "home": "Real Betis",
-              "away": "Racing Santander",
-              "home_logo": "https://images.keovip88.net/images/teams/real-betis.png",
-              "away_logo": "https://images.keovip88.net/images/teams/racing-santander.png",
-              "time": "2026-12-13T03:00:00+07:00",
-              "time_label": "13/12 03:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5a865527268f9e9a976",
-              "title": "Atletico Madrid vs Valencia",
-              "home": "Atletico Madrid",
-              "away": "Valencia",
-              "home_logo": "https://images.keovip88.net/images/teams/atletico-madrid.png",
-              "away_logo": "https://images.keovip88.net/images/teams/valencia.png",
-              "time": "2026-12-13T20:00:00+07:00",
-              "time_label": "13/12 20:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5aa65527268f9e9ac0d",
-              "title": "Deportivo La Coruna vs Athletic Bilbao",
-              "home": "Deportivo La Coruna",
-              "away": "Athletic Bilbao",
-              "home_logo": "https://images.keovip88.net/images/teams/deportivo-la-coruna.png",
-              "away_logo": "https://images.keovip88.net/images/teams/athletic-bilbao.png",
-              "time": "2026-12-13T22:15:00+07:00",
-              "time_label": "13/12 22:15",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
             {
               "id": "mhd-match-6b14a5af65527268f9e9b013",
               "title": "Real Sociedad vs Getafe",
@@ -3019,7 +2327,26 @@
               "away_logo": "https://images.keovip88.net/images/teams/celta-vigo.png",
               "time": "2026-12-15T03:00:00+07:00",
               "time_label": "15/12 03:00",
-              "status": "Chưa bắt đầu",
+              "status": "Kết thúc",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "VĐQG Bỉ",
+          "logo": "https://images.keovip88.net/images/league/vdqg-bi.png",
+          "matches": [
+            {
+              "id": "mhd-match-6b14a5af65527268f9e9b01f",
+              "title": "KV Mechelen vs Saint Gilloise",
+              "home": "KV Mechelen",
+              "away": "Saint Gilloise",
+              "home_logo": "https://images.keovip88.net/images/teams/mechelen.png",
+              "away_logo": "https://images.keovip88.net/images/teams/saint-gilloise.png",
+              "time": "2026-12-14T00:30:00+07:00",
+              "time_label": "14/12 00:30",
+              "status": "Kết thúc",
               "score": "",
               "stream_count": 2
             }
@@ -3029,32 +2356,6 @@
           "name": "VĐQG Bồ Đào Nha",
           "logo": "https://images.keovip88.net/images/league/vdqg-bo-dao-nha.png",
           "matches": [
-            {
-              "id": "mhd-match-6b13543424d46db870017e41",
-              "title": "Maritimo vs Rio Ave",
-              "home": "Maritimo",
-              "away": "Rio Ave",
-              "home_logo": "https://images.keovip88.net/images/teams/maritimo.png",
-              "away_logo": "https://images.keovip88.net/images/teams/rio-ave.png",
-              "time": "2026-12-13T01:00:00+07:00",
-              "time_label": "13/12 01:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b13543524d46db870017fc0",
-              "title": "Gil Vicente vs Sporting CP",
-              "home": "Gil Vicente",
-              "away": "Sporting CP",
-              "home_logo": "https://images.keovip88.net/images/teams/gil-vicente.png",
-              "away_logo": "https://images.keovip88.net/images/teams/sporting-cp.png",
-              "time": "2026-12-13T03:30:00+07:00",
-              "time_label": "13/12 03:30",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
             {
               "id": "mhd-match-6b14a5af65527268f9e9b031",
               "title": "Vitoria Guimaraes vs Alverca",
@@ -3090,7 +2391,58 @@
               "away_logo": "https://images.keovip88.net/images/teams/sporting-braga.png",
               "time": "2026-12-15T03:15:00+07:00",
               "time_label": "15/12 03:15",
-              "status": "Chưa bắt đầu",
+              "status": "Kết thúc",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Bundesliga",
+          "logo": "https://images.keovip88.net/images/league/vdqg-duc.png",
+          "matches": [
+            {
+              "id": "mhd-match-6b14a5af65527268f9e9b043",
+              "title": "Werder Bremen vs Bayer Leverkusen",
+              "home": "Werder Bremen",
+              "away": "Bayer Leverkusen",
+              "home_logo": "https://images.keovip88.net/images/teams/werder-bremen.png",
+              "away_logo": "https://images.keovip88.net/images/teams/bayer-leverkusen.png",
+              "time": "2026-12-14T01:30:00+07:00",
+              "time_label": "14/12 01:30",
+              "status": "Kết thúc",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Ngoại hạng Anh",
+          "logo": "https://images.keovip88.net/images/league/ngoai-hang-anh.png",
+          "matches": [
+            {
+              "id": "mhd-match-6b14a5af65527268f9e9b059",
+              "title": "Crystal Palace vs Manchester United",
+              "home": "Crystal Palace",
+              "away": "Manchester United",
+              "home_logo": "https://images.keovip88.net/images/teams/crystal-palace.png",
+              "away_logo": "https://images.keovip88.net/images/teams/manchester-united.png",
+              "time": "2026-12-14T02:00:00+07:00",
+              "time_label": "14/12 02:00",
+              "status": "Kết thúc",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6b15f73965527268f99c952a",
+              "title": "Hull City vs Tottenham Hotspur",
+              "home": "Hull City",
+              "away": "Tottenham Hotspur",
+              "home_logo": "https://images.keovip88.net/images/teams/hull-city.png",
+              "away_logo": "https://images.keovip88.net/images/teams/tottenham-hotspur.png",
+              "time": "2026-12-15T03:00:00+07:00",
+              "time_label": "15/12 03:00",
+              "status": "Kết thúc",
               "score": "",
               "stream_count": 2
             }
@@ -3100,58 +2452,6 @@
           "name": "Ligue 1",
           "logo": "https://images.keovip88.net/images/league/vdqg-phap.png",
           "matches": [
-            {
-              "id": "mhd-match-6b13543524d46db870017f96",
-              "title": "Nice vs Lens",
-              "home": "Nice",
-              "away": "Lens",
-              "home_logo": "https://images.keovip88.net/images/teams/nice.png",
-              "away_logo": "https://images.keovip88.net/images/teams/lens.png",
-              "time": "2026-12-13T02:45:00+07:00",
-              "time_label": "13/12 02:45",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b13543524d46db870017f86",
-              "title": "Angers SCO vs Strasbourg",
-              "home": "Angers SCO",
-              "away": "Strasbourg",
-              "home_logo": "https://images.keovip88.net/images/teams/angers.png",
-              "away_logo": "https://images.keovip88.net/images/teams/strasbourg.png",
-              "time": "2026-12-13T02:45:00+07:00",
-              "time_label": "13/12 02:45",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5a965527268f9e9aa0a",
-              "title": "Lorient vs Lille OSC",
-              "home": "Lorient",
-              "away": "Lille OSC",
-              "home_logo": "https://images.keovip88.net/images/teams/lorient.png",
-              "away_logo": "https://images.keovip88.net/images/teams/lille.png",
-              "time": "2026-12-13T21:00:00+07:00",
-              "time_label": "13/12 21:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5ac65527268f9e9adf0",
-              "title": "Stade Rennais FC vs AS Monaco",
-              "home": "Stade Rennais FC",
-              "away": "AS Monaco",
-              "home_logo": "https://images.keovip88.net/images/teams/rennes.png",
-              "away_logo": "https://images.keovip88.net/images/teams/monaco.png",
-              "time": "2026-12-13T23:15:00+07:00",
-              "time_label": "13/12 23:15",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
             {
               "id": "mhd-match-6b14a5af65527268f9e9b069",
               "title": "Lyonnais vs Marseille",
@@ -3168,132 +2468,9 @@
           ]
         },
         {
-          "name": "VĐQG Nhật Bản",
-          "logo": "https://images.keovip88.net/images/league/vdqg-nhat-ban.jpg",
-          "matches": [
-            {
-              "id": "mhd-match-6b13543624d46db870017fe6",
-              "title": "Yokohama F Marinos vs V-Varen Nagasaki",
-              "home": "Yokohama F Marinos",
-              "away": "V-Varen Nagasaki",
-              "home_logo": "https://images.keovip88.net/images/teams/yokohama-marinos.png",
-              "away_logo": "https://images.keovip88.net/images/teams/v-varen-nagasaki.png",
-              "time": "2026-12-13T11:00:00+07:00",
-              "time_label": "13/12 11:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b13543624d46db870018013",
-              "title": "Kyoto Sanga vs JEF United Ichihara",
-              "home": "Kyoto Sanga",
-              "away": "JEF United Ichihara",
-              "home_logo": "https://images.keovip88.net/images/teams/kyoto-sanga.png",
-              "away_logo": "https://images.keovip88.net/images/teams/jef-united-ichihara-chiba.png",
-              "time": "2026-12-13T12:00:00+07:00",
-              "time_label": "13/12 12:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b13543624d46db870018023",
-              "title": "Sanfrecce Hiroshima vs Kashima Antlers",
-              "home": "Sanfrecce Hiroshima",
-              "away": "Kashima Antlers",
-              "home_logo": "https://images.keovip88.net/images/teams/hiroshima-sanfrecce.png",
-              "away_logo": "https://images.keovip88.net/images/teams/kashima-antlers.png",
-              "time": "2026-12-13T12:00:00+07:00",
-              "time_label": "13/12 12:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5a765527268f9e9a7e4",
-              "title": "Avispa Fukuoka vs FC Tokyo",
-              "home": "Avispa Fukuoka",
-              "away": "FC Tokyo",
-              "home_logo": "https://images.keovip88.net/images/teams/avispa-fukuoka.png",
-              "away_logo": "https://images.keovip88.net/images/teams/fc-tokyo.png",
-              "time": "2026-12-13T13:00:00+07:00",
-              "time_label": "13/12 13:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5a765527268f9e9a7e9",
-              "title": "Nagoya Grampus Eight vs Mito Hollyhock",
-              "home": "Nagoya Grampus Eight",
-              "away": "Mito Hollyhock",
-              "home_logo": "https://images.keovip88.net/images/teams/nagoya-grampus.png",
-              "away_logo": "https://images.keovip88.net/images/teams/mito-hollyhock.png",
-              "time": "2026-12-13T13:00:00+07:00",
-              "time_label": "13/12 13:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5a765527268f9e9a7ed",
-              "title": "Urawa Red Diamonds vs Kawasaki Frontale",
-              "home": "Urawa Red Diamonds",
-              "away": "Kawasaki Frontale",
-              "home_logo": "https://images.keovip88.net/images/teams/urawa-red-diamonds.png",
-              "away_logo": "https://images.keovip88.net/images/teams/kawasaki-frontale.png",
-              "time": "2026-12-13T13:00:00+07:00",
-              "time_label": "13/12 13:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b1748b865527268f968c1d6",
-              "title": "Gamba Osaka vs Kashiwa Reysol",
-              "home": "Gamba Osaka",
-              "away": "Kashiwa Reysol",
-              "home_logo": "https://images.keovip88.net/images/teams/gamba-osaka.png",
-              "away_logo": "https://images.keovip88.net/images/teams/kashiwa-reysol.png",
-              "time": "2026-12-16T17:00:00+07:00",
-              "time_label": "16/12 17:00",
-              "status": "Chưa bắt đầu",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b1748b865527268f968c1de",
-              "title": "Kashima Antlers vs FC Machida Zelvia",
-              "home": "Kashima Antlers",
-              "away": "FC Machida Zelvia",
-              "home_logo": "https://images.keovip88.net/images/teams/kashima-antlers.png",
-              "away_logo": "https://images.keovip88.net/images/teams/machida-zelvia.png",
-              "time": "2026-12-16T17:00:00+07:00",
-              "time_label": "16/12 17:00",
-              "status": "Chưa bắt đầu",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
           "name": "VĐQG Indonesia",
           "logo": "https://images.keovip88.net/images/league/vdqg-indonesia.jpg",
           "matches": [
-            {
-              "id": "mhd-match-6b14a5a765527268f9e9a835",
-              "title": "Malut United vs PSM Makassar",
-              "home": "Malut United",
-              "away": "PSM Makassar",
-              "home_logo": "https://images.keovip88.net/images/teams/malut-united.png",
-              "away_logo": "https://images.keovip88.net/images/teams/psm-makassar.png",
-              "time": "2026-12-13T15:30:00+07:00",
-              "time_label": "13/12 15:30",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
             {
               "id": "mhd-match-6b14a5b065527268f9e9b0cb",
               "title": "Persib Bandung vs PSS Sleman",
@@ -3310,112 +2487,9 @@
           ]
         },
         {
-          "name": "V-League",
-          "logo": "https://images.keovip88.net/images/league/v-league.png",
-          "matches": [
-            {
-              "id": "mhd-match-6b14a5a765527268f9e9a851",
-              "title": "Thanh Hóa vs TP Hồ Chí Minh",
-              "home": "Thanh Hóa",
-              "away": "TP Hồ Chí Minh",
-              "home_logo": "https://static.flashscore.com/res/image/data/jkzICadM-bRJembjh.png",
-              "away_logo": "https://static.flashscore.com/res/image/data/Cf2X2OAr-pnSvBhcE.png",
-              "time": "2026-12-13T17:00:00+07:00",
-              "time_label": "13/12 17:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b14a5a865527268f9e9a945",
-              "title": "Công An Hà Nội vs Hoàng Anh Gia Lai",
-              "home": "Công An Hà Nội",
-              "away": "Hoàng Anh Gia Lai",
-              "home_logo": "https://images.keovip88.net/images/teams/cong-an-ha-noi.png",
-              "away_logo": "https://images.keovip88.net/images/teams/hoang-anh-gia-lai.png",
-              "time": "2026-12-13T19:15:00+07:00",
-              "time_label": "13/12 19:15",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b1748b865527268f968c244",
-              "title": "Thép Xanh Nam Định vs TDTT Bac Ninh",
-              "home": "Thép Xanh Nam Định",
-              "away": "TDTT Bac Ninh",
-              "home_logo": "https://images.keovip88.net/images/teams/nam-dinh-fc.png",
-              "away_logo": "https://images.keovip88.net/images/teams/tdtt-bac-ninh.PNG",
-              "time": "2026-12-16T18:00:00+07:00",
-              "time_label": "16/12 18:00",
-              "status": "Chưa bắt đầu",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b1748b865527268f968c24c",
-              "title": "Sông Lam Nghệ An vs SHB Đà Nẵng",
-              "home": "Sông Lam Nghệ An",
-              "away": "SHB Đà Nẵng",
-              "home_logo": "https://images.keovip88.net/images/teams/song-lam-nghe-an.png",
-              "away_logo": "https://images.keovip88.net/images/teams/da-nang.png",
-              "time": "2026-12-16T18:00:00+07:00",
-              "time_label": "16/12 18:00",
-              "status": "Chưa bắt đầu",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "World Cup U17",
-          "logo": "https://images.keovip88.net/images/league/world-cup-u17.png",
-          "matches": [
-            {
-              "id": "mhd-match-6b1c8e8f65527268f9cce653",
-              "title": "Senegal U17 vs Pháp U17",
-              "home": "Senegal U17",
-              "away": "Pháp U17",
-              "home_logo": "https://images.keovip88.net/images/teams/senegal-u17.png",
-              "away_logo": "https://images.keovip88.net/images/teams/france-u17.png",
-              "time": "2026-12-13T19:30:00+07:00",
-              "time_label": "13/12 19:30",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-6b1c8e9765527268f9ccf09e",
-              "title": "Tây Ban Nha U17 vs Ý U17",
-              "home": "Tây Ban Nha U17",
-              "away": "Ý U17",
-              "home_logo": "https://images.keovip88.net/images/teams/spain-u17.png",
-              "away_logo": "https://images.keovip88.net/images/teams/italy-u17.png",
-              "time": "2026-12-13T23:00:00+07:00",
-              "time_label": "13/12 23:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
           "name": "VĐQG Thổ Nhĩ Kỳ",
           "logo": "https://images.keovip88.net/images/league/vdqg-tho-nhi-ky.png",
           "matches": [
-            {
-              "id": "mhd-match-6b14a5ab65527268f9e9ac66",
-              "title": "Fenerbahce vs Trabzonspor",
-              "home": "Fenerbahce",
-              "away": "Trabzonspor",
-              "home_logo": "https://images.keovip88.net/images/teams/fenerbahce.png",
-              "away_logo": "https://images.keovip88.net/images/teams/trabzonspor.png",
-              "time": "2026-12-13T23:00:00+07:00",
-              "time_label": "13/12 23:00",
-              "status": "Kết thúc",
-              "score": "",
-              "stream_count": 2
-            },
             {
               "id": "mhd-match-6b15f73865527268f99c9458",
               "title": "B.B. Gaziantep vs Besiktas JK",
@@ -3425,25 +2499,6 @@
               "away_logo": "https://images.keovip88.net/images/teams/besiktas-jk.png",
               "time": "2026-12-15T00:00:00+07:00",
               "time_label": "15/12 00:00",
-              "status": "Chưa bắt đầu",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "VĐQG Bỉ",
-          "logo": "https://images.keovip88.net/images/league/vdqg-bi.png",
-          "matches": [
-            {
-              "id": "mhd-match-6b14a5af65527268f9e9b01f",
-              "title": "KV Mechelen vs Saint Gilloise",
-              "home": "KV Mechelen",
-              "away": "Saint Gilloise",
-              "home_logo": "https://images.keovip88.net/images/teams/mechelen.png",
-              "away_logo": "https://images.keovip88.net/images/teams/saint-gilloise.png",
-              "time": "2026-12-14T00:30:00+07:00",
-              "time_label": "14/12 00:30",
               "status": "Kết thúc",
               "score": "",
               "stream_count": 2
@@ -3656,6 +2711,70 @@
           ]
         },
         {
+          "name": "VĐQG Nhật Bản",
+          "logo": "https://images.keovip88.net/images/league/vdqg-nhat-ban.jpg",
+          "matches": [
+            {
+              "id": "mhd-match-6b1748b865527268f968c1d6",
+              "title": "Gamba Osaka vs Kashiwa Reysol",
+              "home": "Gamba Osaka",
+              "away": "Kashiwa Reysol",
+              "home_logo": "https://images.keovip88.net/images/teams/gamba-osaka.png",
+              "away_logo": "https://images.keovip88.net/images/teams/kashiwa-reysol.png",
+              "time": "2026-12-16T17:00:00+07:00",
+              "time_label": "16/12 17:00",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6b1748b865527268f968c1de",
+              "title": "Kashima Antlers vs FC Machida Zelvia",
+              "home": "Kashima Antlers",
+              "away": "FC Machida Zelvia",
+              "home_logo": "https://images.keovip88.net/images/teams/kashima-antlers.png",
+              "away_logo": "https://images.keovip88.net/images/teams/machida-zelvia.png",
+              "time": "2026-12-16T17:00:00+07:00",
+              "time_label": "16/12 17:00",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "V-League",
+          "logo": "https://images.keovip88.net/images/league/v-league.png",
+          "matches": [
+            {
+              "id": "mhd-match-6b1748b865527268f968c244",
+              "title": "Thép Xanh Nam Định vs TDTT Bac Ninh",
+              "home": "Thép Xanh Nam Định",
+              "away": "TDTT Bac Ninh",
+              "home_logo": "https://images.keovip88.net/images/teams/nam-dinh-fc.png",
+              "away_logo": "https://images.keovip88.net/images/teams/tdtt-bac-ninh.PNG",
+              "time": "2026-12-16T18:00:00+07:00",
+              "time_label": "16/12 18:00",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6b1748b865527268f968c24c",
+              "title": "Sông Lam Nghệ An vs SHB Đà Nẵng",
+              "home": "Sông Lam Nghệ An",
+              "away": "SHB Đà Nẵng",
+              "home_logo": "https://images.keovip88.net/images/teams/song-lam-nghe-an.png",
+              "away_logo": "https://images.keovip88.net/images/teams/da-nang.png",
+              "time": "2026-12-16T18:00:00+07:00",
+              "time_label": "16/12 18:00",
+              "status": "Chưa bắt đầu",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
           "name": "ASEAN Club Championship",
           "logo": "https://images.keovip88.net/images/league/default.png",
           "matches": [
@@ -3712,43 +2831,24 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 24,
-      "stream_count": 25,
+      "match_count": 31,
+      "stream_count": 31,
       "leagues": [
         {
-          "name": "Indian Super League",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/05ea1c39d93c06d82aca0c3b95f8b49c.png",
+          "name": "Australia A-League",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/a84499fb6fbf42729271d6b70d22492d.png",
           "matches": [
             {
-              "id": "mhd-match-6ypq3nhk6yz3md7",
-              "title": "Kerala Blasters FC vs Minerva Punjab",
-              "home": "Kerala Blasters FC",
-              "away": "Minerva Punjab",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/b3aa22f8a2dec46b030d43c4df1b255a.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/4e120222885562430b61627e85374a80.png",
-              "time": "2026-12-14T21:00:00+07:00",
-              "time_label": "14/12 21:00",
-              "status": "Second Half",
+              "id": "mhd-match-dn1m1ghlj4l7moe",
+              "title": "Adelaide United vs Brisbane Roar",
+              "home": "Adelaide United",
+              "away": "Brisbane Roar",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/1963b39a28bc14ed984423858194208e.png",
+              "time": "2026-12-15T15:30:00+07:00",
+              "time_label": "15/12 15:30",
+              "status": "scheduled",
               "score": "0-0",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Kuwaiti Premier League",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/f23bcbfce2377bfc2019a10007e393a2.png",
-          "matches": [
-            {
-              "id": "mhd-match-dj2ryoh7v2x4q1z",
-              "title": "Al Kuwait SC vs Al Fahaheel SC",
-              "home": "Al Kuwait SC",
-              "away": "Al Fahaheel SC",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/b292fe77f1c6c63d12782e565ea3e92f.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/807ed0a936bb4d9a8de9810fb66f8ccf.png",
-              "time": "2026-12-14T21:20:00+07:00",
-              "time_label": "14/12 21:20",
-              "status": "Half Time",
-              "score": "2-0",
               "stream_count": 1
             }
           ]
@@ -3757,19 +2857,6 @@
           "name": "Portuguese U23 League",
           "logo": "https://global-cdn.cdnx.tech/football/competition/626cf40cf2aac4e64d90d98a0d03a0f0.png",
           "matches": [
-            {
-              "id": "mhd-match-jw2r09hko0gorz8",
-              "title": "Uniao Leiria U23 vs Braga U23",
-              "home": "Uniao Leiria U23",
-              "away": "Braga U23",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/0dcf33de2f32bb2d72fe50250c612c31.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/b6a144b441bfd3ff6d4179d4b04b9693.png",
-              "time": "2026-12-14T22:00:00+07:00",
-              "time_label": "14/12 22:00",
-              "status": "First Half",
-              "score": "0-0",
-              "stream_count": 1
-            },
             {
               "id": "mhd-match-dj2ryohlzevgq1z",
               "title": "Farense U23 vs Felgueiras U23",
@@ -3799,294 +2886,14 @@
           ]
         },
         {
-          "name": "Egyptian Premier League",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/c840aa9f8b4c65b1441bb36459a40642.png",
-          "matches": [
-            {
-              "id": "mhd-match-jw2r09hkoyd2rz8",
-              "title": "Smouha SC vs Zamalek SC",
-              "home": "Smouha SC",
-              "away": "Zamalek SC",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/2859c6dc44290631fe151b7d306dfde6.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/6ad4e821a96f050ba29f431fbf57801e.png",
-              "time": "2026-12-14T22:00:00+07:00",
-              "time_label": "14/12 22:00",
-              "status": "First Half",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-dj2ryohlz637q1z",
-              "title": "ZED FC vs Petrojet",
-              "home": "ZED FC",
-              "away": "Petrojet",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/a08754ab96c283bacbf148154a50c7fc.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/f81f7bb9cf129a0f1c66880d7fba5d7b.png",
-              "time": "2026-12-14T22:00:00+07:00",
-              "time_label": "14/12 22:00",
-              "status": "First Half",
-              "score": "0-1",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-8yomo4h1dlj6q0j",
-              "title": "El Gounah vs Abou Qir Fertilizers SC",
-              "home": "El Gounah",
-              "away": "Abou Qir Fertilizers SC",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/35e665fa4086e183fda582249d625c2b.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/1250ea0fb6814e71bb08eb9996a01c99.png",
-              "time": "2026-12-15T22:00:00+07:00",
-              "time_label": "15/12 22:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Azerbaijan Premier League",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/fef1f81febbe012e11f987726f8fef15.png",
-          "matches": [
-            {
-              "id": "mhd-match-4wyrn4h63ly8q86",
-              "title": "FC Neftci Baku vs İmişli FK",
-              "home": "FC Neftci Baku",
-              "away": "İmişli FK",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/2d9ea2234c3ada82b3d0355791c45669.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/22fa18548e3651bad37de2fb9fcad603.png",
-              "time": "2026-12-14T22:15:00+07:00",
-              "time_label": "14/12 22:15",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Bulgarian Cup",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/8eaa58b38bd530dbd09409dd201bae3c.png",
-          "matches": [
-            {
-              "id": "mhd-match-jw2r09h5nnljrz8",
-              "title": "Slavia Sofia vs CSKA Sofia",
-              "home": "Slavia Sofia",
-              "away": "CSKA Sofia",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/e087c9b939975c0cb726253fc3c3e418.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/3b19cae478679881554914e45d318742.png",
-              "time": "2026-12-14T23:00:00+07:00",
-              "time_label": "14/12 23:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-l7oqdehj66nlr51",
-              "title": "Levski Sofia vs Ludogorets Razgrad",
-              "home": "Levski Sofia",
-              "away": "Ludogorets Razgrad",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/8dbd61602ca445f0b51ab75962031d4a.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/3cd0dc57966a8b1f8536dd0016179664.png",
-              "time": "2026-12-15T23:00:00+07:00",
-              "time_label": "15/12 23:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Qatar Crown Prince Cup",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/2add0e4868ed8994ab5030133017c100.png",
-          "matches": [
-            {
-              "id": "mhd-match-vjxm8ghkg2d8r6o",
-              "title": "Al-Sadd Sports Club vs Al-Rayyan Sports Club",
-              "home": "Al-Sadd Sports Club",
-              "away": "Al-Rayyan Sports Club",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/5c794bfbf3227563c85323bb624721ec.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/d36d53da32742efb1d00f27e959603a0.png",
-              "time": "2026-12-14T23:00:00+07:00",
-              "time_label": "14/12 23:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Croatian Football League",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/b9bfe8624aff65b2eee29962961d457c.png",
-          "matches": [
-            {
-              "id": "mhd-match-k82rekhgdnwzrep",
-              "title": "NK Lokomotiva Zagreb vs Dinamo Zagreb",
-              "home": "NK Lokomotiva Zagreb",
-              "away": "Dinamo Zagreb",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/3a628a345b4aefdab4111cf683ec36d6.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/b22d9b2c5fc8d98df9194a9c5d66ec83.png",
-              "time": "2026-12-15T00:00:00+07:00",
-              "time_label": "15/12 00:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Turkish Super League",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/88c3b85732ee112ba91f7868272d1aa1.png",
-          "matches": [
-            {
-              "id": "mhd-match-4wyrn4h6p2p5q86",
-              "title": "Gaziantep Futbol Kulübü vs Besiktas JK",
-              "home": "Gaziantep Futbol Kulübü",
-              "away": "Besiktas JK",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/1d590fbc66db477bb5cb14304cd00c84.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/12f2f63f8c3bda08b4a9f0a68ff1be85.png",
-              "time": "2026-12-15T00:00:00+07:00",
-              "time_label": "15/12 00:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Serie A",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
-          "matches": [
-            {
-              "id": "mhd-match-4wyrn4h618gvq86",
-              "title": "Atalanta vs Genoa",
-              "home": "Atalanta",
-              "away": "Genoa",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
-              "time": "2026-12-15T00:30:00+07:00",
-              "time_label": "15/12 00:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-1l4rjnh9p68wm7v",
-              "title": "Juventus vs Monza",
-              "home": "Juventus",
-              "away": "Monza",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/4acf18ef058c463a85204bb7ea49dbc7.png",
-              "time": "2026-12-15T02:45:00+07:00",
-              "time_label": "15/12 02:45",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Spanish Segunda Division",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/e8d38514cbb040848b373ab571a0f11c.png",
-          "matches": [
-            {
-              "id": "mhd-match-jw2r09hkv92yrz8",
-              "title": "Eldense vs Andorra CF",
-              "home": "Eldense",
-              "away": "Andorra CF",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/1d6e461df015562ab49d5b6af780d256.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/87b05db9f90fc41e0faa409474ada50c.png",
-              "time": "2026-12-15T02:30:00+07:00",
-              "time_label": "15/12 02:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "La Liga",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "matches": [
-            {
-              "id": "mhd-match-dn1m1ghlz12nmoe",
-              "title": "RCD Espanyol de Barcelona vs RC Celta",
-              "home": "RCD Espanyol de Barcelona",
-              "away": "RC Celta",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/4cafa9091c17436c940653e5d9982aed.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/4cae02e963f046f381c25a5d16039d0b.png",
-              "time": "2026-12-15T03:00:00+07:00",
-              "time_label": "15/12 03:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Ngoại Hạng Anh",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "matches": [
-            {
-              "id": "mhd-match-y0or5jh8dk04qwz",
-              "title": "Hull City vs Tottenham Hotspur",
-              "home": "Hull City",
-              "away": "Tottenham Hotspur",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/3ea224dc0d114b898a52b6bf2c525d29.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
-              "time": "2026-12-15T03:00:00+07:00",
-              "time_label": "15/12 03:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "VĐQG Bồ Đào Nha",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/944fcefc160f78322ddcc68ec995040e.png",
-          "matches": [
-            {
-              "id": "mhd-match-dn1m1ghly373moe",
-              "title": "Benfica vs Sporting Braga",
-              "home": "Benfica",
-              "away": "Sporting Braga",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/c7b9623315a04acbbb4666f4b6518845.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/1fe75f826dab40e6e89cbe961c7e9116.png",
-              "time": "2026-12-15T03:15:00+07:00",
-              "time_label": "15/12 03:15",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Australia A-League",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/a84499fb6fbf42729271d6b70d22492d.png",
-          "matches": [
-            {
-              "id": "mhd-match-dn1m1ghlj4l7moe",
-              "title": "Adelaide United vs Brisbane Roar",
-              "home": "Adelaide United",
-              "away": "Brisbane Roar",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/a27d297d3cfaa7a71ce91a3fa0d40dbf.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/1963b39a28bc14ed984423858194208e.png",
-              "time": "2026-12-15T15:30:00+07:00",
-              "time_label": "15/12 15:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
           "name": "Saudi Arabia Division 1",
           "logo": "https://global-cdn.cdnx.tech/football/competition/21d45d61bedc9b55780ced7ac5284099.png",
           "matches": [
             {
               "id": "mhd-match-3glrw7hn8ve5qdy",
-              "title": "Al Bukayriyah vs Jeddah Sports Club",
+              "title": "Al Bukayriyah vs Jeddah SC",
               "home": "Al Bukayriyah",
-              "away": "Jeddah Sports Club",
+              "away": "Jeddah SC",
               "home_logo": "https://global-cdn.cdnx.tech/football/team/608b8974ad512df1293585825bef3cee.png",
               "away_logo": "https://global-cdn.cdnx.tech/football/team/ad6d65af610226d028067171bfb6839d.png",
               "time": "2026-12-15T19:20:00+07:00",
@@ -4104,6 +2911,71 @@
               "away_logo": "https://global-cdn.cdnx.tech/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png",
               "time": "2026-12-15T19:30:00+07:00",
               "time_label": "15/12 19:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-2y8m4zh5okdvql0",
+              "title": "Al-Anwar Club vs Al-Jabalain",
+              "home": "Al-Anwar Club",
+              "away": "Al-Jabalain",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/112d2346959358934a9daf50169ba7b4.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/ff21a5b966039a14fa4cd721d29b40ee.png",
+              "time": "2026-12-16T19:10:00+07:00",
+              "time_label": "16/12 19:10",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-8yomo4h1pdj8q0j",
+              "title": "Al-Jandal vs Al-Orobah FC",
+              "home": "Al-Jandal",
+              "away": "Al-Orobah FC",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/fd5aee9ffe07250e37324ffc26a296a3.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/6b326376b7791573f27a88fe9e9942a7.png",
+              "time": "2026-12-16T19:25:00+07:00",
+              "time_label": "16/12 19:25",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-6ypq3nhv9jdpmd7",
+              "title": "Al Okhdood vs Al Jeel",
+              "home": "Al Okhdood",
+              "away": "Al Jeel",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/47edbc8776467d4a14314c82b25344ab.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/e0b666f2f625d56a961d3916193c8c31.png",
+              "time": "2026-12-16T19:40:00+07:00",
+              "time_label": "16/12 19:40",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-y0or5jh8p2d2qwz",
+              "title": "Al-Adalah vs Hajer",
+              "home": "Al-Adalah",
+              "away": "Hajer",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/56eaace9b1e134a8a019029f1fbaa0c5.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/cd395fd8e7ba7036a13ac241a0e090a5.png",
+              "time": "2026-12-16T21:30:00+07:00",
+              "time_label": "16/12 21:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-pxwrxlhy4kwwryk",
+              "title": "Al Wehda Mecca vs Al Ula FC",
+              "home": "Al Wehda Mecca",
+              "away": "Al Ula FC",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/b510505e58cd138df949e152ab1c85f4.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/549d4646fcb8ca785a05d18da7a1c9b7.png",
+              "time": "2026-12-16T22:15:00+07:00",
+              "time_label": "16/12 22:15",
               "status": "scheduled",
               "score": "0-0",
               "stream_count": 1
@@ -4126,6 +2998,320 @@
               "status": "scheduled",
               "score": "0-0",
               "stream_count": 1
+            },
+            {
+              "id": "mhd-match-ednm9whwnlwzryo",
+              "title": "Al Ahli SC vs Al Ettifaq",
+              "home": "Al Ahli SC",
+              "away": "Al Ettifaq",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/a0a227a6100628d3213e1fc321acd4f2.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/381dd852484f06350b771097612cf08e.png",
+              "time": "2026-12-16T00:00:00+07:00",
+              "time_label": "16/12 00:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-965mkyhkv9ker1g",
+              "title": "Al Fateh vs Al Kholood",
+              "home": "Al Fateh",
+              "away": "Al Kholood",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/ae23ea18931ebe834ef6fe4799572e7f.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/f68cdd9a1511a39c64d451766c30c3bf.png",
+              "time": "2026-12-16T21:30:00+07:00",
+              "time_label": "16/12 21:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-l5ergph41j48r8k",
+              "title": "Al Shabab vs Neom SC",
+              "home": "Al Shabab",
+              "away": "Neom SC",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/b16d1e3b04364c5cd64203d8b4ef76e2.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/e5516d35314acec9169f33834a199842.png",
+              "time": "2026-12-16T21:45:00+07:00",
+              "time_label": "16/12 21:45",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "Egyptian Premier League",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/c840aa9f8b4c65b1441bb36459a40642.png",
+          "matches": [
+            {
+              "id": "mhd-match-8yomo4h1dlj6q0j",
+              "title": "El Gounah vs Abou Qir Fertilizers SC",
+              "home": "El Gounah",
+              "away": "Abou Qir Fertilizers SC",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/35e665fa4086e183fda582249d625c2b.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/1250ea0fb6814e71bb08eb9996a01c99.png",
+              "time": "2026-12-15T22:00:00+07:00",
+              "time_label": "15/12 22:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "Bulgarian Cup",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/8eaa58b38bd530dbd09409dd201bae3c.png",
+          "matches": [
+            {
+              "id": "mhd-match-l7oqdehj66nlr51",
+              "title": "Levski Sofia vs Ludogorets",
+              "home": "Levski Sofia",
+              "away": "Ludogorets",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/8dbd61602ca445f0b51ab75962031d4a.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/3cd0dc57966a8b1f8536dd0016179664.png",
+              "time": "2026-12-15T23:00:00+07:00",
+              "time_label": "15/12 23:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "Copa del Rey",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/7067abeb61660895f3ca0227675ef16f.png",
+          "matches": [
+            {
+              "id": "mhd-match-dn1m1gh9e8z0moe",
+              "title": "CE Europa vs Malaga",
+              "home": "CE Europa",
+              "away": "Malaga",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/55386ac2954504ac784d54894ffc935a.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
+              "time": "2026-12-16T01:00:00+07:00",
+              "time_label": "16/12 01:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-4wyrn4hyevnoq86",
+              "title": "Zamora CF vs Real Betis",
+              "home": "Zamora CF",
+              "away": "Real Betis",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/364a478536782c24d0edced5aaffc492.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/79d543e6fcea4e8083e30af82380a747.png",
+              "time": "2026-12-16T01:00:00+07:00",
+              "time_label": "16/12 01:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-4jwq2ghgk7jxm0v",
+              "title": "Antequera CF vs Villarreal CF",
+              "home": "Antequera CF",
+              "away": "Villarreal CF",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/3ce8a0b3d4f346dda8a2f11f3bda7bdf.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/c23f7906c95f439eafebb8575c30e7e3.png",
+              "time": "2026-12-16T03:00:00+07:00",
+              "time_label": "16/12 03:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-1l4rjnhn1k0zm7v",
+              "title": "FC Cartagena vs Sevilla FC",
+              "home": "FC Cartagena",
+              "away": "Sevilla FC",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/d5809db0321d41ee34ba5b481f86e01f.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/360f9f49de8244c09f74f32c5df6d548.png",
+              "time": "2026-12-16T03:00:00+07:00",
+              "time_label": "16/12 03:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-y0or5jh94gd7qwz",
+              "title": "Real Zaragoza vs FC Barcelona",
+              "home": "Real Zaragoza",
+              "away": "FC Barcelona",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/d81e653da8227acbde05b1bb265930eb.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/c88eb303b56b45b088944ed95dc3d443.png",
+              "time": "2026-12-16T03:00:00+07:00",
+              "time_label": "16/12 03:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "Coppa Italia",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/e7d8a305f30ef391501720bf30326072.png",
+          "matches": [
+            {
+              "id": "mhd-match-y39mp1h67odpmoj",
+              "title": "Bologna vs Palermo",
+              "home": "Bologna",
+              "away": "Palermo",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/de1764657d2642e0893928e7ed86a19c.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/7254916ff6c50332b4e1b570068f2825.png",
+              "time": "2026-12-16T03:00:00+07:00",
+              "time_label": "16/12 03:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "English Football League Cup",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/8aa596d6e755efdca6776d946ebfcd32.png",
+          "matches": [
+            {
+              "id": "mhd-match-l7oqdehjnewgr51",
+              "title": "Manchester City vs Bradford City",
+              "home": "Manchester City",
+              "away": "Bradford City",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/146d903844b14981ba52c5b557bbca0b.png",
+              "time": "2026-12-16T03:00:00+07:00",
+              "time_label": "16/12 03:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "J League 1",
+          "logo": "https://vsc-cms-production.s3.ap-southeast-1.amazonaws.com/competitions/logos/u9IpLaiK73e1MPdshRrKnTFbRkdMWII8xW3Fb64S.png",
+          "matches": [
+            {
+              "id": "mhd-match-vjxm8gheolk9r6o",
+              "title": "Gamba Osaka vs Kashiwa Reysol",
+              "home": "Gamba Osaka",
+              "away": "Kashiwa Reysol",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/91008a96b5de8c75376d17057f89890e.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/d272859d78eb8ca7a14753f4293fbf45.png",
+              "time": "2026-12-16T17:00:00+07:00",
+              "time_label": "16/12 17:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-pxwrxlhyw5yvryk",
+              "title": "Kashima Antlers vs Machida Zelvia",
+              "home": "Kashima Antlers",
+              "away": "Machida Zelvia",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/90ca524b1b1c17911b1bf8e425c8d96d.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/539c489a7bd94dd9d785308fd0f0a6b9.png",
+              "time": "2026-12-16T17:00:00+07:00",
+              "time_label": "16/12 17:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "V League",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/0402fbeb5c375de21ee74f868d2b5f0b.png",
+          "matches": [
+            {
+              "id": "mhd-match-n54qllhnv1y8qvy",
+              "title": "Thep Xanh Nam Dinh FC vs Bac Ninh",
+              "home": "Thep Xanh Nam Dinh FC",
+              "away": "Bac Ninh",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/bc5db4dd418cb566a4475649876b55bb.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/40b7d679de613aedfb80bcaba85fa7e0.png",
+              "time": "2026-12-16T18:00:00+07:00",
+              "time_label": "16/12 18:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-y0or5jh876deqwz",
+              "title": "Song Lam Nghe An vs SHB Da Nang",
+              "home": "Song Lam Nghe An",
+              "away": "SHB Da Nang",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/7f95b001711ce3978d498602e1d2c9fd.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/9eec5ce9b0aa3a7010cf0de17509948a.png",
+              "time": "2026-12-16T18:00:00+07:00",
+              "time_label": "16/12 18:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "Asean Club Championship Shopee Cup",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/6576e6760af08813364f0ed07fdb8fe0.png",
+          "matches": [
+            {
+              "id": "mhd-match-y0or5jh9xln2qwz",
+              "title": "Manila Digger FC vs Buriram United",
+              "home": "Manila Digger FC",
+              "away": "Buriram United",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/0491de17ce3a6a750115e2453356f0ae.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/649a85f258f62ec83a62983488e4b347.png",
+              "time": "2026-12-16T18:00:00+07:00",
+              "time_label": "16/12 18:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-2y8m4zh5l5epql0",
+              "title": "Cong An Ho Chi Minh City vs Kuching City FC",
+              "home": "Cong An Ho Chi Minh City",
+              "away": "Kuching City FC",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/99dd3ac7267c0e3870d9ad785e6f9661.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/81f5727743f8759ae7a99b8d7f2557e3.png",
+              "time": "2026-12-16T18:00:00+07:00",
+              "time_label": "16/12 18:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-965mkyhk9pjzr1g",
+              "title": "Borneo vs Ratchaburi FC",
+              "home": "Borneo",
+              "away": "Ratchaburi FC",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/5a0893c2c8fbdbbf734c07c71c8025b4.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/ca2b8d70931647840c78209be51763a3.png",
+              "time": "2026-12-16T19:00:00+07:00",
+              "time_label": "16/12 19:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "FIFA Intercontinental Cup",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/6e09341bd753021088d8304b435fc087.png",
+          "matches": [
+            {
+              "id": "mhd-match-l7oqdehjnw45r51",
+              "title": "Paris Saint Germain vs Mamelodi Sundowns",
+              "home": "Paris Saint Germain",
+              "away": "Mamelodi Sundowns",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/52b1faac01114db59798b5191df5c925.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/dbd3eb0c75f6349dfbded43a4d9fe0b7.png",
+              "time": "2026-12-16T23:00:00+07:00",
+              "time_label": "16/12 23:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
             }
           ]
         }
@@ -4141,37 +3327,50 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 2,
-      "stream_count": 2,
+      "match_count": 3,
+      "stream_count": 3,
       "leagues": [
         {
-          "name": "phi bịp",
+          "name": "Giải VĐ các CLB Billiards & Snooker Quốc gia 2026 - Cúp VTV10",
           "logo": "",
           "matches": [
             {
-              "id": "mhd-match-choangtv-11434",
-              "title": "owat vs paypay 8/10",
-              "home": "owat",
-              "away": "paypay 8/10",
-              "home_logo": "https://cdn-choangtv.com/img/logo/1797257015867_Philippines.png",
-              "away_logo": "https://cdn-choangtv.com/img/logo/1797257015829_Philippines.png",
-              "time": "2026-12-14T21:00:00+07:00",
-              "time_label": "14/12 21:00",
+              "id": "mhd-match-choangtv-11447",
+              "title": "Lường Đức Thiện vs Nguyễn Văn Dũng (TP HCM)",
+              "home": "Lường Đức Thiện",
+              "away": "Nguyễn Văn Dũng (TP HCM)",
+              "home_logo": "https://cdn-choangtv.com/img/logo/1797303420040_Viá»t Nam.png",
+              "away_logo": "https://cdn-choangtv.com/img/logo/1797303419625_Viá»t Nam.png",
+              "time": "2026-12-15T10:00:00+07:00",
+              "time_label": "15/12 10:00",
               "status": "live",
-              "score": "5-7",
+              "score": "4-5",
               "stream_count": 1
             },
             {
-              "id": "mhd-match-choangtv-11435",
-              "title": "Jerson Cumayas vs Michael Baoanan",
-              "home": "Jerson Cumayas",
-              "away": "Michael Baoanan",
-              "home_logo": "https://cdn-choangtv.com/img/logo/1797259654515_Screenshot 2026-11-24 165734.png",
-              "away_logo": "https://cdn-choangtv.com/img/logo/1797259656477_Screenshot 2026-11-24 165734.png",
-              "time": "2026-12-14T21:47:00+07:00",
-              "time_label": "14/12 21:47",
+              "id": "mhd-match-choangtv-11452",
+              "title": "Ngô Quang Trung (HÀ NỘI) vs Nguyễn Đình Hữu (NGHỆ AN)",
+              "home": "Ngô Quang Trung (HÀ NỘI)",
+              "away": "Nguyễn Đình Hữu (NGHỆ AN)",
+              "home_logo": "https://cdn-choangtv.com/img/logo/1797306438783_Viá»t Nam.png",
+              "away_logo": "https://cdn-choangtv.com/img/logo/1797306439168_Viá»t Nam.png",
+              "time": "2026-12-15T10:00:00+07:00",
+              "time_label": "15/12 10:00",
               "status": "live",
-              "score": "0-0",
+              "score": "4-7",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-choangtv-11453",
+              "title": "Tô Hưng Hà Nội vs Trương Viết Hiệp",
+              "home": "Tô Hưng Hà Nội",
+              "away": "Trương Viết Hiệp",
+              "home_logo": "https://cdn-choangtv.com/img/logo/1797307601934_Viá»t Nam.png",
+              "away_logo": "https://cdn-choangtv.com/img/logo/1797307601648_Viá»t Nam.png",
+              "time": "2026-12-15T11:00:00+07:00",
+              "time_label": "15/12 11:00",
+              "status": "live",
+              "score": "3-3",
               "stream_count": 1
             }
           ]
