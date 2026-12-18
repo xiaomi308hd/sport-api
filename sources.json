@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:00:25.964524+00:00",
+  "updated_at": "2026-12-18T12:15:25.468522+00:00",
   "sources": [
     {
       "id": "chuoichientv",
@@ -1627,7 +1627,7 @@
       "stale": false,
       "error": "",
       "match_count": 100,
-      "stream_count": 310,
+      "stream_count": 312,
       "leagues": [
         {
           "name": "Giải Bóng đá Hạng Nhất Quốc Gia Việt Nam",
@@ -1760,7 +1760,7 @@
               "time_label": "18/12 19:00",
               "status": "live",
               "score": "",
-              "stream_count": 3
+              "stream_count": 4
             },
             {
               "id": "mhd-match-8lk2dir2m86sz73",
@@ -1773,7 +1773,7 @@
               "time_label": "18/12 19:00",
               "status": "live",
               "score": "",
-              "stream_count": 3
+              "stream_count": 4
             }
           ]
         },
@@ -3965,8 +3965,8 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 61,
-      "stream_count": 64,
+      "match_count": 63,
+      "stream_count": 68,
       "leagues": [
         {
           "name": "Malaysian Super League",
@@ -3984,6 +3984,19 @@
               "status": "Second Half",
               "score": "4-0",
               "stream_count": 1
+            },
+            {
+              "id": "mhd-match-l7oqdehgpx7xr51",
+              "title": "Star City Football Club vs DPMM FC",
+              "home": "Star City Football Club",
+              "away": "DPMM FC",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/27d74dd45a5374da142edbe28bef2235.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/25dae24c4bfc4a6fdd53d090a39821dd.png",
+              "time": "2026-12-18T20:00:00+07:00",
+              "time_label": "18/12 20:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
             }
           ]
         },
@@ -4000,9 +4013,9 @@
               "away_logo": "https://global-cdn.cdnx.tech/football/team/a3fa1f2bd7dbd79b0c531417b56647d6.png",
               "time": "2026-12-18T18:00:00+07:00",
               "time_label": "18/12 18:00",
-              "status": "Half Time",
+              "status": "Second Half",
               "score": "0-1",
-              "stream_count": 1
+              "stream_count": 2
             },
             {
               "id": "mhd-match-zp5rzghg8o4nq82",
@@ -4071,8 +4084,8 @@
               "away_logo": "https://global-cdn.cdnx.tech/football/team/77b0c750a04bb6cfebff64e80fd96b11.png",
               "time": "2026-12-18T18:00:00+07:00",
               "time_label": "18/12 18:00",
-              "status": "Half Time",
-              "score": "1-1",
+              "status": "Second Half",
+              "score": "2-1",
               "stream_count": 1
             }
           ]
@@ -4104,7 +4117,7 @@
               "time": "2026-12-18T18:30:00+07:00",
               "time_label": "18/12 18:30",
               "status": "First Half",
-              "score": "1-0",
+              "score": "1-1",
               "stream_count": 1
             },
             {
@@ -4127,6 +4140,19 @@
           "logo": "https://global-cdn.cdnx.tech/football/competition/b1e228ad69b6a2c235047e0a13ceb391.png",
           "matches": [
             {
+              "id": "mhd-match-1l4rjnh9wokjm7v",
+              "title": "Bali United vs PSIM Yogyakarta",
+              "home": "Bali United",
+              "away": "PSIM Yogyakarta",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/09fe2ecf88f68970da755f8655d5da8a.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/1a64731cd883e9d734e29a83301ea849.png",
+              "time": "2026-12-18T19:00:00+07:00",
+              "time_label": "18/12 19:00",
+              "status": "First Half",
+              "score": "1-0",
+              "stream_count": 1
+            },
+            {
               "id": "mhd-match-4jwq2ghn3y7em0v",
               "title": "Persita Tangerang vs Persebaya Surabaya",
               "home": "Persita Tangerang",
@@ -4136,19 +4162,6 @@
               "time": "2026-12-18T19:00:00+07:00",
               "time_label": "18/12 19:00",
               "status": "First Half",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-1l4rjnh9wokjm7v",
-              "title": "Bali United vs PSIM Yogyakarta",
-              "home": "Bali United",
-              "away": "PSIM Yogyakarta",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/09fe2ecf88f68970da755f8655d5da8a.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/1a64731cd883e9d734e29a83301ea849.png",
-              "time": "2026-12-18T19:00:00+07:00",
-              "time_label": "18/12 19:00",
-              "status": "scheduled",
               "score": "0-0",
               "stream_count": 1
             }
@@ -4167,7 +4180,7 @@
               "away_logo": "https://global-cdn.cdnx.tech/football/team/35b6c0380319ef42fd243af73a578cd1.png",
               "time": "2026-12-18T19:00:00+07:00",
               "time_label": "18/12 19:00",
-              "status": "scheduled",
+              "status": "First Half",
               "score": "0-0",
               "stream_count": 1
             }
@@ -4186,9 +4199,9 @@
               "away_logo": "https://global-cdn.cdnx.tech/football/team/df2ae58b9e658494b940b0bd782901b8.png",
               "time": "2026-12-18T19:15:00+07:00",
               "time_label": "18/12 19:15",
-              "status": "scheduled",
+              "status": "First Half",
               "score": "0-0",
-              "stream_count": 1
+              "stream_count": 2
             }
           ]
         },
@@ -4221,6 +4234,25 @@
               "status": "scheduled",
               "score": "0-0",
               "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Jordan Cup",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/28fe29ca21d45f70c379923c2fdde37c.png",
+          "matches": [
+            {
+              "id": "mhd-match-y0or5jh94zj5qwz",
+              "title": "Hay Al‑Amir Hasan vs Al-Ramtha SC",
+              "home": "Hay Al‑Amir Hasan",
+              "away": "Al-Ramtha SC",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/4826e757ca880807dcdd0227f4641292.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/c2e153d0aab300e5ef811234c98cdbe6.png",
+              "time": "2026-12-18T20:00:00+07:00",
+              "time_label": "18/12 20:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
             }
           ]
         },
@@ -4923,8 +4955,8 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 1,
-      "stream_count": 1,
+      "match_count": 2,
+      "stream_count": 2,
       "leagues": [
         {
           "name": "phi bịp",
@@ -4940,7 +4972,20 @@
               "time": "2026-12-18T18:21:00+07:00",
               "time_label": "18/12 18:21",
               "status": "live",
-              "score": "2-2",
+              "score": "2-4",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-choangtv-11643",
+              "title": "AJ Manas vs Edgie Geronimo",
+              "home": "AJ Manas",
+              "away": "Edgie Geronimo",
+              "home_logo": "https://cdn-choangtv.com/img/logo/1797595616439_Screenshot 2026-11-24 165734.png",
+              "away_logo": "https://cdn-choangtv.com/img/logo/1797595618724_Screenshot 2026-11-24 165734.png",
+              "time": "2026-12-18T19:06:00+07:00",
+              "time_label": "18/12 19:06",
+              "status": "live",
+              "score": "0-0",
               "stream_count": 1
             }
           ]
