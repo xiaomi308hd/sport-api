@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:00:26.617473+00:00",
+  "updated_at": "2026-12-20T00:35:40.776222+00:00",
   "sources": [
     {
       "id": "chuoichientv",
@@ -11,118 +11,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 20,
-      "stream_count": 198,
+      "match_count": 19,
+      "stream_count": 189,
       "leagues": [
-        {
-          "name": "Serie A",
-          "logo": "https://media.chuoichientv.net/media/20251115_113434_59a0fece.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "AS Roma vs Juventus",
-              "home": "AS Roma",
-              "away": "Juventus",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125602_12e06f1d.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125602_ea0cc895.png",
-              "time": "2026-12-20T02:45:00+07:00",
-              "time_label": "20/12 02:45",
-              "status": "2h",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "",
-              "title": "Fiorentina vs Bologna",
-              "home": "Fiorentina",
-              "away": "Bologna",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125604_de560c79.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125603_0139810c.png",
-              "time": "2026-12-20T18:30:00+07:00",
-              "time_label": "20/12 18:30",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "",
-              "title": "Torino vs Cagliari",
-              "home": "Torino",
-              "away": "Cagliari",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125600_1f684e4e.png",
-              "time": "2026-12-20T21:00:00+07:00",
-              "time_label": "20/12 21:00",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
-        {
-          "name": "La Liga",
-          "logo": "https://media.chuoichientv.net/media/20251115_113435_320106f9.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "Barcelona vs Real Sociedad",
-              "home": "Barcelona",
-              "away": "Real Sociedad",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125627_f23143f4.png",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "ht",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "",
-              "title": "Rayo Vallecano vs Malaga",
-              "home": "Rayo Vallecano",
-              "away": "Malaga",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125628_9b826173.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
-              "time": "2026-12-20T20:00:00+07:00",
-              "time_label": "20/12 20:00",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "",
-              "title": "Celta Vigo vs Atletico Madrid",
-              "home": "Celta Vigo",
-              "away": "Atletico Madrid",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125624_eb9360f5.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_72c24d7d.png",
-              "time": "2026-12-20T22:15:00+07:00",
-              "time_label": "20/12 22:15",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
-        {
-          "name": "Coupe de France",
-          "logo": "https://media.chuoichientv.net/media/20251115_115433_ae9939de.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "Saint-Pierre Milizac vs Paris Saint Germain",
-              "home": "Saint-Pierre Milizac",
-              "away": "Paris Saint Germain",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130031_7670cc2d.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125513_ca6329d9.png",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "ht",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
         {
           "name": "Cúp Colombia",
           "logo": "https://media.chuoichientv.net/media/20251115_115842_cfba228c.png",
@@ -136,7 +27,7 @@
               "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133535_5cc2515d.png",
               "time": "2026-12-20T06:00:00+07:00",
               "time_label": "20/12 06:00",
-              "status": "ns",
+              "status": "2h",
               "score": "",
               "stream_count": 9
             }
@@ -251,6 +142,96 @@
           ]
         },
         {
+          "name": "Serie A",
+          "logo": "https://media.chuoichientv.net/media/20251115_113434_59a0fece.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Fiorentina vs Bologna",
+              "home": "Fiorentina",
+              "away": "Bologna",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125604_de560c79.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125603_0139810c.png",
+              "time": "2026-12-20T18:30:00+07:00",
+              "time_label": "20/12 18:30",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Torino vs Cagliari",
+              "home": "Torino",
+              "away": "Cagliari",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125604_aafec1fd.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125600_1f684e4e.png",
+              "time": "2026-12-20T21:00:00+07:00",
+              "time_label": "20/12 21:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Atalanta vs Napoli",
+              "home": "Atalanta",
+              "away": "Napoli",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125603_d3cec98d.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125601_1ca3923a.png",
+              "time": "2026-12-21T02:45:00+07:00",
+              "time_label": "21/12 02:45",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            }
+          ]
+        },
+        {
+          "name": "La Liga",
+          "logo": "https://media.chuoichientv.net/media/20251115_113435_320106f9.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Rayo Vallecano vs Malaga",
+              "home": "Rayo Vallecano",
+              "away": "Malaga",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125628_9b826173.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133416_6033b66c.png",
+              "time": "2026-12-20T20:00:00+07:00",
+              "time_label": "20/12 20:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Celta Vigo vs Atletico Madrid",
+              "home": "Celta Vigo",
+              "away": "Atletico Madrid",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125624_eb9360f5.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125622_72c24d7d.png",
+              "time": "2026-12-20T22:15:00+07:00",
+              "time_label": "20/12 22:15",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Deportivo La Coruna vs Real Madrid",
+              "home": "Deportivo La Coruna",
+              "away": "Real Madrid",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133417_d0c889f0.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125625_9a1b10da.png",
+              "time": "2026-12-21T03:00:00+07:00",
+              "time_label": "21/12 03:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            }
+          ]
+        },
+        {
           "name": "Ngoại Hạng Anh",
           "logo": "https://media.chuoichientv.net/media/20251115_112438_ee162444.png",
           "matches": [
@@ -358,254 +339,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 67,
-      "stream_count": 136,
+      "match_count": 63,
+      "stream_count": 128,
       "leagues": [
-        {
-          "name": "German Bundesliga 2",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "VfL Bochum 1848 vs 1. FC Magdeburg",
-              "home": "VfL Bochum 1848",
-              "away": "1. FC Magdeburg",
-              "home_logo": "https://img.cltvap.cc/football/team/51e1cbc15a7ae90e176b1c1dfb096928.png",
-              "away_logo": "https://img.cltvap.cc/football/team/e4dba0e2b72f3f545ece098b91b811a1.png",
-              "time": "2026-12-20T02:30:00+07:00",
-              "time_label": "20/12 02:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Hannover 96 vs 1. FC Kaiserslautern",
-              "home": "Hannover 96",
-              "away": "1. FC Kaiserslautern",
-              "home_logo": "https://img.cltvap.cc/football/team/1800be60204966114d63970b5d0873da.png",
-              "away_logo": "https://img.cltvap.cc/football/team/5d8b2f958223b59ec464a63215087764.png",
-              "time": "2026-12-20T19:30:00+07:00",
-              "time_label": "20/12 19:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Italian Serie A",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "AS Roma vs Juventus",
-              "home": "AS Roma",
-              "away": "Juventus",
-              "home_logo": "https://img.cltvap.cc/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png",
-              "away_logo": "https://img.cltvap.cc/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png",
-              "time": "2026-12-20T02:45:00+07:00",
-              "time_label": "20/12 02:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Fiorentina vs Bologna",
-              "home": "Fiorentina",
-              "away": "Bologna",
-              "home_logo": "https://img.cltvap.cc/football/team/523aa15f3fef481788e7f52de04a458d.png",
-              "away_logo": "https://img.cltvap.cc/football/team/de1764657d2642e0893928e7ed86a19c.png",
-              "time": "2026-12-20T18:30:00+07:00",
-              "time_label": "20/12 18:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Venezia vs Monza",
-              "home": "Venezia",
-              "away": "Monza",
-              "home_logo": "https://img.cltvap.cc/football/team/217846278dae47c8955cf5eaa230e6e8.png",
-              "away_logo": "https://img.cltvap.cc/football/team/4acf18ef058c463a85204bb7ea49dbc7.png",
-              "time": "2026-12-20T21:00:00+07:00",
-              "time_label": "20/12 21:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Torino vs Cagliari",
-              "home": "Torino",
-              "away": "Cagliari",
-              "home_logo": "https://img.cltvap.cc/football/team/a2bb8abc4044455eaebc95b97e4f7192.png",
-              "away_logo": "https://img.cltvap.cc/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png",
-              "time": "2026-12-20T21:00:00+07:00",
-              "time_label": "20/12 21:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Genoa vs Udinese",
-              "home": "Genoa",
-              "away": "Udinese",
-              "home_logo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
-              "away_logo": "https://img.cltvap.cc/football/team/facf1e6e177848b3ac6a9405f2493c33.png",
-              "time": "2026-12-21T00:00:00+07:00",
-              "time_label": "21/12 00:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Atalanta vs Napoli",
-              "home": "Atalanta",
-              "away": "Napoli",
-              "home_logo": "https://img.cltvap.cc/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
-              "away_logo": "https://img.cltvap.cc/football/team/9c738b85e092484ea03b3aab3fd68450.png",
-              "time": "2026-12-21T02:45:00+07:00",
-              "time_label": "21/12 02:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Spanish La Liga",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "FC Barcelona vs Real Sociedad",
-              "home": "FC Barcelona",
-              "away": "Real Sociedad",
-              "home_logo": "https://img.cltvap.cc/football/team/c88eb303b56b45b088944ed95dc3d443.png",
-              "away_logo": "https://img.cltvap.cc/football/team/7a53e6d23881468e94c000bc6db40c3a.png",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Rayo Vallecano vs Malaga",
-              "home": "Rayo Vallecano",
-              "away": "Malaga",
-              "home_logo": "https://img.cltvap.cc/football/team/4ab33f89575c48eca7f3026fcc782b93.png",
-              "away_logo": "https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
-              "time": "2026-12-20T20:00:00+07:00",
-              "time_label": "20/12 20:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "RC Celta vs Atletico Madrid",
-              "home": "RC Celta",
-              "away": "Atletico Madrid",
-              "home_logo": "https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png",
-              "away_logo": "https://img.cltvap.cc/football/team/10cc5b7340144b8eb8238166e64bd62f.png",
-              "time": "2026-12-20T22:15:00+07:00",
-              "time_label": "20/12 22:15",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Deportivo Alavés vs Elche CF",
-              "home": "Deportivo Alavés",
-              "away": "Elche CF",
-              "home_logo": "https://img.cltvap.cc/football/team/4014cd779b8949c5ab21908ea3dcda31.png",
-              "away_logo": "https://img.cltvap.cc/football/team/8ac0fa63d0d04be984b6f7ca57d854e1.png",
-              "time": "2026-12-21T00:30:00+07:00",
-              "time_label": "21/12 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Getafe vs Levante",
-              "home": "Getafe",
-              "away": "Levante",
-              "home_logo": "https://img.cltvap.cc/football/team/46f7af864f494251bb2f5e916d22048a.png",
-              "away_logo": "https://img.cltvap.cc/football/team/2728d4cb86a245d6835a6d2fdbbd3baa.png",
-              "time": "2026-12-21T00:30:00+07:00",
-              "time_label": "21/12 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "RC Deportivo vs Real Madrid",
-              "home": "RC Deportivo",
-              "away": "Real Madrid",
-              "home_logo": "https://img.cltvap.cc/football/team/90b7d421e20d46f5b1c9913504c67ed0.png",
-              "away_logo": "https://img.cltvap.cc/football/team/5d83fbd4a22c445080c53e8ab832a889.png",
-              "time": "2026-12-21T03:00:00+07:00",
-              "time_label": "21/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "Coupe de France",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Saint-Pierre Milizac vs Paris Saint Germain",
-              "home": "Saint-Pierre Milizac",
-              "away": "Paris Saint Germain",
-              "home_logo": "https://img.cltvap.cc/football/team/22950ed1ccbbee91cffe4791cfa27901.png",
-              "away_logo": "https://img.cltvap.cc/football/team/52b1faac01114db59798b5191df5c925.png",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Lyon vs Nancy",
-              "home": "Lyon",
-              "away": "Nancy",
-              "home_logo": "https://img.cltvap.cc/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png",
-              "away_logo": "https://img.cltvap.cc/football/team/bc6a3878c6c35a50764da297004493e1.png",
-              "time": "2026-12-20T20:45:00+07:00",
-              "time_label": "20/12 20:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Paris FC vs Sochaux",
-              "home": "Paris FC",
-              "away": "Sochaux",
-              "home_logo": "https://img.cltvap.cc/football/team/2687f671f7874ff6b42f079842b73d9f.png",
-              "away_logo": "https://img.cltvap.cc/football/team/a1591aae4ee4d750684ee71c6c78a332.png",
-              "time": "2026-12-20T20:45:00+07:00",
-              "time_label": "20/12 20:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
         {
           "name": "Colombian Copa BetPlay DIMAYOR",
           "logo": "",
@@ -940,6 +676,77 @@
           ]
         },
         {
+          "name": "Italian Serie A",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Fiorentina vs Bologna",
+              "home": "Fiorentina",
+              "away": "Bologna",
+              "home_logo": "https://img.cltvap.cc/football/team/523aa15f3fef481788e7f52de04a458d.png",
+              "away_logo": "https://img.cltvap.cc/football/team/de1764657d2642e0893928e7ed86a19c.png",
+              "time": "2026-12-20T18:30:00+07:00",
+              "time_label": "20/12 18:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Venezia vs Monza",
+              "home": "Venezia",
+              "away": "Monza",
+              "home_logo": "https://img.cltvap.cc/football/team/217846278dae47c8955cf5eaa230e6e8.png",
+              "away_logo": "https://img.cltvap.cc/football/team/4acf18ef058c463a85204bb7ea49dbc7.png",
+              "time": "2026-12-20T21:00:00+07:00",
+              "time_label": "20/12 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Torino vs Cagliari",
+              "home": "Torino",
+              "away": "Cagliari",
+              "home_logo": "https://img.cltvap.cc/football/team/a2bb8abc4044455eaebc95b97e4f7192.png",
+              "away_logo": "https://img.cltvap.cc/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png",
+              "time": "2026-12-20T21:00:00+07:00",
+              "time_label": "20/12 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Genoa vs Udinese",
+              "home": "Genoa",
+              "away": "Udinese",
+              "home_logo": "https://img.cltvap.cc/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
+              "away_logo": "https://img.cltvap.cc/football/team/facf1e6e177848b3ac6a9405f2493c33.png",
+              "time": "2026-12-21T00:00:00+07:00",
+              "time_label": "21/12 00:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Atalanta vs Napoli",
+              "home": "Atalanta",
+              "away": "Napoli",
+              "home_logo": "https://img.cltvap.cc/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
+              "away_logo": "https://img.cltvap.cc/football/team/9c738b85e092484ea03b3aab3fd68450.png",
+              "time": "2026-12-21T02:45:00+07:00",
+              "time_label": "21/12 02:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
           "name": "Scottish Premiership",
           "logo": "",
           "matches": [
@@ -952,6 +759,128 @@
               "away_logo": "https://img.cltvap.cc/football/team/4952d00987ef86afeda3204d66ac3fd6.png",
               "time": "2026-12-20T19:00:00+07:00",
               "time_label": "20/12 19:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "German Bundesliga 2",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Hannover 96 vs 1. FC Kaiserslautern",
+              "home": "Hannover 96",
+              "away": "1. FC Kaiserslautern",
+              "home_logo": "https://img.cltvap.cc/football/team/1800be60204966114d63970b5d0873da.png",
+              "away_logo": "https://img.cltvap.cc/football/team/5d8b2f958223b59ec464a63215087764.png",
+              "time": "2026-12-20T19:30:00+07:00",
+              "time_label": "20/12 19:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Spanish La Liga",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Rayo Vallecano vs Malaga",
+              "home": "Rayo Vallecano",
+              "away": "Malaga",
+              "home_logo": "https://img.cltvap.cc/football/team/4ab33f89575c48eca7f3026fcc782b93.png",
+              "away_logo": "https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
+              "time": "2026-12-20T20:00:00+07:00",
+              "time_label": "20/12 20:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "RC Celta vs Atletico Madrid",
+              "home": "RC Celta",
+              "away": "Atletico Madrid",
+              "home_logo": "https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png",
+              "away_logo": "https://img.cltvap.cc/football/team/10cc5b7340144b8eb8238166e64bd62f.png",
+              "time": "2026-12-20T22:15:00+07:00",
+              "time_label": "20/12 22:15",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Deportivo Alavés vs Elche CF",
+              "home": "Deportivo Alavés",
+              "away": "Elche CF",
+              "home_logo": "https://img.cltvap.cc/football/team/4014cd779b8949c5ab21908ea3dcda31.png",
+              "away_logo": "https://img.cltvap.cc/football/team/8ac0fa63d0d04be984b6f7ca57d854e1.png",
+              "time": "2026-12-21T00:30:00+07:00",
+              "time_label": "21/12 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Getafe vs Levante",
+              "home": "Getafe",
+              "away": "Levante",
+              "home_logo": "https://img.cltvap.cc/football/team/46f7af864f494251bb2f5e916d22048a.png",
+              "away_logo": "https://img.cltvap.cc/football/team/2728d4cb86a245d6835a6d2fdbbd3baa.png",
+              "time": "2026-12-21T00:30:00+07:00",
+              "time_label": "21/12 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "RC Deportivo vs Real Madrid",
+              "home": "RC Deportivo",
+              "away": "Real Madrid",
+              "home_logo": "https://img.cltvap.cc/football/team/90b7d421e20d46f5b1c9913504c67ed0.png",
+              "away_logo": "https://img.cltvap.cc/football/team/5d83fbd4a22c445080c53e8ab832a889.png",
+              "time": "2026-12-21T03:00:00+07:00",
+              "time_label": "21/12 03:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Coupe de France",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Lyon vs Nancy",
+              "home": "Lyon",
+              "away": "Nancy",
+              "home_logo": "https://img.cltvap.cc/football/team/aa3497ccbc2348199cbfcf3c9f9d9dec.png",
+              "away_logo": "https://img.cltvap.cc/football/team/bc6a3878c6c35a50764da297004493e1.png",
+              "time": "2026-12-20T20:45:00+07:00",
+              "time_label": "20/12 20:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Paris FC vs Sochaux",
+              "home": "Paris FC",
+              "away": "Sochaux",
+              "home_logo": "https://img.cltvap.cc/football/team/2687f671f7874ff6b42f079842b73d9f.png",
+              "away_logo": "https://img.cltvap.cc/football/team/a1591aae4ee4d750684ee71c6c78a332.png",
+              "time": "2026-12-20T20:45:00+07:00",
+              "time_label": "20/12 20:45",
               "status": "scheduled",
               "score": "",
               "stream_count": 2
@@ -1431,453 +1360,8 @@
       "stale": false,
       "error": "",
       "match_count": 100,
-      "stream_count": 315,
+      "stream_count": 311,
       "leagues": [
-        {
-          "name": "Giải bóng đá Hạng hai Đức",
-          "logo": "https://img.cltvap.cc/football/competition/eab6e349cf5811408c0628a774724869.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-wv78xivr5nrsokr",
-              "title": "VfL Bochum vs CLB Magdeburg",
-              "home": "VfL Bochum",
-              "away": "CLB Magdeburg",
-              "home_logo": "https://img.cltvap.cc/football/team/51e1cbc15a7ae90e176b1c1dfb096928.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/e4dba0e2b72f3f545ece098b91b811a1.png!w80",
-              "time": "2026-12-20T02:30:00+07:00",
-              "time_label": "20/12 02:30",
-              "status": "live",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-jr7owip4vn9igq0",
-              "title": "Hannover 96 vs CLB Kaiserslautern",
-              "home": "Hannover 96",
-              "away": "CLB Kaiserslautern",
-              "home_logo": "https://img.cltvap.cc/football/team/1800be60204966114d63970b5d0873da.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/6544eff3f60d98faf65649c8bf1c81eb.png!w80",
-              "time": "2026-12-20T19:30:00+07:00",
-              "time_label": "20/12 19:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-ndkz6i301rvuxq3",
-              "title": "Darmstadt vs Greuther Furth",
-              "home": "Darmstadt",
-              "away": "Greuther Furth",
-              "home_logo": "https://img.cltvap.cc/football/team/da5997a60373a56628e684ae3c16f2c8.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/fb6a5a8355f76699d49ce7b6446885ef.png!w80",
-              "time": "2026-12-20T19:30:00+07:00",
-              "time_label": "20/12 19:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-34kgmio6dmlfeko",
-              "title": "Heidenheimer vs Braunschweig",
-              "home": "Heidenheimer",
-              "away": "Braunschweig",
-              "home_logo": "https://img.cltvap.cc/football/team/65ee743f20fa7db286fdeda4d33c6980.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/0a38b45c20a019398526a4944553f8e6.png!w80",
-              "time": "2026-12-20T19:30:00+07:00",
-              "time_label": "20/12 19:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải bóng đá Serie A Italia",
-          "logo": "https://img.cltvap.cc/football/competition/6b38f4015a6b3309ad9462e6ce27ae99.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-69759igeyw3tgk2",
-              "title": "A.S. Roma vs Juventus F.C.",
-              "home": "A.S. Roma",
-              "away": "Juventus F.C.",
-              "home_logo": "https://img.cltvap.cc/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/dc0e43b95c6676c54415bac168472aa4.png!w80",
-              "time": "2026-12-20T02:45:00+07:00",
-              "time_label": "20/12 02:45",
-              "status": "live",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-l6kegi8nzoguv75",
-              "title": "ACF Fiorentina vs Bologna F.C. 1909",
-              "home": "ACF Fiorentina",
-              "away": "Bologna F.C. 1909",
-              "home_logo": "https://img.cltvap.cc/football/team/858d87ded0cce014bae0c9681af48524.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/c31f023a2cc8adbcc3e24344d81b9609.png!w80",
-              "time": "2026-12-20T18:30:00+07:00",
-              "time_label": "20/12 18:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-m2q15izx2o1he76",
-              "title": "Torino F.C. vs CLB Cagliari",
-              "home": "Torino F.C.",
-              "away": "CLB Cagliari",
-              "home_logo": "https://img.cltvap.cc/football/team/f0856c1b16c32245a8d2c702ffe89ac5.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/dba65c184e03c860ed919ce192b86c5e.png!w80",
-              "time": "2026-12-20T21:00:00+07:00",
-              "time_label": "20/12 21:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-oj7x9ixjr40f47g",
-              "title": "CLB Venezia vs A.C. Monza",
-              "home": "CLB Venezia",
-              "away": "A.C. Monza",
-              "home_logo": "https://img.cltvap.cc/football/team/3e724dc0e6fffd01a630b65af348fab6.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/18ccab720cfda6be0c39fef579c13c5a.png!w80",
-              "time": "2026-12-20T21:00:00+07:00",
-              "time_label": "20/12 21:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-jek33i8r62lb9ko",
-              "title": "CLB Genoa vs Udinese Calcio",
-              "home": "CLB Genoa",
-              "away": "Udinese Calcio",
-              "home_logo": "https://img.cltvap.cc/football/team/51474fb68c7da46b9c20ebddccec7766.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/c7140efe06d93642fcc9805077c49aa5.png!w80",
-              "time": "2026-12-21T00:00:00+07:00",
-              "time_label": "21/12 00:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-527r3i4xeo5h47e",
-              "title": "Atalanta B.C. vs S.S.C. Napoli",
-              "home": "Atalanta B.C.",
-              "away": "S.S.C. Napoli",
-              "home_logo": "https://img.cltvap.cc/football/team/45c9647899b8bf2fb6f988c6c33b964c.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/37ed13d27edccd30e053167962c02b3a.png!w80",
-              "time": "2026-12-21T02:45:00+07:00",
-              "time_label": "21/12 02:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải Bóng đá Vô địch Quốc gia Tây Ban Nha",
-          "logo": "https://img.cltvap.cc/football/competition/1fbbb4be3b47d9465c5badecc3122e07.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-9gklzi1dv41tm7x",
-              "title": "FC Barcelona vs Real Sociedad",
-              "home": "FC Barcelona",
-              "away": "Real Sociedad",
-              "home_logo": "https://img.cltvap.cc/football/team/f378eb1ea04e53999b89051aa3244de6.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/579db6e95905545973035e6eab8df2cd.png!w80",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 6
-            },
-            {
-              "id": "mhd-match-wv78xivrn8gaokr",
-              "title": "Rayo Vallecano vs Malaga",
-              "home": "Rayo Vallecano",
-              "away": "Malaga",
-              "home_logo": "https://img.cltvap.cc/football/team/5005d8feab109ce64e40beb98073cc1f.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/9c7c68ee0cad47be69a9d57e43261484.png!w80",
-              "time": "2026-12-20T20:00:00+07:00",
-              "time_label": "20/12 20:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-o17pjiodejyby7j",
-              "title": "Celta Vigo vs Atlético Madrid",
-              "home": "Celta Vigo",
-              "away": "Atlético Madrid",
-              "home_logo": "https://img.cltvap.cc/football/team/fd954d083ee85a6f1a3f2471dc756242.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/390977b0421bce136c562057ea171ecf.png!w80",
-              "time": "2026-12-20T22:15:00+07:00",
-              "time_label": "20/12 22:15",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-oj7x9ixlynds47g",
-              "title": "Alaves vs Elche",
-              "home": "Alaves",
-              "away": "Elche",
-              "home_logo": "https://img.cltvap.cc/football/team/fffbebaa7a0c3c2db7e8d637a3de1811.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/e5ecd0553885f1a3af731758dddce2ec.png!w80",
-              "time": "2026-12-21T00:30:00+07:00",
-              "time_label": "21/12 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-ndkz6i30rl2bxq3",
-              "title": "Getafe CF vs CLB Levante",
-              "home": "Getafe CF",
-              "away": "CLB Levante",
-              "home_logo": "https://img.cltvap.cc/football/team/36bf5bf0c8fdf08c1270124808f060e1.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/13e2038bd23a38ce32a3eb259c8bf7d8.png!w80",
-              "time": "2026-12-21T00:30:00+07:00",
-              "time_label": "21/12 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-jr7owip42rrcgq0",
-              "title": "Dep. La Coruna vs Real Madrid CF",
-              "home": "Dep. La Coruna",
-              "away": "Real Madrid CF",
-              "home_logo": "https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/7dacaa934fe4be00f23c1e209b5ef947.png!w80",
-              "time": "2026-12-21T03:00:00+07:00",
-              "time_label": "21/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 6
-            }
-          ]
-        },
-        {
-          "name": "Cúp bóng đá Pháp",
-          "logo": "https://img.cltvap.cc/football/competition/5598719801fa02e53b44827f791be316.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-vrqwni08e6mu4qn",
-              "title": "St Pierre Milizac vs Paris Saint-Germain",
-              "home": "St Pierre Milizac",
-              "away": "Paris Saint-Germain",
-              "home_logo": "https://img.cltvap.cc/football/team/22950ed1ccbbee91cffe4791cfa27901.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/3b720f181ce9993f9422d276acf7b292.png!w80",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "mhd-match-ndqmli9z0dnurkv",
-              "title": "Olympique Lyonnais vs CLB Nancy",
-              "home": "Olympique Lyonnais",
-              "away": "CLB Nancy",
-              "home_logo": "https://img.cltvap.cc/football/team/92fb3cf79ea2ba919b94b04668e13491.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/bc6a3878c6c35a50764da297004493e1.png!w80",
-              "time": "2026-12-20T20:45:00+07:00",
-              "time_label": "20/12 20:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-j374oi4dzvmtgqo",
-              "title": "Paris FC vs Sochaux",
-              "home": "Paris FC",
-              "away": "Sochaux",
-              "home_logo": "https://img.cltvap.cc/football/team/83a982f8219a768e7cd29d1ac765b199.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/a1591aae4ee4d750684ee71c6c78a332.png!w80",
-              "time": "2026-12-20T20:45:00+07:00",
-              "time_label": "20/12 20:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-jr7owiylzndtgq0",
-              "title": "RC Lens vs Reipertswiller",
-              "home": "RC Lens",
-              "away": "Reipertswiller",
-              "home_logo": "https://img.cltvap.cc/football/team/b8c5038ebb0e21b09a72008b7cb6219f.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/34ae56f3f5bf4297ff53b1c342628f91.png!w80",
-              "time": "2026-12-21T03:00:00+07:00",
-              "time_label": "21/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải Bóng đá Vô địch Quốc gia Hà Lan",
-          "logo": "https://img.cltvap.cc/football/competition/280e7df640872c99064a56a3361450a9.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-527r3i4xmmvh47e",
-              "title": "Utrecht vs SC Heerenveen",
-              "home": "Utrecht",
-              "away": "SC Heerenveen",
-              "home_logo": "https://img.cltvap.cc/football/team/181ee8709b75f543a1cf4c943ae3304b.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/c2cd1a6cdd056ae31e0712d5f4f97c9b.png!w80",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "mhd-match-o17pjiom3e5iy7j",
-              "title": "CLB NEC Nijmegen vs Den Haag",
-              "home": "CLB NEC Nijmegen",
-              "away": "Den Haag",
-              "home_logo": "https://img.cltvap.cc/football/team/d22de494a1ff648e90892c249c5aed12.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/3dbce6bb7b1adc861642a7a1fc9b3796.png!w80",
-              "time": "2026-12-20T18:15:00+07:00",
-              "time_label": "20/12 18:15",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-oj7x9ixj8y5f47g",
-              "title": "Feyenoord vs Twente",
-              "home": "Feyenoord",
-              "away": "Twente",
-              "home_logo": "https://img.cltvap.cc/football/team/44073f2d2c979a9388f98505ac3b754d.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/7a2d0c79dd5d8589167c88684ac55aca.png!w80",
-              "time": "2026-12-20T20:30:00+07:00",
-              "time_label": "20/12 20:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-m2q15izxm9lae76",
-              "title": "Cambuur vs Groningen",
-              "home": "Cambuur",
-              "away": "Groningen",
-              "home_logo": "https://img.cltvap.cc/football/team/d5cd028beef8bae114183a2635742176.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/98a1646fa8a5b6f02b0505cf3857f6d5.png!w80",
-              "time": "2026-12-20T20:30:00+07:00",
-              "time_label": "20/12 20:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-vmqy9iv9drghgk9",
-              "title": "Go Ahead Eagles vs Câu lạc bộ AFC Ajax",
-              "home": "Go Ahead Eagles",
-              "away": "Câu lạc bộ AFC Ajax",
-              "home_logo": "https://img.cltvap.cc/football/team/acc42732b97d91016e37952666003417.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/187929503752357480bce47813a9741f.png!w80",
-              "time": "2026-12-20T22:45:00+07:00",
-              "time_label": "20/12 22:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-jr7owip8nnxigq0",
-              "title": "PSV Eindhoven vs PEC Zwolle",
-              "home": "PSV Eindhoven",
-              "away": "PEC Zwolle",
-              "home_logo": "https://img.cltvap.cc/football/team/cad5af4d1ff0e6f3119af3d273d95d31.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/4e806cd5495e72600ef1123c1c138aa0.png!w80",
-              "time": "2026-12-21T02:00:00+07:00",
-              "time_label": "21/12 02:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha",
-          "logo": "https://img.cltvap.cc/football/competition/944fcefc160f78322ddcc68ec995040e.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-jr7owip9dmpigq0",
-              "title": "Arouca vs Casa Pia AC",
-              "home": "Arouca",
-              "away": "Casa Pia AC",
-              "home_logo": "https://img.cltvap.cc/football/team/04de5924a46acce3fb629534c4e039be.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/0ee6b6e8c21275bb7a79e64c4baf90c1.png!w80",
-              "time": "2026-12-20T03:30:00+07:00",
-              "time_label": "20/12 03:30",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "mhd-match-wv78xiv96ezhokr",
-              "title": "CLB Nacional vs Moreirense",
-              "home": "CLB Nacional",
-              "away": "Moreirense",
-              "home_logo": "https://img.cltvap.cc/football/team/783ce34336f24424a273c5c2403a3cb1.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/ee5b1bcc98e7232350988a477974fb26.png!w80",
-              "time": "2026-12-20T22:30:00+07:00",
-              "time_label": "20/12 22:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-ndkz6i34o6daxq3",
-              "title": "Estrela vs Maritimo",
-              "home": "Estrela",
-              "away": "Maritimo",
-              "home_logo": "https://img.cltvap.cc/football/team/606eca9e363f1c1e62542f8b23fdc71a.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/a5caa04e895b6b33ba8e816522795c30.png!w80",
-              "time": "2026-12-21T01:00:00+07:00",
-              "time_label": "21/12 01:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-34kgmio8pw8heko",
-              "title": "Santa Clara vs Vitoria Guimaraes",
-              "home": "Santa Clara",
-              "away": "Vitoria Guimaraes",
-              "home_logo": "https://img.cltvap.cc/football/team/0c5162e7f8371cb6972ca6413bf228e8.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/ad97b71fe0d8df0e60f7c534fee24132.png!w80",
-              "time": "2026-12-21T03:30:00+07:00",
-              "time_label": "21/12 03:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Cúp Thách thức Vô địch Argentina",
-          "logo": "https://img.cltvap.cc/football/competition/2c2966fa9b00775b1d905edc0ee8c9c6.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-g6763ipdlzoco7r",
-              "title": "River Plate vs Belgrano",
-              "home": "River Plate",
-              "away": "Belgrano",
-              "home_logo": "https://img.cltvap.cc/football/team/c7aa5e458bdcad0051f6786ff93c48ed.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/f24c6d2696f439d43875fba52100991d.png!w80",
-              "time": "2026-12-20T05:30:00+07:00",
-              "time_label": "20/12 05:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
         {
           "name": "Cúp Colombia",
           "logo": "https://img.cltvap.cc/football/competition/d280a6d7e9637bc02b3b64511474c3f0.png!w80",
@@ -1891,9 +1375,9 @@
               "away_logo": "https://img.cltvap.cc/football/team/ed6ae7fa894cb5bdbccfd605d1d6ad04.png!w80",
               "time": "2026-12-20T06:00:00+07:00",
               "time_label": "20/12 06:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
-              "stream_count": 3
+              "stream_count": 4
             }
           ]
         },
@@ -1910,7 +1394,7 @@
               "away_logo": "https://img.cltvap.cc/basketball/team/4512175b1415f69816e816160093bcc0.png!w80",
               "time": "2026-12-20T06:00:00+07:00",
               "time_label": "20/12 06:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
               "stream_count": 3
             },
@@ -1923,7 +1407,7 @@
               "away_logo": "https://img.cltvap.cc/basketball/team/0dc24d08ef0b5584e0b70f967db64b36.png!w80",
               "time": "2026-12-20T07:00:00+07:00",
               "time_label": "20/12 07:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
               "stream_count": 3
             },
@@ -1936,7 +1420,7 @@
               "away_logo": "https://img.cltvap.cc/basketball/team/f15ed15d914b6a608e9a396f03c755b0.png!w80",
               "time": "2026-12-20T08:00:00+07:00",
               "time_label": "20/12 08:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
               "stream_count": 3
             },
@@ -2085,9 +1569,9 @@
               "away_logo": "https://img.cltvap.cc/football/team/505365bf79d6e38406333c99613ca975.png!w80",
               "time": "2026-12-20T07:00:00+07:00",
               "time_label": "20/12 07:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
-              "stream_count": 3
+              "stream_count": 4
             }
           ]
         },
@@ -2104,7 +1588,7 @@
               "away_logo": "https://img.cltvap.cc/football/team/35471db87e4db1631fafc7aa8021dbba.png!w80",
               "time": "2026-12-20T08:00:00+07:00",
               "time_label": "20/12 08:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
               "stream_count": 3
             }
@@ -2490,6 +1974,148 @@
           ]
         },
         {
+          "name": "Giải Bóng đá Vô địch Quốc gia Hà Lan",
+          "logo": "https://img.cltvap.cc/football/competition/280e7df640872c99064a56a3361450a9.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-o17pjiom3e5iy7j",
+              "title": "CLB NEC Nijmegen vs Den Haag",
+              "home": "CLB NEC Nijmegen",
+              "away": "Den Haag",
+              "home_logo": "https://img.cltvap.cc/football/team/d22de494a1ff648e90892c249c5aed12.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/3dbce6bb7b1adc861642a7a1fc9b3796.png!w80",
+              "time": "2026-12-20T18:15:00+07:00",
+              "time_label": "20/12 18:15",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-oj7x9ixj8y5f47g",
+              "title": "Feyenoord vs Twente",
+              "home": "Feyenoord",
+              "away": "Twente",
+              "home_logo": "https://img.cltvap.cc/football/team/44073f2d2c979a9388f98505ac3b754d.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/7a2d0c79dd5d8589167c88684ac55aca.png!w80",
+              "time": "2026-12-20T20:30:00+07:00",
+              "time_label": "20/12 20:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-m2q15izxm9lae76",
+              "title": "Cambuur vs Groningen",
+              "home": "Cambuur",
+              "away": "Groningen",
+              "home_logo": "https://img.cltvap.cc/football/team/d5cd028beef8bae114183a2635742176.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/98a1646fa8a5b6f02b0505cf3857f6d5.png!w80",
+              "time": "2026-12-20T20:30:00+07:00",
+              "time_label": "20/12 20:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-vmqy9iv9drghgk9",
+              "title": "Go Ahead Eagles vs Câu lạc bộ AFC Ajax",
+              "home": "Go Ahead Eagles",
+              "away": "Câu lạc bộ AFC Ajax",
+              "home_logo": "https://img.cltvap.cc/football/team/acc42732b97d91016e37952666003417.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/187929503752357480bce47813a9741f.png!w80",
+              "time": "2026-12-20T22:45:00+07:00",
+              "time_label": "20/12 22:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-jr7owip8nnxigq0",
+              "title": "PSV Eindhoven vs PEC Zwolle",
+              "home": "PSV Eindhoven",
+              "away": "PEC Zwolle",
+              "home_logo": "https://img.cltvap.cc/football/team/cad5af4d1ff0e6f3119af3d273d95d31.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/4e806cd5495e72600ef1123c1c138aa0.png!w80",
+              "time": "2026-12-21T02:00:00+07:00",
+              "time_label": "21/12 02:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải bóng đá Serie A Italia",
+          "logo": "https://img.cltvap.cc/football/competition/6b38f4015a6b3309ad9462e6ce27ae99.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-l6kegi8nzoguv75",
+              "title": "ACF Fiorentina vs Bologna F.C. 1909",
+              "home": "ACF Fiorentina",
+              "away": "Bologna F.C. 1909",
+              "home_logo": "https://img.cltvap.cc/football/team/858d87ded0cce014bae0c9681af48524.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/c31f023a2cc8adbcc3e24344d81b9609.png!w80",
+              "time": "2026-12-20T18:30:00+07:00",
+              "time_label": "20/12 18:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-m2q15izx2o1he76",
+              "title": "Torino F.C. vs CLB Cagliari",
+              "home": "Torino F.C.",
+              "away": "CLB Cagliari",
+              "home_logo": "https://img.cltvap.cc/football/team/f0856c1b16c32245a8d2c702ffe89ac5.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/dba65c184e03c860ed919ce192b86c5e.png!w80",
+              "time": "2026-12-20T21:00:00+07:00",
+              "time_label": "20/12 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-oj7x9ixjr40f47g",
+              "title": "CLB Venezia vs A.C. Monza",
+              "home": "CLB Venezia",
+              "away": "A.C. Monza",
+              "home_logo": "https://img.cltvap.cc/football/team/3e724dc0e6fffd01a630b65af348fab6.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/18ccab720cfda6be0c39fef579c13c5a.png!w80",
+              "time": "2026-12-20T21:00:00+07:00",
+              "time_label": "20/12 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-jek33i8r62lb9ko",
+              "title": "CLB Genoa vs Udinese Calcio",
+              "home": "CLB Genoa",
+              "away": "Udinese Calcio",
+              "home_logo": "https://img.cltvap.cc/football/team/51474fb68c7da46b9c20ebddccec7766.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/c7140efe06d93642fcc9805077c49aa5.png!w80",
+              "time": "2026-12-21T00:00:00+07:00",
+              "time_label": "21/12 00:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-527r3i4xeo5h47e",
+              "title": "Atalanta B.C. vs S.S.C. Napoli",
+              "home": "Atalanta B.C.",
+              "away": "S.S.C. Napoli",
+              "home_logo": "https://img.cltvap.cc/football/team/45c9647899b8bf2fb6f988c6c33b964c.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/37ed13d27edccd30e053167962c02b3a.png!w80",
+              "time": "2026-12-21T02:45:00+07:00",
+              "time_label": "21/12 02:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
           "name": "Giải bóng rổ nam Trung Quốc",
           "logo": "https://img.cltvap.cc/basketball/competition/36660e389d505b7a95c1bf4a3da3e384.png!w80",
           "matches": [
@@ -2560,6 +2186,167 @@
               "away_logo": "https://img.cltvap.cc/football/team/eaf06359f42dcf69c7ac660731511239.png!w80",
               "time": "2026-12-20T21:30:00+07:00",
               "time_label": "20/12 21:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải bóng đá Hạng hai Đức",
+          "logo": "https://img.cltvap.cc/football/competition/eab6e349cf5811408c0628a774724869.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-jr7owip4vn9igq0",
+              "title": "Hannover 96 vs CLB Kaiserslautern",
+              "home": "Hannover 96",
+              "away": "CLB Kaiserslautern",
+              "home_logo": "https://img.cltvap.cc/football/team/1800be60204966114d63970b5d0873da.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/6544eff3f60d98faf65649c8bf1c81eb.png!w80",
+              "time": "2026-12-20T19:30:00+07:00",
+              "time_label": "20/12 19:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-ndkz6i301rvuxq3",
+              "title": "Darmstadt vs Greuther Furth",
+              "home": "Darmstadt",
+              "away": "Greuther Furth",
+              "home_logo": "https://img.cltvap.cc/football/team/da5997a60373a56628e684ae3c16f2c8.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/fb6a5a8355f76699d49ce7b6446885ef.png!w80",
+              "time": "2026-12-20T19:30:00+07:00",
+              "time_label": "20/12 19:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-34kgmio6dmlfeko",
+              "title": "Heidenheimer vs Braunschweig",
+              "home": "Heidenheimer",
+              "away": "Braunschweig",
+              "home_logo": "https://img.cltvap.cc/football/team/65ee743f20fa7db286fdeda4d33c6980.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/0a38b45c20a019398526a4944553f8e6.png!w80",
+              "time": "2026-12-20T19:30:00+07:00",
+              "time_label": "20/12 19:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải Bóng đá Vô địch Quốc gia Tây Ban Nha",
+          "logo": "https://img.cltvap.cc/football/competition/1fbbb4be3b47d9465c5badecc3122e07.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-wv78xivrn8gaokr",
+              "title": "Rayo Vallecano vs Malaga",
+              "home": "Rayo Vallecano",
+              "away": "Malaga",
+              "home_logo": "https://img.cltvap.cc/football/team/5005d8feab109ce64e40beb98073cc1f.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/9c7c68ee0cad47be69a9d57e43261484.png!w80",
+              "time": "2026-12-20T20:00:00+07:00",
+              "time_label": "20/12 20:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-o17pjiodejyby7j",
+              "title": "Celta Vigo vs Atlético Madrid",
+              "home": "Celta Vigo",
+              "away": "Atlético Madrid",
+              "home_logo": "https://img.cltvap.cc/football/team/fd954d083ee85a6f1a3f2471dc756242.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/390977b0421bce136c562057ea171ecf.png!w80",
+              "time": "2026-12-20T22:15:00+07:00",
+              "time_label": "20/12 22:15",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-oj7x9ixlynds47g",
+              "title": "Alaves vs Elche",
+              "home": "Alaves",
+              "away": "Elche",
+              "home_logo": "https://img.cltvap.cc/football/team/fffbebaa7a0c3c2db7e8d637a3de1811.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/e5ecd0553885f1a3af731758dddce2ec.png!w80",
+              "time": "2026-12-21T00:30:00+07:00",
+              "time_label": "21/12 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-ndkz6i30rl2bxq3",
+              "title": "Getafe CF vs CLB Levante",
+              "home": "Getafe CF",
+              "away": "CLB Levante",
+              "home_logo": "https://img.cltvap.cc/football/team/36bf5bf0c8fdf08c1270124808f060e1.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/13e2038bd23a38ce32a3eb259c8bf7d8.png!w80",
+              "time": "2026-12-21T00:30:00+07:00",
+              "time_label": "21/12 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-jr7owip42rrcgq0",
+              "title": "Dep. La Coruna vs Real Madrid CF",
+              "home": "Dep. La Coruna",
+              "away": "Real Madrid CF",
+              "home_logo": "https://img.cltvap.cc/football/team/e28443c9a1a5b87394ed79c3690ebbd7.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/7dacaa934fe4be00f23c1e209b5ef947.png!w80",
+              "time": "2026-12-21T03:00:00+07:00",
+              "time_label": "21/12 03:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 6
+            }
+          ]
+        },
+        {
+          "name": "Cúp bóng đá Pháp",
+          "logo": "https://img.cltvap.cc/football/competition/5598719801fa02e53b44827f791be316.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-ndqmli9z0dnurkv",
+              "title": "Olympique Lyonnais vs CLB Nancy",
+              "home": "Olympique Lyonnais",
+              "away": "CLB Nancy",
+              "home_logo": "https://img.cltvap.cc/football/team/92fb3cf79ea2ba919b94b04668e13491.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/bc6a3878c6c35a50764da297004493e1.png!w80",
+              "time": "2026-12-20T20:45:00+07:00",
+              "time_label": "20/12 20:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-j374oi4dzvmtgqo",
+              "title": "Paris FC vs Sochaux",
+              "home": "Paris FC",
+              "away": "Sochaux",
+              "home_logo": "https://img.cltvap.cc/football/team/83a982f8219a768e7cd29d1ac765b199.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/a1591aae4ee4d750684ee71c6c78a332.png!w80",
+              "time": "2026-12-20T20:45:00+07:00",
+              "time_label": "20/12 20:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-jr7owiylzndtgq0",
+              "title": "RC Lens vs Reipertswiller",
+              "home": "RC Lens",
+              "away": "Reipertswiller",
+              "home_logo": "https://img.cltvap.cc/football/team/b8c5038ebb0e21b09a72008b7cb6219f.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/34ae56f3f5bf4297ff53b1c342628f91.png!w80",
+              "time": "2026-12-21T03:00:00+07:00",
+              "time_label": "21/12 03:00",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
@@ -2663,6 +2450,51 @@
               "away_logo": "https://img.cltvap.cc/football/team/89cdadf6cf1eb6f8d2507de1e01f806c.png!w80",
               "time": "2026-12-21T01:30:00+07:00",
               "time_label": "21/12 01:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha",
+          "logo": "https://img.cltvap.cc/football/competition/944fcefc160f78322ddcc68ec995040e.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-wv78xiv96ezhokr",
+              "title": "CLB Nacional vs Moreirense",
+              "home": "CLB Nacional",
+              "away": "Moreirense",
+              "home_logo": "https://img.cltvap.cc/football/team/783ce34336f24424a273c5c2403a3cb1.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/ee5b1bcc98e7232350988a477974fb26.png!w80",
+              "time": "2026-12-20T22:30:00+07:00",
+              "time_label": "20/12 22:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-ndkz6i34o6daxq3",
+              "title": "Estrela vs Maritimo",
+              "home": "Estrela",
+              "away": "Maritimo",
+              "home_logo": "https://img.cltvap.cc/football/team/606eca9e363f1c1e62542f8b23fdc71a.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/a5caa04e895b6b33ba8e816522795c30.png!w80",
+              "time": "2026-12-21T01:00:00+07:00",
+              "time_label": "21/12 01:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-34kgmio8pw8heko",
+              "title": "Santa Clara vs Vitoria Guimaraes",
+              "home": "Santa Clara",
+              "away": "Vitoria Guimaraes",
+              "home_logo": "https://img.cltvap.cc/football/team/0c5162e7f8371cb6972ca6413bf228e8.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/ad97b71fe0d8df0e60f7c534fee24132.png!w80",
+              "time": "2026-12-21T03:30:00+07:00",
+              "time_label": "21/12 03:30",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
@@ -2806,6 +2638,19 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "mhd-match-o17pjiow94vay7j",
+              "title": "Safa Baku vs Qarabag",
+              "home": "Safa Baku",
+              "away": "Qarabag",
+              "home_logo": "https://img.cltvap.cc/football/team/898fe8e20ed784971f120533baec32f2.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/7f7d00906d511bcf48f9a600580ff953.png!w80",
+              "time": "2026-12-21T21:00:00+07:00",
+              "time_label": "21/12 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
             }
           ]
         },
@@ -2835,6 +2680,19 @@
               "away_logo": "https://img.cltvap.cc/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png!w80",
               "time": "2026-12-21T19:35:00+07:00",
               "time_label": "21/12 19:35",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-63kv9igpyljbx7e",
+              "title": "Al Jeel vs Al Bukayriyah",
+              "home": "Al Jeel",
+              "away": "Al Bukayriyah",
+              "home_logo": "https://img.cltvap.cc/football/team/c263c2074d8bb88b9f85b0bd573f2d53.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/608b8974ad512df1293585825bef3cee.png!w80",
+              "time": "2026-12-21T21:35:00+07:00",
+              "time_label": "21/12 21:35",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
@@ -2886,6 +2744,19 @@
               "away_logo": "https://img.cltvap.cc/football/team/af47207f36a49c89502312138e54f6a7.png!w80",
               "time": "2026-12-21T20:00:00+07:00",
               "time_label": "21/12 20:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-wv78xi123vofokr",
+              "title": "Al Mesaimeer vs Al Arabi",
+              "home": "Al Mesaimeer",
+              "away": "Al Arabi",
+              "home_logo": "https://img.cltvap.cc/football/team/47851b271a18f90c37a6ef34e2bc7e80.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/00bb4a98ec1224af879bd139519ce3b7.png!w80",
+              "time": "2026-12-21T22:30:00+07:00",
+              "time_label": "21/12 22:30",
               "status": "scheduled",
               "score": "",
               "stream_count": 3
@@ -2942,6 +2813,76 @@
               "stream_count": 3
             }
           ]
+        },
+        {
+          "name": "Giải Bóng đá Vô địch Quốc gia Thổ Nhĩ Kỳ",
+          "logo": "https://img.cltvap.cc/football/competition/d09a3b1ab92ce378a5277b79a98dac59.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-zrkn6i464wefwql",
+              "title": "Mardin BB vs CLB Pendikspor",
+              "home": "Mardin BB",
+              "away": "CLB Pendikspor",
+              "home_logo": "https://img.cltvap.cc/football/team/33e85da76004bba7d123e7749b69e5b2.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/9a07394b2cdca16ac436a056d2acd4c9.png!w80",
+              "time": "2026-12-21T21:00:00+07:00",
+              "time_label": "21/12 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải Vô địch quốc gia Ả-rập Xê-út",
+          "logo": "https://img.cltvap.cc/football/competition/9115e93d22380b87e231573b0a796f27.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-69759igpez9sgk2",
+              "title": "Al-Riyadh vs Al Hilal",
+              "home": "Al-Riyadh",
+              "away": "Al Hilal",
+              "home_logo": "https://img.cltvap.cc/football/team/aa2d8e24a68822387257f31d692c4297.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/07a555616afab7be32e00150eacf4197.png!w80",
+              "time": "2026-12-21T21:45:00+07:00",
+              "time_label": "21/12 21:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Cúp Vua Bahrain",
+          "logo": "https://img.cltvap.cc/football/competition/aba3b6fd5d186d28e06ff97135cade7f.jpg!w80",
+          "matches": [
+            {
+              "id": "mhd-match-m2q15i8eee5se76",
+              "title": "Al-Ittifaq vs Al Khaldiya",
+              "home": "Al-Ittifaq",
+              "away": "Al Khaldiya",
+              "home_logo": "https://img.cltvap.cc/football/team/8e8af327f53451563a715a0e1be48668.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/648d61541736aa2c89fc96fcb19ac852.png!w80",
+              "time": "2026-12-21T23:00:00+07:00",
+              "time_label": "21/12 23:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-zrkn6i1llldtwql",
+              "title": "Al-Muharraq vs Al-Ahli Manama",
+              "home": "Al-Muharraq",
+              "away": "Al-Ahli Manama",
+              "home_logo": "https://img.cltvap.cc/football/team/4e9422ab24a8dff2521be20e1c129f20.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/7d6279804ab2245ce320cdd5e6101213.png!w80",
+              "time": "2026-12-21T23:00:00+07:00",
+              "time_label": "21/12 23:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
         }
       ]
     },
@@ -2955,67 +2896,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 3,
-      "stream_count": 3,
-      "leagues": [
-        {
-          "name": "Italian Serie A",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-zp5rzghge7yjq82",
-              "title": "AS Roma vs Juventus",
-              "home": "AS Roma",
-              "away": "Juventus",
-              "home_logo": "https://imgts.sportpulseapiz.com/football/team/gx7lm7phel7m2wd/image/small",
-              "away_logo": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4hn4dq86p/image/small",
-              "time": "2026-12-20T02:45:00+07:00",
-              "time_label": "20/12 02:45",
-              "status": "live",
-              "score": "",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Spanish La Liga",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-3glrw7hn5o7nqdy",
-              "title": "Barcelona vs Real Sociedad",
-              "home": "Barcelona",
-              "away": "Real Sociedad",
-              "home_logo": "https://imgts.sportpulseapiz.com/football/team/e4wyrn4h127q86p/image/small",
-              "away_logo": "https://imgts.sportpulseapiz.com/football/team/v2y8m4zhdd2ql07/image/small",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Coupe de France",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-y39mp1hd519emoj",
-              "title": "Saint-Pierre Milizac vs PSG",
-              "home": "Saint-Pierre Milizac",
-              "away": "PSG",
-              "home_logo": "https://imgts.sportpulseapiz.com/football/team/dn1m1gh38ypmoep/image/small",
-              "away_logo": "https://imgts.sportpulseapiz.com/football/team/kjw2r09hv44rz84/image/small",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 1
-            }
-          ]
-        }
-      ]
+      "match_count": 0,
+      "stream_count": 0,
+      "leagues": []
     },
     {
       "id": "giovang",
@@ -3027,8 +2910,8 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 54,
-      "stream_count": 108,
+      "match_count": 57,
+      "stream_count": 114,
       "leagues": [
         {
           "name": "VĐQG Thổ Nhĩ Kỳ",
@@ -3114,6 +2997,19 @@
               "away_logo": "https://images.keovip88.net/images/teams/como.png",
               "time": "2026-12-20T00:00:00+07:00",
               "time_label": "20/12 00:00",
+              "status": "Kết thúc",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6b1c8eb165527268f9cd0b4f",
+              "title": "AS Roma vs Juventus",
+              "home": "AS Roma",
+              "away": "Juventus",
+              "home_logo": "https://images.keovip88.net/images/teams/as-roma.png",
+              "away_logo": "https://images.keovip88.net/images/teams/juventus.png",
+              "time": "2026-12-20T02:45:00+07:00",
+              "time_label": "20/12 02:45",
               "status": "Kết thúc",
               "score": "",
               "stream_count": 2
@@ -3610,6 +3506,19 @@
               "stream_count": 2
             },
             {
+              "id": "mhd-match-6b1c8eb165527268f9cd0b63",
+              "title": "Barcelona vs Real Sociedad",
+              "home": "Barcelona",
+              "away": "Real Sociedad",
+              "home_logo": "https://images.keovip88.net/images/teams/fc-barcelona.png",
+              "away_logo": "https://images.keovip88.net/images/teams/real-sociedad.png",
+              "time": "2026-12-20T03:00:00+07:00",
+              "time_label": "20/12 03:00",
+              "status": "Kết thúc",
+              "score": "",
+              "stream_count": 2
+            },
+            {
               "id": "mhd-match-6b23262065527268f9a853e5",
               "title": "Rayo Vallecano vs Malaga",
               "home": "Rayo Vallecano",
@@ -3682,6 +3591,19 @@
               "away_logo": "https://images.keovip88.net/images/teams/gil-vicente.png",
               "time": "2026-12-20T01:00:00+07:00",
               "time_label": "20/12 01:00",
+              "status": "Kết thúc",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-6b1c8eb165527268f9cd0b88",
+              "title": "FC Arouca vs Casa Pia AC",
+              "home": "FC Arouca",
+              "away": "Casa Pia AC",
+              "home_logo": "https://images.keovip88.net/images/teams/fc-arouca.png",
+              "away_logo": "https://images.keovip88.net/images/teams/casa-pia-ac.png",
+              "time": "2026-12-20T03:30:00+07:00",
+              "time_label": "20/12 03:30",
               "status": "Kết thúc",
               "score": "",
               "stream_count": 2
@@ -3834,485 +3756,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 64,
-      "stream_count": 68,
+      "match_count": 54,
+      "stream_count": 55,
       "leagues": [
-        {
-          "name": "German Bundesliga 2",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/eab6e349cf5811408c0628a774724869.png",
-          "matches": [
-            {
-              "id": "mhd-match-y0or5jh8kj1kqwz",
-              "title": "VfL Bochum 1848 vs 1. FC Magdeburg",
-              "home": "VfL Bochum 1848",
-              "away": "1. FC Magdeburg",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/51e1cbc15a7ae90e176b1c1dfb096928.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/e4dba0e2b72f3f545ece098b91b811a1.png",
-              "time": "2026-12-20T02:30:00+07:00",
-              "time_label": "20/12 02:30",
-              "status": "Second Half",
-              "score": "2-2",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vjxm8ghe69x7r6o",
-              "title": "SV Darmstadt 98 vs SpVgg Greuther Fürth",
-              "home": "SV Darmstadt 98",
-              "away": "SpVgg Greuther Fürth",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/da5997a60373a56628e684ae3c16f2c8.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/fb6a5a8355f76699d49ce7b6446885ef.png",
-              "time": "2026-12-20T19:30:00+07:00",
-              "time_label": "20/12 19:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-pxwrxlhyo728ryk",
-              "title": "Hannover 96 vs 1. FC Kaiserslautern",
-              "home": "Hannover 96",
-              "away": "1. FC Kaiserslautern",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/1800be60204966114d63970b5d0873da.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/5d8b2f958223b59ec464a63215087764.png",
-              "time": "2026-12-20T19:30:00+07:00",
-              "time_label": "20/12 19:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-23xmvkh6jwx5qg8",
-              "title": "Heidenheim vs Eintracht Braunschweig",
-              "home": "Heidenheim",
-              "away": "Eintracht Braunschweig",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/65ee743f20fa7db286fdeda4d33c6980.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/87bb5a518063bbac24b51048dfb5c996.png",
-              "time": "2026-12-20T19:30:00+07:00",
-              "time_label": "20/12 19:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Serie A",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
-          "matches": [
-            {
-              "id": "mhd-match-zp5rzghge7yjq82",
-              "title": "AS Roma vs Juventus",
-              "home": "AS Roma",
-              "away": "Juventus",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/7a192686d30c1ad031d2fb605eaf2f2a.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png",
-              "time": "2026-12-20T02:45:00+07:00",
-              "time_label": "20/12 02:45",
-              "status": "Second Half",
-              "score": "0-2",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-l5ergph4jo9pr8k",
-              "title": "Fiorentina vs Bologna",
-              "home": "Fiorentina",
-              "away": "Bologna",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/523aa15f3fef481788e7f52de04a458d.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/de1764657d2642e0893928e7ed86a19c.png",
-              "time": "2026-12-20T18:30:00+07:00",
-              "time_label": "20/12 18:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-l7oqdehgzn7dr51",
-              "title": "Torino vs Cagliari",
-              "home": "Torino",
-              "away": "Cagliari",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/a2bb8abc4044455eaebc95b97e4f7192.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png",
-              "time": "2026-12-20T21:00:00+07:00",
-              "time_label": "20/12 21:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-2y8m4zh5d32pql0",
-              "title": "Venezia vs Monza",
-              "home": "Venezia",
-              "away": "Monza",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/217846278dae47c8955cf5eaa230e6e8.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/4acf18ef058c463a85204bb7ea49dbc7.png",
-              "time": "2026-12-20T21:00:00+07:00",
-              "time_label": "20/12 21:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-ednm9whwlkj1ryo",
-              "title": "Genoa vs Udinese",
-              "home": "Genoa",
-              "away": "Udinese",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/facf1e6e177848b3ac6a9405f2493c33.png",
-              "time": "2026-12-21T00:00:00+07:00",
-              "time_label": "21/12 00:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-x7lm7phjdkl2m2w",
-              "title": "Atalanta vs Napoli",
-              "home": "Atalanta",
-              "away": "Napoli",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/9c738b85e092484ea03b3aab3fd68450.png",
-              "time": "2026-12-21T02:45:00+07:00",
-              "time_label": "21/12 02:45",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "La Liga",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
-          "matches": [
-            {
-              "id": "mhd-match-3glrw7hn5o7nqdy",
-              "title": "Barcelona vs Real Sociedad",
-              "home": "Barcelona",
-              "away": "Real Sociedad",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/c88eb303b56b45b088944ed95dc3d443.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/7a53e6d23881468e94c000bc6db40c3a.png",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "Half Time",
-              "score": "2-0",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-y0or5jh8k1nwqwz",
-              "title": "Rayo Vallecano vs Malaga",
-              "home": "Rayo Vallecano",
-              "away": "Malaga",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/4ab33f89575c48eca7f3026fcc782b93.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
-              "time": "2026-12-20T20:00:00+07:00",
-              "time_label": "20/12 20:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-6ypq3nhvo137md7",
-              "title": "Celta Vigo vs Atletico Madrid",
-              "home": "Celta Vigo",
-              "away": "Atletico Madrid",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/4cae02e963f046f381c25a5d16039d0b.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/10cc5b7340144b8eb8238166e64bd62f.png",
-              "time": "2026-12-20T22:15:00+07:00",
-              "time_label": "20/12 22:15",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-2y8m4zh5916xql0",
-              "title": "Alaves vs Elche CF",
-              "home": "Alaves",
-              "away": "Elche CF",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/4014cd779b8949c5ab21908ea3dcda31.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/8ac0fa63d0d04be984b6f7ca57d854e1.png",
-              "time": "2026-12-21T00:30:00+07:00",
-              "time_label": "21/12 00:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vjxm8ghe6xlkr6o",
-              "title": "Getafe vs Levante",
-              "home": "Getafe",
-              "away": "Levante",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/46f7af864f494251bb2f5e916d22048a.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/2728d4cb86a245d6835a6d2fdbbd3baa.png",
-              "time": "2026-12-21T00:30:00+07:00",
-              "time_label": "21/12 00:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-pxwrxlhyov55ryk",
-              "title": "Deportivo la Coruna vs Real Madrid",
-              "home": "Deportivo la Coruna",
-              "away": "Real Madrid",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/90b7d421e20d46f5b1c9913504c67ed0.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/5d83fbd4a22c445080c53e8ab832a889.png",
-              "time": "2026-12-21T03:00:00+07:00",
-              "time_label": "21/12 03:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Spanish Segunda Division",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/e8d38514cbb040848b373ab571a0f11c.png",
-          "matches": [
-            {
-              "id": "mhd-match-dj2ryohl041zq1z",
-              "title": "Almeria vs Real Valladolid CF",
-              "home": "Almeria",
-              "away": "Real Valladolid CF",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/d019943fa39f97f70cf49601cccbfa4b.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/fdf63461c00668597319a4f0db14dcee.png",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "Half Time",
-              "score": "0-3",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-l7oqdehgk2opr51",
-              "title": "Albacete vs RCD Mallorca",
-              "home": "Albacete",
-              "away": "RCD Mallorca",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/a2f731e9147f64082f22b9a561425308.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/fdef90456d2a2eee09976c558457aec7.png",
-              "time": "2026-12-20T20:00:00+07:00",
-              "time_label": "20/12 20:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-y0or5jh8k68gqwz",
-              "title": "Tenerife vs Real Oviedo",
-              "home": "Tenerife",
-              "away": "Real Oviedo",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/c816a7cc7ab1eb6dcce3fb4408acd320.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/21551996567bcd206ee574043d509a84.png",
-              "time": "2026-12-20T22:15:00+07:00",
-              "time_label": "20/12 22:15",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-pxwrxlhyoeyvryk",
-              "title": "Andorra CF vs Cadiz CF",
-              "home": "Andorra CF",
-              "away": "Cadiz CF",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/87b05db9f90fc41e0faa409474ada50c.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/13ad117ddb310052841244f0d1ed3c1e.png",
-              "time": "2026-12-21T00:30:00+07:00",
-              "time_label": "21/12 00:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-x7lm7phje8jwm2w",
-              "title": "Sporting Gijon vs CD Leganes",
-              "home": "Sporting Gijon",
-              "away": "CD Leganes",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/fc749b5065db363497b7d93c966b0a51.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/b6728832f1504989e57f8a43479429ec.png",
-              "time": "2026-12-21T00:30:00+07:00",
-              "time_label": "21/12 00:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-8yomo4h1ox3nq0j",
-              "title": "Castellon vs Granada CF",
-              "home": "Castellon",
-              "away": "Granada CF",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/ff7fc9b2fbb5adb548b62c8a1d342d16.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/17dc06fc0045417cad3d1d8cfce32f5f.png",
-              "time": "2026-12-21T03:00:00+07:00",
-              "time_label": "21/12 03:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Netherlands Eredivisie",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/280e7df640872c99064a56a3361450a9.png",
-          "matches": [
-            {
-              "id": "mhd-match-x7lm7phjd550m2w",
-              "title": "FC Utrecht vs SC Heerenveen",
-              "home": "FC Utrecht",
-              "away": "SC Heerenveen",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/181ee8709b75f543a1cf4c943ae3304b.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/c2cd1a6cdd056ae31e0712d5f4f97c9b.png",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "Half Time",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-6ypq3nhvd41xmd7",
-              "title": "NEC Nijmegen vs ADO Den Haag",
-              "home": "NEC Nijmegen",
-              "away": "ADO Den Haag",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/d22de494a1ff648e90892c249c5aed12.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/3dbce6bb7b1adc861642a7a1fc9b3796.png",
-              "time": "2026-12-20T18:15:00+07:00",
-              "time_label": "20/12 18:15",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-2y8m4zh5d41kql0",
-              "title": "Feyenoord vs Twente",
-              "home": "Feyenoord",
-              "away": "Twente",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/44073f2d2c979a9388f98505ac3b754d.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/7a2d0c79dd5d8589167c88684ac55aca.png",
-              "time": "2026-12-20T20:30:00+07:00",
-              "time_label": "20/12 20:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-8yomo4h1j5zwq0j",
-              "title": "Go Ahead Eagles vs AFC Ajax",
-              "home": "Go Ahead Eagles",
-              "away": "AFC Ajax",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/acc42732b97d91016e37952666003417.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/187929503752357480bce47813a9741f.png",
-              "time": "2026-12-20T22:45:00+07:00",
-              "time_label": "20/12 22:45",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-pxwrxlhyw22pryk",
-              "title": "PSV Eindhoven vs PEC Zwolle",
-              "home": "PSV Eindhoven",
-              "away": "PEC Zwolle",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/161a341db6e5466e93700c31403bcdc3.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/4e806cd5495e72600ef1123c1c138aa0.png",
-              "time": "2026-12-21T02:00:00+07:00",
-              "time_label": "21/12 02:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Coupe de France",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/5598719801fa02e53b44827f791be316.png",
-          "matches": [
-            {
-              "id": "mhd-match-y39mp1hd519emoj",
-              "title": "Saint-Pierre Milizac vs Paris Saint Germain",
-              "home": "Saint-Pierre Milizac",
-              "away": "Paris Saint Germain",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/22950ed1ccbbee91cffe4791cfa27901.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/52b1faac01114db59798b5191df5c925.png",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "Half Time",
-              "score": "0-2",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Portugal Campeonato Nacional Feminino",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/b16f8c86930df4c619065ef30ec5bd1c.png",
-          "matches": [
-            {
-              "id": "mhd-match-pxwrxlhlppevryk",
-              "title": "Braga Women vs Guimaraes Vitoria SC Women",
-              "home": "Braga Women",
-              "away": "Guimaraes Vitoria SC Women",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/de6b83aaed6957beea8b6fbd6d2fa13e.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/d7e8e99b2cf3b860594c11c5c0ac0d87.png",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "Half Time",
-              "score": "1-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Argentine Women's League",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/1203bef4844bcf313898ffbd2a79353b.png",
-          "matches": [
-            {
-              "id": "mhd-match-965mkyh84ygpr1g",
-              "title": "Racing Club Women vs Boca Juniors Women",
-              "home": "Racing Club Women",
-              "away": "Boca Juniors Women",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/2d4e356bad42cc2c7e98aec5580bcf36.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/9ba1f45cab5e3f52d783a5bfdbe10daa.png",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "Half Time",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "ARG Primera Nacional",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/f1d0b88fbf66a26ed8777ba39a13b24a.png",
-          "matches": [
-            {
-              "id": "mhd-match-4wyrn4hye770q86",
-              "title": "Deportivo Madryn vs Colon de Santa Fe",
-              "home": "Deportivo Madryn",
-              "away": "Colon de Santa Fe",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/e360a21ac8b1197a7108e1c8129d707b.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/a7fa07ce3b6d59d682c8c18ce44cf2fb.png",
-              "time": "2026-12-20T03:30:00+07:00",
-              "time_label": "20/12 03:30",
-              "status": "First Half",
-              "score": "1-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "VĐQG Bồ Đào Nha",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/944fcefc160f78322ddcc68ec995040e.png",
-          "matches": [
-            {
-              "id": "mhd-match-pxwrxlhy8jeyryk",
-              "title": "FC Arouca vs Casa Pia AC",
-              "home": "FC Arouca",
-              "away": "Casa Pia AC",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/04de5924a46acce3fb629534c4e039be.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/0ee6b6e8c21275bb7a79e64c4baf90c1.png",
-              "time": "2026-12-20T03:30:00+07:00",
-              "time_label": "20/12 03:30",
-              "status": "First Half",
-              "score": "1-1",
-              "stream_count": 1
-            }
-          ]
-        },
         {
           "name": "Colombian Copa BetPlay DIMAYOR",
           "logo": "https://global-cdn.cdnx.tech/football/competition/d280a6d7e9637bc02b3b64511474c3f0.png",
@@ -4326,8 +3772,8 @@
               "away_logo": "https://global-cdn.cdnx.tech/football/team/ed6ae7fa894cb5bdbccfd605d1d6ad04.png",
               "time": "2026-12-20T06:00:00+07:00",
               "time_label": "20/12 06:00",
-              "status": "scheduled",
-              "score": "0-0",
+              "status": "Second Half",
+              "score": "1-0",
               "stream_count": 1
             }
           ]
@@ -4615,6 +4061,322 @@
           ]
         },
         {
+          "name": "Netherlands Eredivisie",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/280e7df640872c99064a56a3361450a9.png",
+          "matches": [
+            {
+              "id": "mhd-match-6ypq3nhvd41xmd7",
+              "title": "NEC Nijmegen vs ADO Den Haag",
+              "home": "NEC Nijmegen",
+              "away": "ADO Den Haag",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/d22de494a1ff648e90892c249c5aed12.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/3dbce6bb7b1adc861642a7a1fc9b3796.png",
+              "time": "2026-12-20T18:15:00+07:00",
+              "time_label": "20/12 18:15",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-2y8m4zh5d41kql0",
+              "title": "Feyenoord vs Twente",
+              "home": "Feyenoord",
+              "away": "Twente",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/44073f2d2c979a9388f98505ac3b754d.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/7a2d0c79dd5d8589167c88684ac55aca.png",
+              "time": "2026-12-20T20:30:00+07:00",
+              "time_label": "20/12 20:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-8yomo4h1j5zwq0j",
+              "title": "Go Ahead Eagles vs AFC Ajax",
+              "home": "Go Ahead Eagles",
+              "away": "AFC Ajax",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/acc42732b97d91016e37952666003417.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/187929503752357480bce47813a9741f.png",
+              "time": "2026-12-20T22:45:00+07:00",
+              "time_label": "20/12 22:45",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-pxwrxlhyw22pryk",
+              "title": "PSV Eindhoven vs PEC Zwolle",
+              "home": "PSV Eindhoven",
+              "away": "PEC Zwolle",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/161a341db6e5466e93700c31403bcdc3.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/4e806cd5495e72600ef1123c1c138aa0.png",
+              "time": "2026-12-21T02:00:00+07:00",
+              "time_label": "21/12 02:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "Serie A",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/9fb71d5c81624eed8c9a3cfa301fc19a.png",
+          "matches": [
+            {
+              "id": "mhd-match-l5ergph4jo9pr8k",
+              "title": "Fiorentina vs Bologna",
+              "home": "Fiorentina",
+              "away": "Bologna",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/523aa15f3fef481788e7f52de04a458d.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/de1764657d2642e0893928e7ed86a19c.png",
+              "time": "2026-12-20T18:30:00+07:00",
+              "time_label": "20/12 18:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-l7oqdehgzn7dr51",
+              "title": "Torino vs Cagliari",
+              "home": "Torino",
+              "away": "Cagliari",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/a2bb8abc4044455eaebc95b97e4f7192.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/bbe4920c1e3346f693b3c02f8cb38fa1.png",
+              "time": "2026-12-20T21:00:00+07:00",
+              "time_label": "20/12 21:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-2y8m4zh5d32pql0",
+              "title": "Venezia vs Monza",
+              "home": "Venezia",
+              "away": "Monza",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/217846278dae47c8955cf5eaa230e6e8.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/4acf18ef058c463a85204bb7ea49dbc7.png",
+              "time": "2026-12-20T21:00:00+07:00",
+              "time_label": "20/12 21:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-ednm9whwlkj1ryo",
+              "title": "Genoa vs Udinese",
+              "home": "Genoa",
+              "away": "Udinese",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/0bb9d6f52ebc48018824c0e63bd5479d.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/facf1e6e177848b3ac6a9405f2493c33.png",
+              "time": "2026-12-21T00:00:00+07:00",
+              "time_label": "21/12 00:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-x7lm7phjdkl2m2w",
+              "title": "Atalanta vs Napoli",
+              "home": "Atalanta",
+              "away": "Napoli",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/1fb162414c1d48018423ea8b749ac1b8.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/9c738b85e092484ea03b3aab3fd68450.png",
+              "time": "2026-12-21T02:45:00+07:00",
+              "time_label": "21/12 02:45",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "German Bundesliga 2",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/eab6e349cf5811408c0628a774724869.png",
+          "matches": [
+            {
+              "id": "mhd-match-vjxm8ghe69x7r6o",
+              "title": "SV Darmstadt 98 vs SpVgg Greuther Fürth",
+              "home": "SV Darmstadt 98",
+              "away": "SpVgg Greuther Fürth",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/da5997a60373a56628e684ae3c16f2c8.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/fb6a5a8355f76699d49ce7b6446885ef.png",
+              "time": "2026-12-20T19:30:00+07:00",
+              "time_label": "20/12 19:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-pxwrxlhyo728ryk",
+              "title": "Hannover 96 vs 1. FC Kaiserslautern",
+              "home": "Hannover 96",
+              "away": "1. FC Kaiserslautern",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/1800be60204966114d63970b5d0873da.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/5d8b2f958223b59ec464a63215087764.png",
+              "time": "2026-12-20T19:30:00+07:00",
+              "time_label": "20/12 19:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-23xmvkh6jwx5qg8",
+              "title": "Heidenheim vs Eintracht Braunschweig",
+              "home": "Heidenheim",
+              "away": "Eintracht Braunschweig",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/65ee743f20fa7db286fdeda4d33c6980.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/87bb5a518063bbac24b51048dfb5c996.png",
+              "time": "2026-12-20T19:30:00+07:00",
+              "time_label": "20/12 19:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "La Liga",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/3f3a136c558e4aefa30f173ea58e8490.png",
+          "matches": [
+            {
+              "id": "mhd-match-y0or5jh8k1nwqwz",
+              "title": "Rayo Vallecano vs Malaga",
+              "home": "Rayo Vallecano",
+              "away": "Malaga",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/4ab33f89575c48eca7f3026fcc782b93.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
+              "time": "2026-12-20T20:00:00+07:00",
+              "time_label": "20/12 20:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-6ypq3nhvo137md7",
+              "title": "Celta Vigo vs Atletico Madrid",
+              "home": "Celta Vigo",
+              "away": "Atletico Madrid",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/4cae02e963f046f381c25a5d16039d0b.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/10cc5b7340144b8eb8238166e64bd62f.png",
+              "time": "2026-12-20T22:15:00+07:00",
+              "time_label": "20/12 22:15",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-2y8m4zh5916xql0",
+              "title": "Alaves vs Elche CF",
+              "home": "Alaves",
+              "away": "Elche CF",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/4014cd779b8949c5ab21908ea3dcda31.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/8ac0fa63d0d04be984b6f7ca57d854e1.png",
+              "time": "2026-12-21T00:30:00+07:00",
+              "time_label": "21/12 00:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-vjxm8ghe6xlkr6o",
+              "title": "Getafe vs Levante",
+              "home": "Getafe",
+              "away": "Levante",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/46f7af864f494251bb2f5e916d22048a.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/2728d4cb86a245d6835a6d2fdbbd3baa.png",
+              "time": "2026-12-21T00:30:00+07:00",
+              "time_label": "21/12 00:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-pxwrxlhyov55ryk",
+              "title": "Deportivo la Coruna vs Real Madrid",
+              "home": "Deportivo la Coruna",
+              "away": "Real Madrid",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/90b7d421e20d46f5b1c9913504c67ed0.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/5d83fbd4a22c445080c53e8ab832a889.png",
+              "time": "2026-12-21T03:00:00+07:00",
+              "time_label": "21/12 03:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "Spanish Segunda Division",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/e8d38514cbb040848b373ab571a0f11c.png",
+          "matches": [
+            {
+              "id": "mhd-match-l7oqdehgk2opr51",
+              "title": "Albacete vs RCD Mallorca",
+              "home": "Albacete",
+              "away": "RCD Mallorca",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/a2f731e9147f64082f22b9a561425308.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/fdef90456d2a2eee09976c558457aec7.png",
+              "time": "2026-12-20T20:00:00+07:00",
+              "time_label": "20/12 20:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-y0or5jh8k68gqwz",
+              "title": "Tenerife vs Real Oviedo",
+              "home": "Tenerife",
+              "away": "Real Oviedo",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/c816a7cc7ab1eb6dcce3fb4408acd320.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/21551996567bcd206ee574043d509a84.png",
+              "time": "2026-12-20T22:15:00+07:00",
+              "time_label": "20/12 22:15",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-pxwrxlhyoeyvryk",
+              "title": "Andorra CF vs Cadiz CF",
+              "home": "Andorra CF",
+              "away": "Cadiz CF",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/87b05db9f90fc41e0faa409474ada50c.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/13ad117ddb310052841244f0d1ed3c1e.png",
+              "time": "2026-12-21T00:30:00+07:00",
+              "time_label": "21/12 00:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-x7lm7phje8jwm2w",
+              "title": "Sporting Gijon vs CD Leganes",
+              "home": "Sporting Gijon",
+              "away": "CD Leganes",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/fc749b5065db363497b7d93c966b0a51.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/b6728832f1504989e57f8a43479429ec.png",
+              "time": "2026-12-21T00:30:00+07:00",
+              "time_label": "21/12 00:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-8yomo4h1ox3nq0j",
+              "title": "Castellon vs Granada CF",
+              "home": "Castellon",
+              "away": "Granada CF",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/ff7fc9b2fbb5adb548b62c8a1d342d16.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/17dc06fc0045417cad3d1d8cfce32f5f.png",
+              "time": "2026-12-21T03:00:00+07:00",
+              "time_label": "21/12 03:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
           "name": "Ngoại Hạng Anh",
           "logo": "https://global-cdn.cdnx.tech/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
           "matches": [
@@ -4831,54 +4593,22 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 3,
-      "stream_count": 3,
+      "match_count": 1,
+      "stream_count": 1,
       "leagues": [
         {
-          "name": "bóng bánh",
+          "name": "CHUNG KẾT ĐÔI NAM ALL STARS",
           "logo": "",
           "matches": [
             {
-              "id": "mhd-match-choangtv-11677",
-              "title": "Barcelona vs Sociedad",
-              "home": "Barcelona",
-              "away": "Sociedad",
-              "home_logo": "https://cdn-choangtv.com/img/logo/1797675397602_Screenshot 2026-12-02 164056.png",
-              "away_logo": "https://cdn-choangtv.com/img/logo/1797675415838_Screenshot 2026-12-19 171650.png",
-              "time": "2026-12-20T03:00:00+07:00",
-              "time_label": "20/12 03:00",
-              "status": "live",
-              "score": "2-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "𝗪𝗢𝗠𝗘𝗡'𝗦 𝗔𝗟𝗟 𝗦𝗧𝗔𝗥𝗦 𝟮𝟬𝟮𝟲 𝘅 𝗖𝗵𝗼𝗮́𝗻𝗴 𝗕𝗶̣𝗽",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-choangtv-11693",
-              "title": "PBS Chen CH / Kawahara C vs PBS Zlateva K / Liu S",
-              "home": "PBS Chen CH / Kawahara C",
-              "away": "PBS Zlateva K / Liu S",
-              "home_logo": "https://cdn-choangtv.com/img/logo/1797527545266_pbs2026_doubles_W2.png",
-              "away_logo": "https://cdn-choangtv.com/img/logo/1797527548820_pbs2026_doubles_W7.png",
-              "time": "2026-12-20T03:30:00+07:00",
-              "time_label": "20/12 03:30",
-              "status": "live",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-choangtv-11694",
-              "title": "PBS Chou CY / Easton S vs PBS Tkach K / Seo S",
-              "home": "PBS Chou CY / Easton S",
-              "away": "PBS Tkach K / Seo S",
-              "home_logo": "https://cdn-choangtv.com/img/logo/1797527547438_pbs2026_doubles_W5.png",
-              "away_logo": "https://cdn-choangtv.com/img/logo/1797527545929_pbs2026_doubles_W3.png",
-              "time": "2026-12-20T03:30:00+07:00",
-              "time_label": "20/12 03:30",
+              "id": "mhd-match-choangtv-11695",
+              "title": "Joshua Filler / Alex Kazakis vs Shane Van Boening / Wu Kun Lin",
+              "home": "Joshua Filler / Alex Kazakis",
+              "away": "Shane Van Boening / Wu Kun Lin",
+              "home_logo": "https://cdn-choangtv.com/img/logo/1797527554877_pbs2026_doubles_M8.png",
+              "away_logo": "https://cdn-choangtv.com/img/logo/1797527553668_pbs2026_doubles_M6.png",
+              "time": "2026-12-20T06:00:00+07:00",
+              "time_label": "20/12 06:00",
               "status": "live",
               "score": "0-0",
               "stream_count": 1
