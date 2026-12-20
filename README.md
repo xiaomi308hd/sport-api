@@ -11,9 +11,7 @@ sport-api/
 ├── config.json
 ├── referer_cache.json          # cache Referer tự dò theo host
 ├── logos/                      # logo nhà đài (chuoichientv.png, gavangtv.png)
-├── thethao.m3u                 # tất cả nhà đài (tab "Tất cả")
-├── thethao-chuoichientv.m3u    # chỉ trận lấy từ API Chuối Chiên
-├── thethao-gavangtv.m3u        # chỉ trận lấy từ API Gà Vàng
+├── thethao.m3u                 # playlist duy nhất, gom luồng của mọi nhà đài (lọc theo x-source)
 ├── sources.json                # danh sách nhà đài + logo + giải đấu + trận
 └── epg.xml
 ```
@@ -68,7 +66,7 @@ Provider `choangtv` được cấu hình riêng trong `config.json`:
 - Vì `thethao.m3u` là playlist phát, trận chưa có `liveUrl` chưa được thêm vào M3U; khi API cung cấp luồng ở lần đồng bộ sau, trận sẽ tự xuất hiện.
 - Trận đã kết thúc và các trường phụ không thuộc dữ liệu phát sóng (video landing, chat ghim, nội dung quảng bá) không được đưa vào M3U.
 - `externalId` được gắn tiền tố `choangtv-` để tránh trùng `tvg-id` với ID số từ provider khác.
-- Playlist riêng: `thethao-choangtv.m3u`; playlist tổng: `thethao.m3u`; nguồn cũng xuất hiện trong `sources.json` và EPG.
+- Luồng của ChoangTV nằm chung trong `thethao.m3u` (`x-source="choangtv"`); nguồn cũng xuất hiện trong `sources.json` và EPG.
 - Nếu các truy vấn chi tiết của nhóm trận live đều lỗi hoặc không có `liveUrl` hợp lệ, provider được đánh dấu lỗi và cơ chế stale giữ playlist cũ của ChoangTV.
 
 ## Chu kỳ cập nhật
@@ -89,10 +87,9 @@ Mỗi API trong `config.json` là một "nhà đài". Các trường mới của
 
 | Trường | Ý nghĩa |
 |---|---|
-| `id` | mã ổn định, dùng trong `x-source` và tên file (vd `chuoichientv`) |
+| `id` | mã ổn định, dùng trong `x-source` (vd `chuoichientv`) |
 | `display_name` | tên hiển thị cạnh logo (vd `Chuối Chiên TV`) |
 | `logo` | URL `https://...` hoặc đường dẫn trong repo (vd `logos/chuoichientv.png`) |
-| `playlist_file` | playlist riêng của nhà đài (mặc định `thethao-<id>.m3u`) |
 
 Nếu `logo` là file chưa tồn tại, `sources.json` để `logo` rỗng và app nên hiện chữ cái đầu (`initial`) như các chip giải đấu.
 
@@ -101,7 +98,7 @@ Nếu `logo` là file chưa tồn tại, `sources.json` để `logo` rỗng và 
 ```json
 { "sources": [ {
     "id": "chuoichientv", "display_name": "Chuối Chiên TV", "initial": "C",
-    "logo": "logos/chuoichientv.png", "playlist": "thethao-chuoichientv.m3u",
+    "logo": "logos/chuoichientv.png",
     "ok": true, "stale": false, "error": "",
     "match_count": 2, "stream_count": 2,
     "leagues": [ { "name": "Premier League", "logo": "...",
@@ -111,14 +108,14 @@ Nếu `logo` là file chưa tồn tại, `sources.json` để `logo` rỗng và 
 } ] }
 ```
 
-`matches[].id` trùng `tvg-id` trong M3U/EPG. Nếu một API lỗi (vd 403), mục của nó giữ dữ liệu lần trước với `ok=false`, `stale=true`, và file playlist riêng không bị ghi đè.
+`matches[].id` trùng `tvg-id` trong M3U/EPG. Nếu một API lỗi (vd 403), mục của nó giữ dữ liệu lần trước với `ok=false`, `stale=true`, và các luồng `x-source` của nguồn đó trong `thethao.m3u` được giữ nguyên từ lần chạy trước.
 
 ### Cách app dùng
 
 1. Tải `sources.json` → vẽ một hàng ngang logo + tên cho mỗi `sources[]`, đặt phía trên hàng phân loại môn (Tất cả / Bóng đá / Bóng rổ...).
 2. Chưa chọn nhà đài: hiển thị `thethao.m3u` như hiện tại.
-3. Bấm logo một nhà đài: hiển thị `leagues[]` → `matches[]` của đúng mục đó (hoặc tải `playlist` riêng của nó để lấy link phát); bấm lại logo để bỏ lọc.
-4. Trong `thethao.m3u` mỗi dòng `#EXTINF` có thêm `x-source="<id>"` nếu app muốn lọc ngay trên playlist chung.
+3. Bấm logo một nhà đài: hiển thị `leagues[]` → `matches[]` của đúng mục đó (link phát lấy từ `thethao.m3u` theo `x-source`); bấm lại logo để bỏ lọc.
+4. Trong `thethao.m3u` mỗi dòng `#EXTINF` có `x-source="<id>"` để app lọc theo nhà đài ngay trên playlist chung. Không còn playlist riêng cho từng nhà đài.
 
 ## Tự dò Referer theo nguồn phát m3u8
 
@@ -135,23 +132,13 @@ Log mỗi lần chạy có dòng `[REFERER] host: ...`. Host báo "cần Referer
 Script chỉ thử các Referer đến từ nguồn của luồng hoặc do bạn khai báo; nó không đoán Referer bừa. Chỉ dùng với nguồn bạn được phép truy cập.
 
 
-## Xuất playlist sang `xiaomi308hd/hinh-nen` (repo công khai)
+## Nơi đặt playlist
 
-Repo `sport-api` có thể đặt **Private**. Workflow sẽ tạo playlist trong runner rồi đẩy duy nhất `thethao.m3u` sang repo `xiaomi308hd/hinh-nen` ở thư mục gốc. Repo `sport-api` không cần công khai và không giữ playlist được theo dõi trong Git.
+Workflow chỉ cập nhật và commit `thethao.m3u`, `epg.xml`, `sources.json` ngay trong repo này; không còn đẩy file sang repo `xiaomi308hd/hinh-nen` nên không cần secret `M3U_DEST_TOKEN`. Repo phải để **Public** để ứng dụng tải được URL Raw:
 
-Thiết lập một lần trong repo `sport-api`:
+`https://raw.githubusercontent.com/<chủ-sở-hữu>/sport-api/main/thethao.m3u`
 
-1. Mở **Settings → Secrets and variables → Actions → Secrets → New repository secret**.
-2. Tên secret: `M3U_DEST_TOKEN`.
-3. Giá trị: Fine-grained Personal Access Token được cấp quyền cho repo `xiaomi308hd/hinh-nen`, với **Contents: Read and write**. Không dán token vào file, workflow, playlist hoặc ứng dụng Android.
-4. (Tuỳ chọn) Repo đích mặc định là `xiaomi308hd/hinh-nen`, thư mục gốc. Muốn đổi, vào **Settings → Secrets and variables → Actions → Variables** và tạo biến `M3U_DEST_REPO` (dạng `chủ-sở-hữu/tên-repo`), `M3U_DEST_PATH` (thư mục con, bỏ trống = gốc). Lưu ý đây là **Variables**, không phải Secrets.
-5. Chạy workflow **Actions → Update MHD Sports M3U + XMLTV EPG → Run workflow** để kiểm tra lần đầu. Trong log tìm dòng `Đã đẩy thethao.m3u sang …`; nếu thiếu secret hoặc push thất bại, workflow báo đỏ kèm lý do.
-
-URL nguồn công khai dành cho MHD Sports:
-
-`https://raw.githubusercontent.com/xiaomi308hd/hinh-nen/main/thethao.m3u`
-
-Ứng dụng chỉ tải URL Raw công khai này, **không gửi token**. Vì vậy có thể thay hoặc thu hồi token xuất bản trong GitHub Secrets mà không cần cập nhật APK. Điều kiện bắt buộc: repo `xiaomi308hd/hinh-nen` phải để **Public**; chỉ repo chứa mã nguồn `sport-api` được chuyển sang **Private**. Nếu đặt `hinh-nen` thành Private thì ứng dụng Android không thể tải playlist bằng URL Raw công khai.
+Khi một API lỗi, script đọc lại `thethao.m3u` hiện có và giữ các luồng có `x-source` của API đó (cùng EPG tương ứng); các nguồn khác vẫn cập nhật bình thường.
 
 
 ## Cập nhật: cấu trúc nguồn Chuối Chiên TV, Referer Phá Làng TV, `x-sport`
@@ -165,4 +152,4 @@ URL nguồn công khai dành cho MHD Sports:
 Generated `#EXTINF` rows include `x-home-logo`, `x-away-logo`, `x-home-name`, `x-away-name`, and `x-league` when available from the normalized match data. These fields let MHD Sports render two separate team crests, team names, and the competition name without changing the broadcaster grouping or stream URL/header behavior.
 ### Lương Sơn TV
 
-Nguồn Lương Sơn TV lấy lịch và các link phát từ endpoint `streams-range`, tự động phân trang theo khoảng ngày hôm trước đến ngày mai. Playlist riêng được xuất ra `thethao-luongson.m3u`. Link HLS được ưu tiên, sau đó mới dùng URL HLS gốc hoặc FLV; các luồng được gắn `Referer: https://luongson8.org/` để hỗ trợ máy chủ yêu cầu kiểm tra nguồn nhúng.
+Nguồn Lương Sơn TV lấy lịch và các link phát từ endpoint `streams-range`, tự động phân trang theo khoảng ngày hôm trước đến ngày mai. Luồng được ghi vào `thethao.m3u` với `x-source="luongson"`. Link HLS được ưu tiên, sau đó mới dùng URL HLS gốc hoặc FLV; các luồng được gắn `Referer: https://luongson8.org/` để hỗ trợ máy chủ yêu cầu kiểm tra nguồn nhúng.

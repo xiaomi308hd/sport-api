@@ -2029,11 +2029,6 @@ def parse_s8_match(item, api):
     return _source_match(item, api, "S8 TV")
 
 
-def parse_giovang_match(item, api):
-    # API hiện được kiểm tra trả fixture/đội/trạng thái nhưng chưa có URL video.
-    return _source_match(item, api, "Giờ Vàng TV")
-
-
 
 def parse_tieulam_items(items, api):
     """Tiểu Lâm trả các event _id chứa streamers[]; không có tên hai đội.
@@ -2315,8 +2310,6 @@ def parse_api_items(items, api):
                 match = parse_socolive_match(item, api)
             elif parser == "s8tv":
                 match = parse_s8_match(item, api)
-            elif parser == "giovangtv":
-                match = parse_giovang_match(item, api)
             elif parser == "luongson" or api.get("id") == "luongson":
                 match = parse_luongson_match(item, api)
             else:
@@ -2777,6 +2770,16 @@ def split_m3u_blocks(text):
     return blocks
 
 
+def block_source_id(block_lines):
+    """Lấy giá trị x-source trong dòng #EXTINF của một block."""
+    for line in block_lines:
+        if line.startswith("#EXTINF"):
+            match = re.search(r'x-source="([^"]*)"', line)
+            return match.group(1) if match else ""
+
+    return ""
+
+
 def build_global_outputs(apis, api_results):
     """Playlist tổng + EPG, kể cả khi một vài API lỗi.
 
@@ -2786,6 +2789,21 @@ def build_global_outputs(apis, api_results):
     fresh_entries = []
     stale_blocks = []
 
+    # Playlist tổng của lần chạy trước: nguồn duy nhất để giữ lại luồng
+    # của API lỗi (không còn playlist riêng cho từng nhà đài).
+    previous_blocks = []
+
+    if OUTPUT_FILE.exists():
+        try:
+            previous_blocks = split_m3u_blocks(
+                OUTPUT_FILE.read_text(encoding="utf-8")
+            )
+        except Exception as exc:
+            log.warning(
+                "%s: không đọc được playlist cũ: %s",
+                OUTPUT_FILE.name, exc
+            )
+
     for api in apis:
         source_id = clean(api.get("id"))
         matches = api_results.get(source_id)
@@ -2794,23 +2812,10 @@ def build_global_outputs(apis, api_results):
             fresh_entries.extend(collect_playlist_entries(matches))
             continue
 
-        playlist = ROOT / api.get(
-            "playlist_file",
-            f"thethao-{source_id}.m3u"
+        stale_blocks.extend(
+            block for block in previous_blocks
+            if block_source_id(block[2]) == source_id
         )
-
-        if playlist.exists():
-            try:
-                stale_blocks.extend(
-                    split_m3u_blocks(
-                        playlist.read_text(encoding="utf-8")
-                    )
-                )
-            except Exception as exc:
-                log.warning(
-                    "%s: không đọc được playlist cũ: %s",
-                    playlist.name, exc
-                )
 
     lines = generate_m3u(fresh_entries).splitlines()
 
@@ -2985,11 +2990,7 @@ def build_sources(api_results, previous, errors=None):
             "name": clean(api.get("name") or display_name),
             "display_name": display_name,
             "initial": display_name[:1].upper(),
-            "logo": api.get("logo", ""),
-            "playlist": api.get(
-                "playlist_file",
-                f"thethao-{source_id}.m3u"
-            )
+            "logo": api.get("logo", "")
         }
 
         # API lỗi: giữ dữ liệu lần trước, đánh dấu stale.
@@ -2998,6 +2999,7 @@ def build_sources(api_results, previous, errors=None):
 
             if old:
                 entry = dict(old)
+                entry.pop("playlist", None)
                 entry.update(base)
                 entry["ok"] = False
                 entry["stale"] = True
@@ -3146,48 +3148,6 @@ def main():
         fresh_count,
         stale_count
     )
-
-    # Per-source playlists.
-    for api in apis:
-        source_id = clean(api.get("id"))
-        matches = api_results.get(source_id)
-
-        if matches is None:
-            log.warning(
-                "%s: lỗi API, không ghi đè playlist riêng",
-                source_id
-            )
-            continue
-
-        entries = collect_playlist_entries(matches)
-
-        if not entries:
-            log.info(
-                "%s: không có luồng, bỏ qua playlist riêng",
-                source_id
-            )
-            continue
-
-        playlist_name = api.get(
-            "playlist_file",
-            f"thethao-{source_id}.m3u"
-        )
-
-        playlist_path = ROOT / playlist_name
-
-        atomic_write(
-            playlist_path,
-            generate_m3u(
-                entries,
-                api.get("logo", "")
-            )
-        )
-
-        log.info(
-            "Đã tạo %s (%s luồng)",
-            playlist_name,
-            len(entries)
-        )
 
     # XMLTV EPG.
     atomic_write(EPG_FILE, global_epg)

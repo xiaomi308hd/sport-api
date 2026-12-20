@@ -11,7 +11,6 @@
       "id": "chuoichientv",
       "display_name": "Chuối Chiên TV",
       "logo": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/chuoichientv.png",
-      "playlist_file": "thethao-chuoichientv.m3u",
       "enabled": true,
       "method": "GET",
       "url": "https://api-v2.chuoichientv.net/v2/matches",
@@ -46,7 +45,6 @@
       "id": "gavangtv",
       "display_name": "Gà Vàng TV",
       "logo": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/gavangtv.png",
-      "playlist_file": "thethao-gavangtv.m3u",
       "enabled": true,
       "method": "GET",
       "url": "https://gavangtv-api.adviceme.io/api/v1/matches",
@@ -66,7 +64,6 @@
         "Accept": "application/json",
         "User-Agent": "Mozilla/5.0"
       },
-      "playlist_file": "thethao-colatv.m3u",
       "stream_format_priority": [
         "m3u8",
         "flv"
@@ -77,7 +74,6 @@
       "id": "phalangtv",
       "display_name": "Phá Làng TV",
       "logo": "https://raw.githubusercontent.com/xiaomi308hd/thumbnail/main/phalangtv.png",
-      "playlist_file": "thethao-plapi.m3u",
       "enabled": true,
       "api_type": "plapi_graph",
       "method": "POST",
@@ -126,26 +122,10 @@
       "referer_by_host": {}
     },
     {
-      "name": "GioVangTV",
-      "id": "giovang",
-      "display_name": "Giờ Vàng TV",
-      "logo": "",
-      "playlist_file": "thethao-giovang.m3u",
-      "enabled": true,
-      "method": "GET",
-      "url": "https://live-api.keonhacaitp.one/storage/livestream/all.json",
-      "parser": "giovangtv",
-      "headers": {
-        "Accept": "application/json",
-        "User-Agent": "Mozilla/5.0"
-      }
-    },
-    {
       "name": "LuongSonTV",
       "id": "luongson",
       "display_name": "Lương Sơn TV",
       "logo": "",
-      "playlist_file": "thethao-luongson.m3u",
       "enabled": true,
       "method": "GET",
       "url": "https://luongson8.org/api/dv2-streaming-plugin/streams-range",
@@ -173,7 +153,6 @@
       "id": "choangtv",
       "display_name": "ChoangTV",
       "logo": "",
-      "playlist_file": "thethao-choangtv.m3u",
       "enabled": true,
       "method": "GET",
       "url": "https://api.choangtv25.com/matchSchedule/getList",
