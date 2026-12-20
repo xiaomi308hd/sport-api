@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:26:36.581509+00:00",
+  "updated_at": "2026-12-20T07:45:33.268234+00:00",
   "sources": [
     {
       "id": "chuoichientv",
@@ -1223,66 +1223,8 @@
       "stale": false,
       "error": "",
       "match_count": 100,
-      "stream_count": 315,
+      "stream_count": 316,
       "leagues": [
-        {
-          "name": "Giải bóng rổ nam Hàn Quốc",
-          "logo": "https://img.cltvap.cc/basketball/competition/f841aa3bd3c2aeffca04f78bfaeecaf7.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-edq0esdr4j4aekx",
-              "title": "Anyang KGC vs Incheon",
-              "home": "Anyang KGC",
-              "away": "Incheon",
-              "home_logo": "https://img.cltvap.cc/basketball/team/30683c359531664a5b97f129c047fcdc.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/64656d413393bbf84730b123a43cb876.png!w80",
-              "time": "2026-12-20T12:00:00+07:00",
-              "time_label": "20/12 12:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "mhd-match-g676jslz61wfokr",
-              "title": "Goyang Carrot Jumpers vs Seoul Knights",
-              "home": "Goyang Carrot Jumpers",
-              "away": "Seoul Knights",
-              "home_logo": "https://img.cltvap.cc/basketball/team/4a5ba2f4b39c4cb6db259ed9fb916da1.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/2ff3c6a0bc1b8b688fb0b8fa15c34b0a.png!w80",
-              "time": "2026-12-20T14:30:00+07:00",
-              "time_label": "20/12 14:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-o07dzsmr589cmkn",
-              "title": "Seoul Samsung Thunders vs Busan KTF Sonicboom",
-              "home": "Seoul Samsung Thunders",
-              "away": "Busan KTF Sonicboom",
-              "home_logo": "https://img.cltvap.cc/basketball/team/9adc8e5768f7787b81ad366fed7b5edd.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/624b1a84ff50919f44835640108bdd42.png!w80",
-              "time": "2026-12-20T14:30:00+07:00",
-              "time_label": "20/12 14:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-oj7x6szgxp0a47g",
-              "title": "KCC Egis vs LG Sakers",
-              "home": "KCC Egis",
-              "away": "LG Sakers",
-              "home_logo": "https://img.cltvap.cc/basketball/team/0add24fc964de3ea25e83417aa301f81.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/b3a61f88692a8a3836f3b93ba65b98da.png!w80",
-              "time": "2026-12-21T17:00:00+07:00",
-              "time_label": "21/12 17:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
         {
           "name": "Giải bóng đá nữ Úc",
           "logo": "https://img.cltvap.cc/football/competition/3391c527d7cfb37ff6f5c9c05042869b.png!w80",
@@ -1335,6 +1277,51 @@
           ]
         },
         {
+          "name": "Giải bóng rổ nam Hàn Quốc",
+          "logo": "https://img.cltvap.cc/basketball/competition/f841aa3bd3c2aeffca04f78bfaeecaf7.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-g676jslz61wfokr",
+              "title": "Goyang Carrot Jumpers vs Seoul Knights",
+              "home": "Goyang Carrot Jumpers",
+              "away": "Seoul Knights",
+              "home_logo": "https://img.cltvap.cc/basketball/team/4a5ba2f4b39c4cb6db259ed9fb916da1.png!w80",
+              "away_logo": "https://img.cltvap.cc/basketball/team/2ff3c6a0bc1b8b688fb0b8fa15c34b0a.png!w80",
+              "time": "2026-12-20T14:30:00+07:00",
+              "time_label": "20/12 14:30",
+              "status": "live",
+              "score": "",
+              "stream_count": 4
+            },
+            {
+              "id": "mhd-match-o07dzsmr589cmkn",
+              "title": "Seoul Samsung Thunders vs Busan KTF Sonicboom",
+              "home": "Seoul Samsung Thunders",
+              "away": "Busan KTF Sonicboom",
+              "home_logo": "https://img.cltvap.cc/basketball/team/9adc8e5768f7787b81ad366fed7b5edd.png!w80",
+              "away_logo": "https://img.cltvap.cc/basketball/team/624b1a84ff50919f44835640108bdd42.png!w80",
+              "time": "2026-12-20T14:30:00+07:00",
+              "time_label": "20/12 14:30",
+              "status": "live",
+              "score": "",
+              "stream_count": 4
+            },
+            {
+              "id": "mhd-match-oj7x6szgxp0a47g",
+              "title": "KCC Egis vs LG Sakers",
+              "home": "KCC Egis",
+              "away": "LG Sakers",
+              "home_logo": "https://img.cltvap.cc/basketball/team/0add24fc964de3ea25e83417aa301f81.png!w80",
+              "away_logo": "https://img.cltvap.cc/basketball/team/b3a61f88692a8a3836f3b93ba65b98da.png!w80",
+              "time": "2026-12-21T17:00:00+07:00",
+              "time_label": "21/12 17:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
           "name": "Giải vô địch quốc gia Úc",
           "logo": "https://img.cltvap.cc/football/competition/76722a157176d354a952c671bb46cc7e.png!w80",
           "matches": [
@@ -1347,7 +1334,7 @@
               "away_logo": "https://img.cltvap.cc/football/team/cb7c21cdf0ae82e8a97065118f89f816.png!w80",
               "time": "2026-12-20T15:00:00+07:00",
               "time_label": "20/12 15:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
               "stream_count": 3
             },
@@ -2323,6 +2310,19 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "mhd-match-9gkl6s6xr3nfmkx",
+              "title": "Cleveland Cavaliers vs New York Knicks",
+              "home": "Cleveland Cavaliers",
+              "away": "New York Knicks",
+              "home_logo": "https://img.cltvap.cc/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png!w80",
+              "away_logo": "https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80",
+              "time": "2026-12-22T07:00:00+07:00",
+              "time_label": "22/12 07:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
             }
           ]
         },
@@ -2756,18 +2756,18 @@
       "stream_count": 1,
       "leagues": [
         {
-          "name": "SV.League Women",
+          "name": "Hạng A Quốc Gia 2026 Nữ",
           "logo": "",
           "matches": [
             {
-              "id": "mhd-match-6454548219f042b39628289943565138",
-              "title": "Okayama Seagulls Women vs Osaka Marvelous Women",
-              "home": "Okayama Seagulls Women",
-              "away": "Osaka Marvelous Women",
-              "home_logo": "https://static.flashscore.com/res/image/data/hbnnxXeM-KGU5ehTK.png",
-              "away_logo": "https://static.flashscore.com/res/image/data/Slt5D1Cr-h682SIu5.png",
-              "time": "2026-12-20T12:05:00+07:00",
-              "time_label": "20/12 12:05",
+              "id": "mhd-match-7a039758c6ff42768af9b6035f51653b",
+              "title": "Cảng Hải Phòng vs TP Hồ Chí Minh",
+              "home": "Cảng Hải Phòng",
+              "away": "TP Hồ Chí Minh",
+              "home_logo": "https://upload.wikimedia.org/wikipedia/vi/a/a1/Logo_C%E1%BA%A3ng_H%E1%BA%A3i_Ph%C3%B2ng.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=original",
+              "away_logo": "https://thumb.wikimedia.org/wikipedia/vi/thumb/1/12/Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg/250px-Bi%E1%BB%83u_tr%C6%B0ng_c%E1%BB%A7a_TP_HCM.svg.png",
+              "time": "2026-12-20T15:00:00+07:00",
+              "time_label": "20/12 15:00",
               "status": "live",
               "score": "",
               "stream_count": 1
@@ -2785,47 +2785,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 140,
+      "match_count": 141,
       "stream_count": 172,
       "leagues": [
-        {
-          "name": "Japanese Football League",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/6c3c84e1c02d4b5226e5d09361aca6ab.png",
-          "matches": [
-            {
-              "id": "mhd-match-965mkyhkjkk2r1g",
-              "title": "Azul Claro Numazu vs Iwate Grulla Morioka",
-              "home": "Azul Claro Numazu",
-              "away": "Iwate Grulla Morioka",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/93f986d33eb450bfbee18b2c72ab2fc9.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/6a2af4e6be18c45984a93fce2e76fb7f.png",
-              "time": "2026-12-20T12:00:00+07:00",
-              "time_label": "20/12 12:00",
-              "status": "Second Half",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "J.League U-21",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/92077ffa142a4cb8af28dc571a90bfc0.png",
-          "matches": [
-            {
-              "id": "mhd-match-l5ergphkox20r8k",
-              "title": "V-Varen Nagasaki U21 vs Shimizu S-Pulse U21",
-              "home": "V-Varen Nagasaki U21",
-              "away": "Shimizu S-Pulse U21",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/7bfa53842a2947b39cc84ee64eba971a.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/fdae89246ac6441aae7f6cf4cec05ecf.png",
-              "time": "2026-12-20T12:00:00+07:00",
-              "time_label": "20/12 12:00",
-              "status": "Second Half",
-              "score": "1-1",
-              "stream_count": 1
-            }
-          ]
-        },
         {
           "name": "Australia W-League",
           "logo": "https://global-cdn.cdnx.tech/football/competition/16e09c13832d48afbb8a542a8628ed1c.png",
@@ -2839,8 +2801,8 @@
               "away_logo": "https://global-cdn.cdnx.tech/football/team/55233b8d9e0c1a7348ec42d02a2bd219.png",
               "time": "2026-12-20T13:00:00+07:00",
               "time_label": "20/12 13:00",
-              "status": "First Half",
-              "score": "0-0",
+              "status": "Second Half",
+              "score": "0-1",
               "stream_count": 1
             }
           ]
@@ -2858,8 +2820,8 @@
               "away_logo": "https://global-cdn.cdnx.tech/football/team/df5e92ce4493d63214e8036ad15c1915.png",
               "time": "2026-12-20T14:00:00+07:00",
               "time_label": "20/12 14:00",
-              "status": "scheduled",
-              "score": "0-0",
+              "status": "First Half",
+              "score": "1-0",
               "stream_count": 2
             },
             {
@@ -2873,7 +2835,7 @@
               "time_label": "20/12 15:30",
               "status": "scheduled",
               "score": "0-0",
-              "stream_count": 2
+              "stream_count": 1
             }
           ]
         },
@@ -2890,8 +2852,8 @@
               "away_logo": "https://global-cdn.cdnx.tech/football/team/6d388654b2688e4e347df09128431c25.png",
               "time": "2026-12-20T14:00:00+07:00",
               "time_label": "20/12 14:00",
-              "status": "scheduled",
-              "score": "0-0",
+              "status": "First Half",
+              "score": "0-1",
               "stream_count": 1
             },
             {
@@ -2904,6 +2866,51 @@
               "time": "2026-12-20T18:00:00+07:00",
               "time_label": "20/12 18:00",
               "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "Hainan Football City League",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/f7fbd1b1ec90176d9fcbe3e264061234.png",
+          "matches": [
+            {
+              "id": "mhd-match-l7oqdehjy7gkr51",
+              "title": "Qionghai Team vs Baisha Team",
+              "home": "Qionghai Team",
+              "away": "Baisha Team",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/76b710e8a1cc8403f334a0bf3a152009.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/96d7d603b79aa4ade1556ad5189dd439.png",
+              "time": "2026-12-20T14:30:00+07:00",
+              "time_label": "20/12 14:30",
+              "status": "First Half",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-2y8m4zhv0l5oql0",
+              "title": "Chengmai Team vs Tunchang Team",
+              "home": "Chengmai Team",
+              "away": "Tunchang Team",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/7c683559866f5d63f1b70ecbb2972994.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/7d9fad809be1fec6ee2aa1603b54edfb.png",
+              "time": "2026-12-20T14:30:00+07:00",
+              "time_label": "20/12 14:30",
+              "status": "First Half",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-vjxm8ghkvyk4r6o",
+              "title": "Dongfang Team vs Baoting Team",
+              "home": "Dongfang Team",
+              "away": "Baoting Team",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/b98a8fe9fbbd82e6378c6a1e20b3782b.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/73ccaa405455cf96fea6a4ebfba22882.png",
+              "time": "2026-12-20T14:40:00+07:00",
+              "time_label": "20/12 14:40",
+              "status": "First Half",
               "score": "0-0",
               "stream_count": 1
             }
@@ -4942,7 +4949,7 @@
               "time": "2026-12-20T13:00:00+07:00",
               "time_label": "20/12 13:00",
               "status": "live",
-              "score": "3-1",
+              "score": "9-7",
               "stream_count": 1
             },
             {
@@ -4955,7 +4962,7 @@
               "time": "2026-12-20T13:00:00+07:00",
               "time_label": "20/12 13:00",
               "status": "live",
-              "score": "2-2",
+              "score": "7-7",
               "stream_count": 1
             }
           ]
@@ -4974,7 +4981,7 @@
               "time": "2026-12-20T13:00:00+07:00",
               "time_label": "20/12 13:00",
               "status": "live",
-              "score": "2-2",
+              "score": "6-9",
               "stream_count": 1
             }
           ]
