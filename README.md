@@ -153,3 +153,10 @@ Generated `#EXTINF` rows include `x-home-logo`, `x-away-logo`, `x-home-name`, `x
 ### Lương Sơn TV
 
 Nguồn Lương Sơn TV lấy lịch và các link phát từ endpoint `streams-range`, tự động phân trang theo khoảng ngày hôm trước đến ngày mai. Luồng được ghi vào `thethao.m3u` với `x-source="luongson"`. Link HLS được ưu tiên, sau đó mới dùng URL HLS gốc hoặc FLV; các luồng được gắn `Referer: https://luongson8.org/` để hỗ trợ máy chủ yêu cầu kiểm tra nguồn nhúng.
+
+
+## Nguồn Vebo TV
+
+Provider `vebo` đọc API `https://vebo9.cc/api/dv2-streaming-plugin/streams-range` theo khoảng ngày hôm trước đến ngày mai và tự phân trang theo `totalPages` (mặc định 100 bản ghi/trang). Dữ liệu trận đấu được chuẩn hóa theo cấu trúc teams/league/kickoff/score/livestream.links; ưu tiên `linkHls`, sau đó `url`, cuối cùng `linkFlv`. Mỗi trận dùng tiền tố `vebo-` trong ID để tránh trùng EPG với nguồn khác.
+
+Lưu ý: API mẫu trả `livestream.available=false` và các `isStreaming=false`, nhưng vẫn chứa URL trong `links[]`. Parser giữ các URL do API cung cấp (không tự dựng URL); đây là link được công bố cho trận/lịch phát, không phải xác nhận rằng stream đang live hoặc phát được tại thời điểm đồng bộ. Trình phát cần thử kết nối khi đến giờ; nếu API không trả URL hợp lệ thì trận không được đưa vào playlist. Luồng Vebo được gắn Referer `https://vebo9.cc/`.

@@ -2231,6 +2231,84 @@ def parse_luongson_match(item, api):
     }
 
 
+
+def fetch_vebo(api):
+    """Vebo TV: lấy lịch và link phát từ streams-range, tự phân trang."""
+    today = datetime.now(VN_TZ).date()
+    date_from = today - timedelta(days=int(api.get("date_range_days_before", 1)))
+    date_to = today + timedelta(days=int(api.get("date_range_days_after", 1)))
+    page_size = max(1, int(api.get("page_size", 100)))
+    max_pages = max(1, int(api.get("max_pages", 30)))
+    all_matches = []
+    seen = set()
+    page = 1
+
+    for _ in range(max_pages):
+        params = {
+            "from": date_from.isoformat(),
+            "to": date_to.isoformat(),
+            "page": page,
+            "pageSize": page_size
+        }
+        payload = request_json(
+            api["url"],
+            method="GET",
+            headers=api.get("headers", {}),
+            params=params
+        )
+        if not isinstance(payload, dict) or clean(payload.get("status")).lower() not in ("success", "ok"):
+            raise RuntimeError("Vebo TV: response streams-range không hợp lệ")
+
+        chunk = payload.get("matches_by_date") or []
+        if not isinstance(chunk, list):
+            raise RuntimeError("Vebo TV: matches_by_date không phải danh sách")
+
+        for item in chunk:
+            if not isinstance(item, dict):
+                continue
+            key = clean(first_value(item.get("match_id"), item.get("slug")))
+            if key and key in seen:
+                continue
+            if key:
+                seen.add(key)
+            all_matches.append(item)
+
+        pagination = payload.get("pagination") or {}
+        total_pages = int(pagination.get("totalPages") or 0)
+        if total_pages:
+            if page >= total_pages:
+                break
+        elif len(chunk) < page_size:
+            break
+        if not chunk:
+            break
+        page += 1
+
+    log.info(
+        "Vebo TV: %s trận từ %s đến %s (đã đọc %s trang)",
+        len(all_matches), date_from.isoformat(), date_to.isoformat(), page
+    )
+    return all_matches
+
+
+def parse_vebo_match(item, api):
+    """Chuẩn hóa fixture Vebo; giữ cả link lịch phát để player thử khi đến giờ."""
+    match = parse_luongson_match(item, api)
+    if not match:
+        return None
+
+    # Namespace riêng tránh trùng tvg-id với các provider khác.
+    external_id = clean(match.get("externalId"))
+    if external_id and not external_id.startswith("vebo-"):
+        match["externalId"] = "vebo-" + external_id
+
+    display_name = clean(api.get("display_name") or api.get("name") or "Vebo TV")
+    if match.get("blvs"):
+        for broadcaster in match["blvs"]:
+            broadcaster["name"] = display_name
+    return match
+
+
 def fetch_api(api):
     if api.get("parser") == "colatv" or api.get("id") == "colatv":
         return fetch_colatv(api)
@@ -2246,6 +2324,9 @@ def fetch_api(api):
 
     if parser == "luongson" or api.get("id") == "luongson":
         return fetch_luongson(api)
+
+    if parser == "vebo" or api.get("id") == "vebo":
+        return fetch_vebo(api)
 
     params = dict(api.get("params") or {})
     if api.get("dynamic_date_param"):
@@ -2312,6 +2393,8 @@ def parse_api_items(items, api):
                 match = parse_s8_match(item, api)
             elif parser == "luongson" or api.get("id") == "luongson":
                 match = parse_luongson_match(item, api)
+            elif parser == "vebo" or api.get("id") == "vebo":
+                match = parse_vebo_match(item, api)
             else:
                 match = parse_generic_match(item, api)
 
