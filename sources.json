@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:16:29.399022+00:00",
+  "updated_at": "2026-12-23T02:00:01.545265+00:00",
   "sources": [
     {
       "id": "chuoichientv",
@@ -10,60 +10,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 4,
-      "stream_count": 36,
+      "match_count": 17,
+      "stream_count": 60,
       "leagues": [
-        {
-          "name": "VĐQG Bồ Đào Nha",
-          "logo": "https://media.chuoichientv.net/media/20251115_113434_bf202ae5.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "SC Braga vs Academico Viseu",
-              "home": "SC Braga",
-              "away": "Academico Viseu",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125616_ba3508c7.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133127_66806a24.png",
-              "time": "2026-12-23T01:45:00+07:00",
-              "time_label": "23/12 01:45",
-              "status": "2h",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "",
-              "title": "Sporting CP vs Estoril",
-              "home": "Sporting CP",
-              "away": "Estoril",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125618_6227fe0e.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125618_faa28d66.png",
-              "time": "2026-12-23T03:45:00+07:00",
-              "time_label": "23/12 03:45",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
-        {
-          "name": "Super Cup",
-          "logo": "https://media.chuoichientv.net/media/20251115_115541_02de7ab8.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "Inter vs Lazio",
-              "home": "Inter",
-              "away": "Lazio",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125605_14c915ad.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125559_9e8fc4c8.png",
-              "time": "2026-12-23T03:00:00+07:00",
-              "time_label": "23/12 03:00",
-              "status": "1h",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
         {
           "name": "Nữ Mexico",
           "logo": "https://media.chuoichientv.net/media/20251115_120046_00fdc725.png",
@@ -77,9 +26,277 @@
               "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_143656_1a6867bd.png",
               "time": "2026-12-23T09:00:00+07:00",
               "time_label": "23/12 09:00",
-              "status": "ns",
+              "status": "live",
               "score": "",
               "stream_count": 9
+            }
+          ]
+        },
+        {
+          "name": "VĐQG Indonesia",
+          "logo": "https://media.chuoichientv.net/media/20251115_115658_47d5d299.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Persepam Madura Utd vs PSM Makassar",
+              "home": "Persepam Madura Utd",
+              "away": "PSM Makassar",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134616_ea998238.png",
+              "away_logo": "https://media.chuoichientv.net/media/20260913_083928_2f3084b2.png",
+              "time": "2026-12-23T15:30:00+07:00",
+              "time_label": "23/12 15:30",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "Persib Bandung vs Bhayangkara FC",
+              "home": "Persib Bandung",
+              "away": "Bhayangkara FC",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134451_f0892f53.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_140534_c6ee7156.png",
+              "time": "2026-12-23T19:00:00+07:00",
+              "time_label": "23/12 19:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Cup Bóng Đá Nhật",
+          "logo": "https://media.chuoichientv.net/media/20251115_115528_7b70e6f1.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Machida Zelvia vs Kashiwa Reysol",
+              "home": "Machida Zelvia",
+              "away": "Kashiwa Reysol",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132416_e9d110f2.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132408_f7de4656.png",
+              "time": "2026-12-23T16:30:00+07:00",
+              "time_label": "23/12 16:30",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "Yokohama FC vs Yokohama F. Marinos",
+              "home": "Yokohama FC",
+              "away": "Yokohama F. Marinos",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132417_d7e4c062.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132413_838cfa88.png",
+              "time": "2026-12-23T17:00:00+07:00",
+              "time_label": "23/12 17:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Thai League 1",
+          "logo": "https://media.chuoichientv.net/media/20251115_115517_2f9af8b3.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Sukhothai FC vs Pathum United",
+              "home": "Sukhothai FC",
+              "away": "Pathum United",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_131733_c31c0a2f.png",
+              "away_logo": "https://media.chuoichientv.net/media/20250917_201116_6ee53167.png",
+              "time": "2026-12-23T18:30:00+07:00",
+              "time_label": "23/12 18:30",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "Uthai Thani vs Buriram United",
+              "home": "Uthai Thani",
+              "away": "Buriram United",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_131737_d528e9c5.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_131733_ebcabb99.png",
+              "time": "2026-12-23T19:00:00+07:00",
+              "time_label": "23/12 19:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "VĐQG Malaysia",
+          "logo": "https://media.chuoichientv.net/media/20251115_112807_cc897047.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Johor Darul Takzim FC vs Selangor",
+              "home": "Johor Darul Takzim FC",
+              "away": "Selangor",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133412_4bfd7b04.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133856_68cbe083.png",
+              "time": "2026-12-23T19:15:00+07:00",
+              "time_label": "23/12 19:15",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "Terengganu vs Kuching FA",
+              "home": "Terengganu",
+              "away": "Kuching FA",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133854_27b88b55.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133857_ce6dbf10.png",
+              "time": "2026-12-23T20:00:00+07:00",
+              "time_label": "23/12 20:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Cúp Thổ Nhĩ Kỳ",
+          "logo": "https://media.chuoichientv.net/media/20251115_111314_fef15cc2.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Fatih Karagümrük vs Rizespor",
+              "home": "Fatih Karagümrük",
+              "away": "Rizespor",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125850_078e1090.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125844_b92012e6.png",
+              "time": "2026-12-23T21:00:00+07:00",
+              "time_label": "23/12 21:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "Galatasaray vs Muş Menderesspor",
+              "home": "Galatasaray",
+              "away": "Muş Menderesspor",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125652_ed875292.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125922_06399432.png",
+              "time": "2026-12-24T00:30:00+07:00",
+              "time_label": "24/12 00:30",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Hạng Nhất Ả Rập",
+          "logo": "https://media.chuoichientv.net/media/20251115_112818_2f043d95.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Hajer vs Damac",
+              "home": "Hajer",
+              "away": "Damac",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_134542_1e09ecbc.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_134005_f85c2439.png",
+              "time": "2026-12-23T21:35:00+07:00",
+              "time_label": "23/12 21:35",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Ngoại Hạng Ai Cập",
+          "logo": "https://media.chuoichientv.net/media/20251115_115436_37e97955.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "AL Masry vs El Gouna FC",
+              "home": "AL Masry",
+              "away": "El Gouna FC",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130124_ae02cf78.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130127_d5250566.png",
+              "time": "2026-12-23T22:00:00+07:00",
+              "time_label": "23/12 22:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "Smouha SC vs Pyramids FC",
+              "home": "Smouha SC",
+              "away": "Pyramids FC",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130126_bb68da1f.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png",
+              "time": "2026-12-24T01:00:00+07:00",
+              "time_label": "24/12 01:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Super Cup",
+          "logo": "https://media.chuoichientv.net/media/20251115_120117_e66e5887.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Al-Nassr vs Al-Ahli Jeddah",
+              "home": "Al-Nassr",
+              "away": "Al-Ahli Jeddah",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133413_e6842fb5.png",
+              "time": "2026-12-23T23:00:00+07:00",
+              "time_label": "23/12 23:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 6
+            }
+          ]
+        },
+        {
+          "name": "Championship",
+          "logo": "https://media.chuoichientv.net/media/20251115_113436_c88b3ac3.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Arbroath vs Inverness CT",
+              "home": "Arbroath",
+              "away": "Inverness CT",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_132730_2e54107e.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_132729_83d7b206.png",
+              "time": "2026-12-24T02:30:00+07:00",
+              "time_label": "24/12 02:30",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Hạng 2 Bồ Đào Nha",
+          "logo": "https://media.chuoichientv.net/media/20251115_111514_aa317319.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Tondela vs Benfica B",
+              "home": "Tondela",
+              "away": "Benfica B",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133124_f5ec5c54.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133448_a36148ca.png",
+              "time": "2026-12-24T03:15:00+07:00",
+              "time_label": "24/12 03:15",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
             }
           ]
         }
@@ -94,60 +311,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 54,
-      "stream_count": 108,
+      "match_count": 51,
+      "stream_count": 102,
       "leagues": [
-        {
-          "name": "Portuguese Primeria Liga",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Sporting Braga vs Viseu",
-              "home": "Sporting Braga",
-              "away": "Viseu",
-              "home_logo": "https://img.cltvap.cc/football/team/1fe75f826dab40e6e89cbe961c7e9116.png",
-              "away_logo": "https://img.cltvap.cc/football/team/bd659fbcfc82ac233cc8e329f35f2b50.png",
-              "time": "2026-12-23T01:45:00+07:00",
-              "time_label": "23/12 01:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Sporting CP vs Estoril",
-              "home": "Sporting CP",
-              "away": "Estoril",
-              "home_logo": "https://img.cltvap.cc/football/team/646764e6e2fe4ca7970b9eb87c8b65af.png",
-              "away_logo": "https://img.cltvap.cc/football/team/faeceacffbf35e28b7e71a5f90b6efdc.png",
-              "time": "2026-12-23T03:45:00+07:00",
-              "time_label": "23/12 03:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "EA SPORTS FC Supercup",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Inter Milan vs Lazio",
-              "home": "Inter Milan",
-              "away": "Lazio",
-              "home_logo": "https://img.cltvap.cc/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png",
-              "away_logo": "https://img.cltvap.cc/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
-              "time": "2026-12-23T03:00:00+07:00",
-              "time_label": "23/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
         {
           "name": "Mexico Liga MX Femenil",
           "logo": "",
@@ -930,60 +1096,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 83,
-      "stream_count": 251,
+      "match_count": 80,
+      "stream_count": 240,
       "leagues": [
-        {
-          "name": "Giải Bóng đá Vô địch Quốc gia Bồ Đào Nha",
-          "logo": "https://img.cltvap.cc/football/competition/944fcefc160f78322ddcc68ec995040e.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-9gklzi12op5im7x",
-              "title": "Braga vs CLB Viseu",
-              "home": "Braga",
-              "away": "CLB Viseu",
-              "home_logo": "https://img.cltvap.cc/football/team/1fe75f826dab40e6e89cbe961c7e9116.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/bd659fbcfc82ac233cc8e329f35f2b50.png!w80",
-              "time": "2026-12-23T01:45:00+07:00",
-              "time_label": "23/12 01:45",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "mhd-match-69759ig950pigk2",
-              "title": "Sporting vs CLB Estoril",
-              "home": "Sporting",
-              "away": "CLB Estoril",
-              "home_logo": "https://img.cltvap.cc/football/team/6a5153c73922a32013b9bc6cfbc20b26.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/faeceacffbf35e28b7e71a5f90b6efdc.png!w80",
-              "time": "2026-12-23T03:45:00+07:00",
-              "time_label": "23/12 03:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Siêu cúp Italia",
-          "logo": "https://img.cltvap.cc/football/competition/a9ee6c3bd224a7be9d7d117167e3c0e4.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-ezk96ij0rm5u1kn",
-              "title": "Inter Milan vs S.S. Lazio",
-              "home": "Inter Milan",
-              "away": "S.S. Lazio",
-              "home_logo": "https://img.cltvap.cc/football/team/aa2245702c40f77799a5ad4b119581a8.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/5a2ff46efa33abc6b2908eb6279dfbf8.png!w80",
-              "time": "2026-12-23T03:00:00+07:00",
-              "time_label": "23/12 03:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            }
-          ]
-        },
         {
           "name": "Hiệp hội Bóng rổ Quốc gia",
           "logo": "https://img.cltvap.cc/basketball/competition/061f5ab5b1a975fc1004529ec3f11fca.png!w80",
@@ -997,7 +1112,7 @@
               "away_logo": "https://img.cltvap.cc/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png!w80",
               "time": "2026-12-23T07:00:00+07:00",
               "time_label": "23/12 07:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
               "stream_count": 3
             },
@@ -1010,7 +1125,7 @@
               "away_logo": "https://img.cltvap.cc/basketball/team/3f82122a48e98eaccc5e71307eba801a.png!w80",
               "time": "2026-12-23T08:00:00+07:00",
               "time_label": "23/12 08:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
               "stream_count": 3
             },
@@ -1159,7 +1274,7 @@
               "away_logo": "https://img.cltvap.cc/football/team/c32ddb0be3a23ceca9a2ccfb599438eb.png!w80",
               "time": "2026-12-23T09:00:00+07:00",
               "time_label": "23/12 09:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
               "stream_count": 3
             }
@@ -2179,48 +2294,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 2,
-      "stream_count": 2,
-      "leagues": [
-        {
-          "name": "Portuguese Primeria Liga",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-3glrw7hn2y64qdy",
-              "title": "Sporting Braga vs Viseu",
-              "home": "Sporting Braga",
-              "away": "Viseu",
-              "home_logo": "https://imgts.sportpulseapiz.com/football/team/9vjxm8ghoojr6od/image/small",
-              "away_logo": "https://imgts.sportpulseapiz.com/football/team/3glrw7hwy16qdyj/image/small",
-              "time": "2026-12-23T01:45:00+07:00",
-              "time_label": "23/12 01:45",
-              "status": "live",
-              "score": "",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "EA SPORTS FC Supercup",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-4wyrn4hyz10dq86",
-              "title": "Inter vs Lazio",
-              "home": "Inter",
-              "away": "Lazio",
-              "home_logo": "https://imgts.sportpulseapiz.com/football/team/9dn1m1ghzl2moep/image/small",
-              "away_logo": "https://imgts.sportpulseapiz.com/football/team/8y39mp1hg44mojx/image/small",
-              "time": "2026-12-23T03:00:00+07:00",
-              "time_label": "23/12 03:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 1
-            }
-          ]
-        }
-      ]
+      "match_count": 0,
+      "stream_count": 0,
+      "leagues": []
     },
     {
       "id": "luongson",
@@ -2231,137 +2307,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 39,
-      "stream_count": 39,
+      "match_count": 31,
+      "stream_count": 31,
       "leagues": [
-        {
-          "name": "VĐQG Bồ Đào Nha",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/944fcefc160f78322ddcc68ec995040e.png",
-          "matches": [
-            {
-              "id": "mhd-match-3glrw7hn2y64qdy",
-              "title": "Sporting Braga vs Viseu",
-              "home": "Sporting Braga",
-              "away": "Viseu",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/1fe75f826dab40e6e89cbe961c7e9116.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/bd659fbcfc82ac233cc8e329f35f2b50.png",
-              "time": "2026-12-23T01:45:00+07:00",
-              "time_label": "23/12 01:45",
-              "status": "Second Half",
-              "score": "1-1",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-zp5rzghgvp4kq82",
-              "title": "Sporting CP vs Estoril",
-              "home": "Sporting CP",
-              "away": "Estoril",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/646764e6e2fe4ca7970b9eb87c8b65af.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/faeceacffbf35e28b7e71a5f90b6efdc.png",
-              "time": "2026-12-23T03:45:00+07:00",
-              "time_label": "23/12 03:45",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "English Football League Trophy",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/77ba314de2b78b96acbb57db11119189.png",
-          "matches": [
-            {
-              "id": "mhd-match-zp5rzgh37x3lq82",
-              "title": "Barnet vs Leicester City",
-              "home": "Barnet",
-              "away": "Leicester City",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/0d83e6e69804fe60f20e89b5c74605b7.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/37aec5cf94aa5fa74a012b5413d52d06.png",
-              "time": "2026-12-23T02:00:00+07:00",
-              "time_label": "23/12 02:00",
-              "status": "Second Half",
-              "score": "1-4",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-x7lm7phxo9vdm2w",
-              "title": "Wycombe Wanderers vs Arsenal U21",
-              "home": "Wycombe Wanderers",
-              "away": "Arsenal U21",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/127585ec5516604f658eae23497c65f5.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/f916b65e31da7d3ab0a378010c8bd01f.png",
-              "time": "2026-12-23T02:00:00+07:00",
-              "time_label": "23/12 02:00",
-              "status": "Second Half",
-              "score": "3-1",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vjxm8ghkgp07r6o",
-              "title": "Notts County vs Blackpool",
-              "home": "Notts County",
-              "away": "Blackpool",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/5d7e2120911c40529cd269812b8326a6.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/62b7c4ac681a4c23aaabfc576a71a1b1.png",
-              "time": "2026-12-23T02:00:00+07:00",
-              "time_label": "23/12 02:00",
-              "status": "Second Half",
-              "score": "1-1",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-3glrw7h41z99qdy",
-              "title": "Luton Town vs Crystal Palace U21",
-              "home": "Luton Town",
-              "away": "Crystal Palace U21",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/16bc06f57acb460eb9963a1fa87902b4.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/8a63771079e4f658f8d34b061ee1975b.png",
-              "time": "2026-12-23T02:00:00+07:00",
-              "time_label": "23/12 02:00",
-              "status": "Second Half",
-              "score": "2-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "English Football League One",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/89d1cc40d46c553cb311b8220bfa3d5d.png",
-          "matches": [
-            {
-              "id": "mhd-match-2y8m4zh5902dql0",
-              "title": "Mansfield Town vs Leyton Orient",
-              "home": "Mansfield Town",
-              "away": "Leyton Orient",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/85b73a0e5e790787ff4c0b40195f7999.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/c745531bb274b05b583273531e812783.png",
-              "time": "2026-12-23T02:45:00+07:00",
-              "time_label": "23/12 02:45",
-              "status": "First Half",
-              "score": "1-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "EA SPORTS FC Supercup",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/a9ee6c3bd224a7be9d7d117167e3c0e4.png",
-          "matches": [
-            {
-              "id": "mhd-match-4wyrn4hyz10dq86",
-              "title": "Inter Milan vs Lazio",
-              "home": "Inter Milan",
-              "away": "Lazio",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
-              "time": "2026-12-23T03:00:00+07:00",
-              "time_label": "23/12 03:00",
-              "status": "First Half",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
         {
           "name": "Mexico Liga MX Femenil",
           "logo": "https://global-cdn.cdnx.tech/football/competition/a6350b03022c4e5344c808657c3282bb.png",
@@ -2836,137 +2784,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 39,
-      "stream_count": 39,
+      "match_count": 31,
+      "stream_count": 31,
       "leagues": [
-        {
-          "name": "VĐQG Bồ Đào Nha",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/944fcefc160f78322ddcc68ec995040e.png",
-          "matches": [
-            {
-              "id": "mhd-match-vebo-3glrw7hn2y64qdy",
-              "title": "Sporting Braga vs Viseu",
-              "home": "Sporting Braga",
-              "away": "Viseu",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/1fe75f826dab40e6e89cbe961c7e9116.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/bd659fbcfc82ac233cc8e329f35f2b50.png",
-              "time": "2026-12-23T01:45:00+07:00",
-              "time_label": "23/12 01:45",
-              "status": "Second Half",
-              "score": "1-1",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vebo-zp5rzghgvp4kq82",
-              "title": "Sporting CP vs Estoril",
-              "home": "Sporting CP",
-              "away": "Estoril",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/646764e6e2fe4ca7970b9eb87c8b65af.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/faeceacffbf35e28b7e71a5f90b6efdc.png",
-              "time": "2026-12-23T03:45:00+07:00",
-              "time_label": "23/12 03:45",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "English Football League Trophy",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/77ba314de2b78b96acbb57db11119189.png",
-          "matches": [
-            {
-              "id": "mhd-match-vebo-zp5rzgh37x3lq82",
-              "title": "Barnet vs Leicester City",
-              "home": "Barnet",
-              "away": "Leicester City",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/0d83e6e69804fe60f20e89b5c74605b7.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/37aec5cf94aa5fa74a012b5413d52d06.png",
-              "time": "2026-12-23T02:00:00+07:00",
-              "time_label": "23/12 02:00",
-              "status": "Second Half",
-              "score": "1-4",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vebo-x7lm7phxo9vdm2w",
-              "title": "Wycombe Wanderers vs Arsenal U21",
-              "home": "Wycombe Wanderers",
-              "away": "Arsenal U21",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/127585ec5516604f658eae23497c65f5.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/f916b65e31da7d3ab0a378010c8bd01f.png",
-              "time": "2026-12-23T02:00:00+07:00",
-              "time_label": "23/12 02:00",
-              "status": "Second Half",
-              "score": "3-1",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vebo-vjxm8ghkgp07r6o",
-              "title": "Notts County vs Blackpool",
-              "home": "Notts County",
-              "away": "Blackpool",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/5d7e2120911c40529cd269812b8326a6.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/62b7c4ac681a4c23aaabfc576a71a1b1.png",
-              "time": "2026-12-23T02:00:00+07:00",
-              "time_label": "23/12 02:00",
-              "status": "Second Half",
-              "score": "1-1",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vebo-3glrw7h41z99qdy",
-              "title": "Luton Town vs Crystal Palace U21",
-              "home": "Luton Town",
-              "away": "Crystal Palace U21",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/16bc06f57acb460eb9963a1fa87902b4.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/8a63771079e4f658f8d34b061ee1975b.png",
-              "time": "2026-12-23T02:00:00+07:00",
-              "time_label": "23/12 02:00",
-              "status": "Second Half",
-              "score": "2-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "English Football League One",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/89d1cc40d46c553cb311b8220bfa3d5d.png",
-          "matches": [
-            {
-              "id": "mhd-match-vebo-2y8m4zh5902dql0",
-              "title": "Mansfield Town vs Leyton Orient",
-              "home": "Mansfield Town",
-              "away": "Leyton Orient",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/85b73a0e5e790787ff4c0b40195f7999.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/c745531bb274b05b583273531e812783.png",
-              "time": "2026-12-23T02:45:00+07:00",
-              "time_label": "23/12 02:45",
-              "status": "First Half",
-              "score": "1-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "EA SPORTS FC Supercup",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/a9ee6c3bd224a7be9d7d117167e3c0e4.png",
-          "matches": [
-            {
-              "id": "mhd-match-vebo-4wyrn4hyz10dq86",
-              "title": "Inter Milan vs Lazio",
-              "home": "Inter Milan",
-              "away": "Lazio",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/a8cd83c5eca342bbafa6ab8134c27e80.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/a7d8df44da2f4c73a00009220fcd94a4.png",
-              "time": "2026-12-23T03:00:00+07:00",
-              "time_label": "23/12 03:00",
-              "status": "First Half",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
         {
           "name": "Mexico Liga MX Femenil",
           "logo": "https://global-cdn.cdnx.tech/football/competition/a6350b03022c4e5344c808657c3282bb.png",
@@ -3441,9 +3261,61 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 0,
-      "stream_count": 0,
-      "leagues": []
+      "match_count": 3,
+      "stream_count": 3,
+      "leagues": [
+        {
+          "name": "top top",
+          "logo": "",
+          "matches": [
+            {
+              "id": "mhd-match-choangtv-11815",
+              "title": "PLAYER ONE vs PLAYER TWO",
+              "home": "PLAYER ONE",
+              "away": "PLAYER TWO",
+              "home_logo": "https://cdn-choangtv.com/img/logo/1797989653741_Screenshot 2026-12-19 165935.png",
+              "away_logo": "https://cdn-choangtv.com/img/logo/1797989653673_Screenshot 2026-12-19 165935.png",
+              "time": "2026-12-23T08:00:00+07:00",
+              "time_label": "23/12 08:00",
+              "status": "live",
+              "score": "4-5",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-choangtv-11816",
+              "title": "LEEGY vs ALVIN",
+              "home": "LEEGY",
+              "away": "ALVIN",
+              "home_logo": "https://cdn-choangtv.com/img/logo/1797989735456_Screenshot 2026-12-19 165935.png",
+              "away_logo": "https://cdn-choangtv.com/img/logo/1797989735128_Screenshot 2026-12-19 165935.png",
+              "time": "2026-12-23T08:40:00+07:00",
+              "time_label": "23/12 08:40",
+              "status": "live",
+              "score": "4-3",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "VÔ ĐỊCH BILLIARDS & SNOOKER QUỐC GIA",
+          "logo": "",
+          "matches": [
+            {
+              "id": "mhd-match-choangtv-11813",
+              "title": "Nguyễn Hoàng Phong vs Thiện Bắc Kạn",
+              "home": "Nguyễn Hoàng Phong",
+              "away": "Thiện Bắc Kạn",
+              "home_logo": "https://cdn-choangtv.com/img/logo/1797980059318_nguyen-hoang-phong.jpg",
+              "away_logo": "https://cdn-choangtv.com/img/logo/1797980060409_thien-bac-kan.jpg",
+              "time": "2026-12-23T09:00:00+07:00",
+              "time_label": "23/12 09:00",
+              "status": "live",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        }
+      ]
     }
   ]
 }
