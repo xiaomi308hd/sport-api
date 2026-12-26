@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:42:03.070571+00:00",
+  "updated_at": "2026-12-26T23:28:22.933846+00:00",
   "sources": [
     {
       "id": "chuoichientv",
@@ -10,80 +10,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 20,
-      "stream_count": 180,
+      "match_count": 18,
+      "stream_count": 162,
       "leagues": [
-        {
-          "name": "Ngoại Hạng Anh",
-          "logo": "https://media.chuoichientv.net/media/20251115_112438_ee162444.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "Hull City vs Liverpool",
-              "home": "Hull City",
-              "away": "Liverpool",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_e5825be5.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-              "time": "2026-12-27T00:30:00+07:00",
-              "time_label": "27/12 00:30",
-              "status": "2h",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "",
-              "title": "Newcastle vs Manchester City",
-              "home": "Newcastle",
-              "away": "Manchester City",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_2cdfd5d4.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png",
-              "time": "2026-12-27T03:00:00+07:00",
-              "time_label": "27/12 03:00",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "",
-              "title": "Coventry vs Chelsea",
-              "home": "Coventry",
-              "away": "Chelsea",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130857_3064f92b.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
-              "time": "2026-12-27T21:00:00+07:00",
-              "time_label": "27/12 21:00",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "",
-              "title": "Manchester United vs Nottingham Forest",
-              "home": "Manchester United",
-              "away": "Nottingham Forest",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125544_6dff7e1a.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_9c96cd68.png",
-              "time": "2026-12-27T23:30:00+07:00",
-              "time_label": "27/12 23:30",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "",
-              "title": "Crystal Palace vs Arsenal",
-              "home": "Crystal Palace",
-              "away": "Arsenal",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_3a5b60eb.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-              "time": "2026-12-28T02:00:00+07:00",
-              "time_label": "28/12 02:00",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
         {
           "name": "SV.League W",
           "logo": "https://media.chuoichientv.net/media/20260508_185415_1b4dab26.png",
@@ -302,6 +231,51 @@
           ]
         },
         {
+          "name": "Ngoại Hạng Anh",
+          "logo": "https://media.chuoichientv.net/media/20251115_112438_ee162444.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Coventry vs Chelsea",
+              "home": "Coventry",
+              "away": "Chelsea",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130857_3064f92b.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png",
+              "time": "2026-12-27T21:00:00+07:00",
+              "time_label": "27/12 21:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Manchester United vs Nottingham Forest",
+              "home": "Manchester United",
+              "away": "Nottingham Forest",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125544_6dff7e1a.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_9c96cd68.png",
+              "time": "2026-12-27T23:30:00+07:00",
+              "time_label": "27/12 23:30",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "",
+              "title": "Crystal Palace vs Arsenal",
+              "home": "Crystal Palace",
+              "away": "Arsenal",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_3a5b60eb.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
+              "time": "2026-12-28T02:00:00+07:00",
+              "time_label": "28/12 02:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 9
+            }
+          ]
+        },
+        {
           "name": "AFC Champions League",
           "logo": "https://media.chuoichientv.net/media/20251115_115610_bd9cc718.png",
           "matches": [
@@ -350,157 +324,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 36,
-      "stream_count": 76,
+      "match_count": 30,
+      "stream_count": 64,
       "leagues": [
-        {
-          "name": "Belgian Pro League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Oud-Heverlee Leuven vs KVC Westerlo",
-              "home": "Oud-Heverlee Leuven",
-              "away": "KVC Westerlo",
-              "home_logo": "https://img.cltvap.cc/football/team/3d0191f6fe1e152222e4b19b3cc9316a.png",
-              "away_logo": "https://img.cltvap.cc/football/team/d702c6992274d3c1d1dfc4c1b69ae932.png",
-              "time": "2026-12-27T00:15:00+07:00",
-              "time_label": "27/12 00:15",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Standard Liege vs Union Saint-Gilloise",
-              "home": "Standard Liege",
-              "away": "Union Saint-Gilloise",
-              "home_logo": "https://img.cltvap.cc/football/team/dcfd6a2671c5c5e09dd83daeb85feff9.png",
-              "away_logo": "https://img.cltvap.cc/football/team/b796af8f1a3f43d5d56f4a4255b87260.png",
-              "time": "2026-12-27T02:45:00+07:00",
-              "time_label": "27/12 02:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "RAAL La Louvière vs SK Beveren",
-              "home": "RAAL La Louvière",
-              "away": "SK Beveren",
-              "home_logo": "https://img.cltvap.cc/football/team/68d4b5edf560156939713dd5872a1627.png",
-              "away_logo": "https://img.cltvap.cc/football/team/91eaf9aa0b7dff375fbdcbceb36595b7.png",
-              "time": "2026-12-27T02:45:00+07:00",
-              "time_label": "27/12 02:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Anderlecht vs Sint-Truidense",
-              "home": "Anderlecht",
-              "away": "Sint-Truidense",
-              "home_logo": "https://img.cltvap.cc/football/team/314b79b01ab66f6cc42c405b64791498.png",
-              "away_logo": "https://img.cltvap.cc/football/team/cd4b9f1063c75c9d151ccd545aed740c.png",
-              "time": "2026-12-27T19:30:00+07:00",
-              "time_label": "27/12 19:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Racing Genk vs KVSK Lommel",
-              "home": "Racing Genk",
-              "away": "KVSK Lommel",
-              "home_logo": "https://img.cltvap.cc/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png",
-              "away_logo": "https://img.cltvap.cc/football/team/5df5c32d065db33b4ce978cd158a3fe8.png",
-              "time": "2026-12-27T22:00:00+07:00",
-              "time_label": "27/12 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "English Premier League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Hull City vs Liverpool",
-              "home": "Hull City",
-              "away": "Liverpool",
-              "home_logo": "https://img.cltvap.cc/football/team/3ea224dc0d114b898a52b6bf2c525d29.png",
-              "away_logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
-              "time": "2026-12-27T00:30:00+07:00",
-              "time_label": "27/12 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Newcastle United vs Manchester City",
-              "home": "Newcastle United",
-              "away": "Manchester City",
-              "home_logo": "https://img.cltvap.cc/football/team/7d4b8f9a64624fa5bc64080b6f137780.png",
-              "away_logo": "https://img.cltvap.cc/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png",
-              "time": "2026-12-27T03:00:00+07:00",
-              "time_label": "27/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Coventry City vs Chelsea",
-              "home": "Coventry City",
-              "away": "Chelsea",
-              "home_logo": "https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
-              "away_logo": "https://img.cltvap.cc/football/team/e498984443da45129524c96731153e82.png",
-              "time": "2026-12-27T21:00:00+07:00",
-              "time_label": "27/12 21:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "",
-              "title": "Manchester United vs Nottingham Forest",
-              "home": "Manchester United",
-              "away": "Nottingham Forest",
-              "home_logo": "https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
-              "away_logo": "https://img.cltvap.cc/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
-              "time": "2026-12-27T23:30:00+07:00",
-              "time_label": "27/12 23:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 4
-            }
-          ]
-        },
-        {
-          "name": "Scottish Premiership",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Kilmarnock F.C. vs Rangers F.C.",
-              "home": "Kilmarnock F.C.",
-              "away": "Rangers F.C.",
-              "home_logo": "https://img.cltvap.cc/football/team/5da78e97ba945c99ab2f90ca5ce8f825.png",
-              "away_logo": "https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png",
-              "time": "2026-12-27T00:45:00+07:00",
-              "time_label": "27/12 00:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
         {
           "name": "Costa Rica Primera Division",
           "logo": "",
@@ -842,6 +668,70 @@
           ]
         },
         {
+          "name": "Belgian Pro League",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Anderlecht vs Sint-Truidense",
+              "home": "Anderlecht",
+              "away": "Sint-Truidense",
+              "home_logo": "https://img.cltvap.cc/football/team/314b79b01ab66f6cc42c405b64791498.png",
+              "away_logo": "https://img.cltvap.cc/football/team/cd4b9f1063c75c9d151ccd545aed740c.png",
+              "time": "2026-12-27T19:30:00+07:00",
+              "time_label": "27/12 19:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Racing Genk vs KVSK Lommel",
+              "home": "Racing Genk",
+              "away": "KVSK Lommel",
+              "home_logo": "https://img.cltvap.cc/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png",
+              "away_logo": "https://img.cltvap.cc/football/team/5df5c32d065db33b4ce978cd158a3fe8.png",
+              "time": "2026-12-27T22:00:00+07:00",
+              "time_label": "27/12 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "English Premier League",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Coventry City vs Chelsea",
+              "home": "Coventry City",
+              "away": "Chelsea",
+              "home_logo": "https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
+              "away_logo": "https://img.cltvap.cc/football/team/e498984443da45129524c96731153e82.png",
+              "time": "2026-12-27T21:00:00+07:00",
+              "time_label": "27/12 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 4
+            },
+            {
+              "id": "",
+              "title": "Manchester United vs Nottingham Forest",
+              "home": "Manchester United",
+              "away": "Nottingham Forest",
+              "home_logo": "https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
+              "away_logo": "https://img.cltvap.cc/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
+              "time": "2026-12-27T23:30:00+07:00",
+              "time_label": "27/12 23:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 4
+            }
+          ]
+        },
+        {
           "name": "Egyptian Premier League",
           "logo": "",
           "matches": [
@@ -928,226 +818,13 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 79,
-      "stream_count": 259,
+      "match_count": 74,
+      "stream_count": 236,
       "leagues": [
-        {
-          "name": "Giải vô địch quốc gia Bỉ",
-          "logo": "https://img.cltvap.cc/football/competition/66b24b09759356277ac913d6f2589f26.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-vrqwni45jy6s4qn",
-              "title": "Oud Heverlee vs Westerlo",
-              "home": "Oud Heverlee",
-              "away": "Westerlo",
-              "home_logo": "https://img.cltvap.cc/football/team/3d0191f6fe1e152222e4b19b3cc9316a.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/d702c6992274d3c1d1dfc4c1b69ae932.png!w80",
-              "time": "2026-12-27T00:15:00+07:00",
-              "time_label": "27/12 00:15",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "mhd-match-j374oi0ymjnagqo",
-              "title": "LaLouvière vs CLB Waasland-Beveren",
-              "home": "LaLouvière",
-              "away": "CLB Waasland-Beveren",
-              "home_logo": "https://img.cltvap.cc/football/team/68d4b5edf560156939713dd5872a1627.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/91eaf9aa0b7dff375fbdcbceb36595b7.png!w80",
-              "time": "2026-12-27T02:45:00+07:00",
-              "time_label": "27/12 02:45",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-ezk96i3r18ga1kn",
-              "title": "Anderlecht vs Sint Truidense",
-              "home": "Anderlecht",
-              "away": "Sint Truidense",
-              "home_logo": "https://img.cltvap.cc/football/team/314b79b01ab66f6cc42c405b64791498.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/cd4b9f1063c75c9d151ccd545aed740c.png!w80",
-              "time": "2026-12-27T19:30:00+07:00",
-              "time_label": "27/12 19:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-l6kegi8n5omhv75",
-              "title": "Racing Genk vs Lommel SK",
-              "home": "Racing Genk",
-              "away": "Lommel SK",
-              "home_logo": "https://img.cltvap.cc/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/5df5c32d065db33b4ce978cd158a3fe8.png!w80",
-              "time": "2026-12-27T22:00:00+07:00",
-              "time_label": "27/12 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-jek33i8rwzoi9ko",
-              "title": "KAA Gent vs Antwerp",
-              "home": "KAA Gent",
-              "away": "Antwerp",
-              "home_logo": "https://img.cltvap.cc/football/team/59e9be1ed056bdc0025f6064316485fe.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/ddd8c6103c5ee746664405ab7a28bd8f.png!w80",
-              "time": "2026-12-28T00:30:00+07:00",
-              "time_label": "28/12 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-ndqmliwnvl5irkv",
-              "title": "Mechelen vs Zulte Waregem",
-              "home": "Mechelen",
-              "away": "Zulte Waregem",
-              "home_logo": "https://img.cltvap.cc/football/team/709f693365f30926be88929adfeae9f9.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/1818ea30e1a1e461dd571d54e19962a0.png!w80",
-              "time": "2026-12-28T01:15:00+07:00",
-              "time_label": "28/12 01:15",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
-        {
-          "name": "Giải bóng đá Ngoại hạng Anh",
-          "logo": "https://img.cltvap.cc/football/competition/https://oss-logo-hk.oss-accelerate.aliyuncs.com/admin/image/admin/5MlF58WMTJOmYkjkSjhtKQ.png",
-          "matches": [
-            {
-              "id": "mhd-match-527r3i4xzlpu47e",
-              "title": "Hull City vs Liverpool",
-              "home": "Hull City",
-              "away": "Liverpool",
-              "home_logo": "https://img.cltvap.cc/football/team/262691204102d2200797f0ac34efb316.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
-              "time": "2026-12-27T00:30:00+07:00",
-              "time_label": "27/12 00:30",
-              "status": "live",
-              "score": "",
-              "stream_count": 7
-            },
-            {
-              "id": "mhd-match-ndqmliwnv8mfrkv",
-              "title": "Newcastle United vs Manchester City",
-              "home": "Newcastle United",
-              "away": "Manchester City",
-              "home_logo": "https://img.cltvap.cc/football/team/5dbe320855e3ba772dbce54f940c6fa5.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/c4a6528a2ee147b99c9885ef24385a4e.png!w80",
-              "time": "2026-12-27T03:00:00+07:00",
-              "time_label": "27/12 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 6
-            },
-            {
-              "id": "mhd-match-j374oi0ymwyfgqo",
-              "title": "CLB Coventry City vs Chelsea",
-              "home": "CLB Coventry City",
-              "away": "Chelsea",
-              "home_logo": "https://img.cltvap.cc/football/team/759f19ccaecadd33a5c09b535e543410.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/b365ad0e85e2b1bcbf63f7a0f2f70a79.png!w80",
-              "time": "2026-12-27T21:00:00+07:00",
-              "time_label": "27/12 21:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 6
-            },
-            {
-              "id": "mhd-match-jek33i8rwg8i9ko",
-              "title": "Manchester United vs Câu lạc bộ Bóng đá Nottingham Forest",
-              "home": "Manchester United",
-              "away": "Câu lạc bộ Bóng đá Nottingham Forest",
-              "home_logo": "https://img.cltvap.cc/football/team/d39ce586fd7278342dde33b3090b3f75.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/62572999d107f777efa4aeb907443527.png!w80",
-              "time": "2026-12-27T23:30:00+07:00",
-              "time_label": "27/12 23:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "mhd-match-xvkjoi8ypv4u879",
-              "title": "Crystal Palace vs Arsenal",
-              "home": "Crystal Palace",
-              "away": "Arsenal",
-              "home_logo": "https://img.cltvap.cc/football/team/42396d18444156e640c37476c2b41b93.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/d6f5debc456da1119256ab66462ab510.png!w80",
-              "time": "2026-12-28T02:00:00+07:00",
-              "time_label": "28/12 02:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 6
-            }
-          ]
-        },
-        {
-          "name": "Giải Ngoại hạng Scotland",
-          "logo": "https://img.cltvap.cc/football/competition/01773553ef47b46962ac8cd7cc6b802d.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-o17pjiom8l6sy7j",
-              "title": "Kilmarnock vs Rangers",
-              "home": "Kilmarnock",
-              "away": "Rangers",
-              "home_logo": "https://img.cltvap.cc/football/team/5da78e97ba945c99ab2f90ca5ce8f825.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png!w80",
-              "time": "2026-12-27T00:45:00+07:00",
-              "time_label": "27/12 00:45",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "mhd-match-vmqy9iv9oy2tgk9",
-              "title": "CLB Hearts vs Hibernian",
-              "home": "CLB Hearts",
-              "away": "Hibernian",
-              "home_logo": "https://img.cltvap.cc/football/team/eaf06359f42dcf69c7ac660731511239.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/12657f205241bc10dffe368aa05fc734.png!w80",
-              "time": "2026-12-27T19:00:00+07:00",
-              "time_label": "27/12 19:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
         {
           "name": "Hiệp hội Bóng rổ Quốc gia",
           "logo": "https://img.cltvap.cc/basketball/competition/061f5ab5b1a975fc1004529ec3f11fca.png!w80",
           "matches": [
-            {
-              "id": "mhd-match-wv784sx4m65aoqr",
-              "title": "Washington Wizards vs Portland Trail Blazers",
-              "home": "Washington Wizards",
-              "away": "Portland Trail Blazers",
-              "home_logo": "https://img.cltvap.cc/basketball/team/ac18ecfecac3af349477383866cf8ef5.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/4512175b1415f69816e816160093bcc0.png!w80",
-              "time": "2026-12-27T01:00:00+07:00",
-              "time_label": "27/12 01:00",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "mhd-match-edq0esdro0naekx",
-              "title": "Atlanta Hawks vs Charlotte Hornets",
-              "home": "Atlanta Hawks",
-              "away": "Charlotte Hornets",
-              "home_logo": "https://img.cltvap.cc/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png!w80",
-              "away_logo": "https://img.cltvap.cc/basketball/team/e52f6ac53681289c91703501a960cb3c.png!w80",
-              "time": "2026-12-27T03:30:00+07:00",
-              "time_label": "27/12 03:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
             {
               "id": "mhd-match-34kgps1lepeheko",
               "title": "Utah Jazz vs Indiana Pacers",
@@ -1157,9 +834,9 @@
               "away_logo": "https://img.cltvap.cc/basketball/team/6f313b682482799762cf60dbc30dbfae.png!w80",
               "time": "2026-12-27T05:00:00+07:00",
               "time_label": "27/12 05:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
-              "stream_count": 3
+              "stream_count": 4
             },
             {
               "id": "mhd-match-6975lsnpz5nhgk2",
@@ -1170,9 +847,9 @@
               "away_logo": "https://img.cltvap.cc/basketball/team/2602b893bb3f8d381a5b0d978fad74e1.png!w80",
               "time": "2026-12-27T06:00:00+07:00",
               "time_label": "27/12 06:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
-              "stream_count": 3
+              "stream_count": 4
             },
             {
               "id": "mhd-match-8lk2ys6z41xbz73",
@@ -1183,7 +860,7 @@
               "away_logo": "https://img.cltvap.cc/basketball/team/e299ddecec93dc5c8db83b1761e2fa1f.png!w80",
               "time": "2026-12-27T07:00:00+07:00",
               "time_label": "27/12 07:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
               "stream_count": 3
             },
@@ -1906,6 +1583,25 @@
           ]
         },
         {
+          "name": "Giải Ngoại hạng Scotland",
+          "logo": "https://img.cltvap.cc/football/competition/01773553ef47b46962ac8cd7cc6b802d.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-vmqy9iv9oy2tgk9",
+              "title": "CLB Hearts vs Hibernian",
+              "home": "CLB Hearts",
+              "away": "Hibernian",
+              "home_logo": "https://img.cltvap.cc/football/team/eaf06359f42dcf69c7ac660731511239.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/12657f205241bc10dffe368aa05fc734.png!w80",
+              "time": "2026-12-27T19:00:00+07:00",
+              "time_label": "27/12 19:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
           "name": "Giải vô địch Malaysia",
           "logo": "https://img.cltvap.cc/football/competition/70dd3b1e69708842440893f5a8b46632.png!w80",
           "matches": [
@@ -1921,6 +1617,109 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải vô địch quốc gia Bỉ",
+          "logo": "https://img.cltvap.cc/football/competition/66b24b09759356277ac913d6f2589f26.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-ezk96i3r18ga1kn",
+              "title": "Anderlecht vs Sint Truidense",
+              "home": "Anderlecht",
+              "away": "Sint Truidense",
+              "home_logo": "https://img.cltvap.cc/football/team/314b79b01ab66f6cc42c405b64791498.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/cd4b9f1063c75c9d151ccd545aed740c.png!w80",
+              "time": "2026-12-27T19:30:00+07:00",
+              "time_label": "27/12 19:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-l6kegi8n5omhv75",
+              "title": "Racing Genk vs Lommel SK",
+              "home": "Racing Genk",
+              "away": "Lommel SK",
+              "home_logo": "https://img.cltvap.cc/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/5df5c32d065db33b4ce978cd158a3fe8.png!w80",
+              "time": "2026-12-27T22:00:00+07:00",
+              "time_label": "27/12 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-jek33i8rwzoi9ko",
+              "title": "KAA Gent vs Antwerp",
+              "home": "KAA Gent",
+              "away": "Antwerp",
+              "home_logo": "https://img.cltvap.cc/football/team/59e9be1ed056bdc0025f6064316485fe.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/ddd8c6103c5ee746664405ab7a28bd8f.png!w80",
+              "time": "2026-12-28T00:30:00+07:00",
+              "time_label": "28/12 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-ndqmliwnvl5irkv",
+              "title": "Mechelen vs Zulte Waregem",
+              "home": "Mechelen",
+              "away": "Zulte Waregem",
+              "home_logo": "https://img.cltvap.cc/football/team/709f693365f30926be88929adfeae9f9.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/1818ea30e1a1e461dd571d54e19962a0.png!w80",
+              "time": "2026-12-28T01:15:00+07:00",
+              "time_label": "28/12 01:15",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải bóng đá Ngoại hạng Anh",
+          "logo": "https://img.cltvap.cc/football/competition/https://oss-logo-hk.oss-accelerate.aliyuncs.com/admin/image/admin/5MlF58WMTJOmYkjkSjhtKQ.png",
+          "matches": [
+            {
+              "id": "mhd-match-j374oi0ymwyfgqo",
+              "title": "CLB Coventry City vs Chelsea",
+              "home": "CLB Coventry City",
+              "away": "Chelsea",
+              "home_logo": "https://img.cltvap.cc/football/team/759f19ccaecadd33a5c09b535e543410.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/b365ad0e85e2b1bcbf63f7a0f2f70a79.png!w80",
+              "time": "2026-12-27T21:00:00+07:00",
+              "time_label": "27/12 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 6
+            },
+            {
+              "id": "mhd-match-jek33i8rwg8i9ko",
+              "title": "Manchester United vs Câu lạc bộ Bóng đá Nottingham Forest",
+              "home": "Manchester United",
+              "away": "Câu lạc bộ Bóng đá Nottingham Forest",
+              "home_logo": "https://img.cltvap.cc/football/team/d39ce586fd7278342dde33b3090b3f75.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/62572999d107f777efa4aeb907443527.png!w80",
+              "time": "2026-12-27T23:30:00+07:00",
+              "time_label": "27/12 23:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "mhd-match-xvkjoi8ypv4u879",
+              "title": "Crystal Palace vs Arsenal",
+              "home": "Crystal Palace",
+              "away": "Arsenal",
+              "home_logo": "https://img.cltvap.cc/football/team/42396d18444156e640c37476c2b41b93.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/d6f5debc456da1119256ab66462ab510.png!w80",
+              "time": "2026-12-28T02:00:00+07:00",
+              "time_label": "28/12 02:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 6
             }
           ]
         },
@@ -2040,6 +1839,38 @@
           ]
         },
         {
+          "name": "Giải vô địch bóng đá U19 Việt Nam",
+          "logo": "https://img.cltvap.cc/football/competition/ec45baab7f3e2272e3da4875fdf785b9.png!w80",
+          "matches": [
+            {
+              "id": "mhd-match-g6763ipwel5ao7r",
+              "title": "T T Hanoi U19 vs Van Xuan Dan Phuong U19",
+              "home": "T T Hanoi U19",
+              "away": "Van Xuan Dan Phuong U19",
+              "home_logo": "https://img.cltvap.cc/football/team/9fc9389ca6217bddda3c8777edeb65d2.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/dfa785b62b2bb2a5465c4e1bdb9f9e12.png!w80",
+              "time": "2026-12-28T13:00:00+07:00",
+              "time_label": "28/12 13:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-xvkjoi2olz3i879",
+              "title": "Cong An Ha Noi U19 vs Thanh Hoa U19",
+              "home": "Cong An Ha Noi U19",
+              "away": "Thanh Hoa U19",
+              "home_logo": "https://img.cltvap.cc/football/team/9f178b01ba7de64be56f17ce63381fc2.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/d3d5b34c5bf6f5314fc767e4aab83bc4.png!w80",
+              "time": "2026-12-28T17:00:00+07:00",
+              "time_label": "28/12 17:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
           "name": "Giải bóng đá Hạng nhất Ả Rập Xê Út",
           "logo": "https://img.cltvap.cc/football/competition/21d45d61bedc9b55780ced7ac5284099.png!w80",
           "matches": [
@@ -2095,29 +1926,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 1,
-      "stream_count": 1,
-      "leagues": [
-        {
-          "name": "English Premier League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-x7lm7phjde7pm2w",
-              "title": "Hull City vs Liverpool",
-              "home": "Hull City",
-              "away": "Liverpool",
-              "home_logo": "https://imgts.sportpulseapiz.com/football/team/jednm9wh4d9ryox/image/small",
-              "away_logo": "https://imgts.sportpulseapiz.com/football/team/gpxwrxlhw8gryk0/image/small",
-              "time": "2026-12-27T00:30:00+07:00",
-              "time_label": "27/12 00:30",
-              "status": "live",
-              "score": "",
-              "stream_count": 1
-            }
-          ]
-        }
-      ]
+      "match_count": 0,
+      "stream_count": 0,
+      "leagues": []
     },
     {
       "id": "luongson",
@@ -2128,234 +1939,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 37,
-      "stream_count": 41,
+      "match_count": 29,
+      "stream_count": 30,
       "leagues": [
-        {
-          "name": "Belgian Pro League",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/a9eb31c940c541218492e72d24baddad.png",
-          "matches": [
-            {
-              "id": "mhd-match-y39mp1h68n29moj",
-              "title": "Oud-Heverlee Leuven vs KVC Westerlo",
-              "home": "Oud-Heverlee Leuven",
-              "away": "KVC Westerlo",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/3d0191f6fe1e152222e4b19b3cc9316a.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/d702c6992274d3c1d1dfc4c1b69ae932.png",
-              "time": "2026-12-27T00:15:00+07:00",
-              "time_label": "27/12 00:15",
-              "status": "Second Half",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-4jwq2ghndj3vm0v",
-              "title": "Standard Liege vs Union Saint-Gilloise",
-              "home": "Standard Liege",
-              "away": "Union Saint-Gilloise",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/dcfd6a2671c5c5e09dd83daeb85feff9.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/b796af8f1a3f43d5d56f4a4255b87260.png",
-              "time": "2026-12-27T02:45:00+07:00",
-              "time_label": "27/12 02:45",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-4wyrn4h61nklq86",
-              "title": "Anderlecht vs Sint-Truidense",
-              "home": "Anderlecht",
-              "away": "Sint-Truidense",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/314b79b01ab66f6cc42c405b64791498.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/cd4b9f1063c75c9d151ccd545aed740c.png",
-              "time": "2026-12-27T19:30:00+07:00",
-              "time_label": "27/12 19:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-l5ergph4j69lr8k",
-              "title": "Racing Genk vs KVSK Lommel",
-              "home": "Racing Genk",
-              "away": "KVSK Lommel",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/5df5c32d065db33b4ce978cd158a3fe8.png",
-              "time": "2026-12-27T22:00:00+07:00",
-              "time_label": "27/12 22:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-ednm9whwl43vryo",
-              "title": "KAA Gent vs Royal Antwerp",
-              "home": "KAA Gent",
-              "away": "Royal Antwerp",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/59e9be1ed056bdc0025f6064316485fe.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/ddd8c6103c5ee746664405ab7a28bd8f.png",
-              "time": "2026-12-28T00:30:00+07:00",
-              "time_label": "28/12 00:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-k82rekhgd478rep",
-              "title": "KV Mechelen vs Zulte-Waregem",
-              "home": "KV Mechelen",
-              "away": "Zulte-Waregem",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/709f693365f30926be88929adfeae9f9.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/1818ea30e1a1e461dd571d54e19962a0.png",
-              "time": "2026-12-28T01:15:00+07:00",
-              "time_label": "28/12 01:15",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Ngoại Hạng Anh",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "matches": [
-            {
-              "id": "mhd-match-x7lm7phjde7pm2w",
-              "title": "Hull City vs Liverpool",
-              "home": "Hull City",
-              "away": "Liverpool",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/3ea224dc0d114b898a52b6bf2c525d29.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/b3df4496e857030cbd50532969bad9a6.png",
-              "time": "2026-12-27T00:30:00+07:00",
-              "time_label": "27/12 00:30",
-              "status": "Second Half",
-              "score": "0-1",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-k82rekhgd4xjrep",
-              "title": "Newcastle United vs Manchester City",
-              "home": "Newcastle United",
-              "away": "Manchester City",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/7d4b8f9a64624fa5bc64080b6f137780.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png",
-              "time": "2026-12-27T03:00:00+07:00",
-              "time_label": "27/12 03:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-318q66hxdp2dqo9",
-              "title": "Coventry City vs Chelsea",
-              "home": "Coventry City",
-              "away": "Chelsea",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/e498984443da45129524c96731153e82.png",
-              "time": "2026-12-27T21:00:00+07:00",
-              "time_label": "27/12 21:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-ednm9whwl40wryo",
-              "title": "Manchester United vs Nottingham Forest",
-              "home": "Manchester United",
-              "away": "Nottingham Forest",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
-              "time": "2026-12-27T23:30:00+07:00",
-              "time_label": "27/12 23:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-jw2r09hkdv9orz8",
-              "title": "Crystal Palace vs Arsenal",
-              "home": "Crystal Palace",
-              "away": "Arsenal",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
-              "time": "2026-12-28T02:00:00+07:00",
-              "time_label": "28/12 02:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Scottish Premiership",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/01773553ef47b46962ac8cd7cc6b802d.png",
-          "matches": [
-            {
-              "id": "mhd-match-6ypq3nhvdp86md7",
-              "title": "Kilmarnock F.C. vs Rangers F.C.",
-              "home": "Kilmarnock F.C.",
-              "away": "Rangers F.C.",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/5da78e97ba945c99ab2f90ca5ce8f825.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png",
-              "time": "2026-12-27T00:45:00+07:00",
-              "time_label": "27/12 00:45",
-              "status": "Half Time",
-              "score": "0-2",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Israel Cup",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/55d826dc58a5ef261a6211e24fbfa397.png",
-          "matches": [
-            {
-              "id": "mhd-match-4jwq2ghgkkoym0v",
-              "title": "Beitar Jerusalem vs Ashdod MS",
-              "home": "Beitar Jerusalem",
-              "away": "Ashdod MS",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/93f67693ee0e5e8eb5176ec83749f84d.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/a0fa07d4cd85aa708a6e887bbc55270e.png",
-              "time": "2026-12-27T01:00:00+07:00",
-              "time_label": "27/12 01:00",
-              "status": "First Half",
-              "score": "1-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "The Botola Pro",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/c997cac5e146bab6891fd0aef3b943f0.png",
-          "matches": [
-            {
-              "id": "mhd-match-x7lm7phj40p8m2w",
-              "title": "Maghrib Association Tetouan vs AS FAR Rabat",
-              "home": "Maghrib Association Tetouan",
-              "away": "AS FAR Rabat",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/5574d954eb871121c52d7b9f52a0d2c6.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/cded7b7cce01069ad7d13ebf14a03723.png",
-              "time": "2026-12-27T01:00:00+07:00",
-              "time_label": "27/12 01:00",
-              "status": "First Half",
-              "score": "0-1",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-2y8m4zh5lg1gql0",
-              "title": "CODM Meknes vs Maghreb Fez",
-              "home": "CODM Meknes",
-              "away": "Maghreb Fez",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/6b992da9528f0bc780cb842e291ba313.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/d54fa0898b3cfd7d1928173cc8af52e7.png",
-              "time": "2026-12-27T03:00:00+07:00",
-              "time_label": "27/12 03:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
         {
           "name": "Australia W-League",
           "logo": "https://global-cdn.cdnx.tech/football/competition/16e09c13832d48afbb8a542a8628ed1c.png",
@@ -2576,6 +2162,109 @@
           ]
         },
         {
+          "name": "Belgian Pro League",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/a9eb31c940c541218492e72d24baddad.png",
+          "matches": [
+            {
+              "id": "mhd-match-4wyrn4h61nklq86",
+              "title": "Anderlecht vs Sint-Truidense",
+              "home": "Anderlecht",
+              "away": "Sint-Truidense",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/314b79b01ab66f6cc42c405b64791498.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/cd4b9f1063c75c9d151ccd545aed740c.png",
+              "time": "2026-12-27T19:30:00+07:00",
+              "time_label": "27/12 19:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-l5ergph4j69lr8k",
+              "title": "Racing Genk vs KVSK Lommel",
+              "home": "Racing Genk",
+              "away": "KVSK Lommel",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/5df5c32d065db33b4ce978cd158a3fe8.png",
+              "time": "2026-12-27T22:00:00+07:00",
+              "time_label": "27/12 22:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-ednm9whwl43vryo",
+              "title": "KAA Gent vs Royal Antwerp",
+              "home": "KAA Gent",
+              "away": "Royal Antwerp",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/59e9be1ed056bdc0025f6064316485fe.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/ddd8c6103c5ee746664405ab7a28bd8f.png",
+              "time": "2026-12-28T00:30:00+07:00",
+              "time_label": "28/12 00:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-k82rekhgd478rep",
+              "title": "KV Mechelen vs Zulte-Waregem",
+              "home": "KV Mechelen",
+              "away": "Zulte-Waregem",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/709f693365f30926be88929adfeae9f9.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/1818ea30e1a1e461dd571d54e19962a0.png",
+              "time": "2026-12-28T01:15:00+07:00",
+              "time_label": "28/12 01:15",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "Ngoại Hạng Anh",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "matches": [
+            {
+              "id": "mhd-match-318q66hxdp2dqo9",
+              "title": "Coventry City vs Chelsea",
+              "home": "Coventry City",
+              "away": "Chelsea",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/e498984443da45129524c96731153e82.png",
+              "time": "2026-12-27T21:00:00+07:00",
+              "time_label": "27/12 21:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-ednm9whwl40wryo",
+              "title": "Manchester United vs Nottingham Forest",
+              "home": "Manchester United",
+              "away": "Nottingham Forest",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
+              "time": "2026-12-27T23:30:00+07:00",
+              "time_label": "27/12 23:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-jw2r09hkdv9orz8",
+              "title": "Crystal Palace vs Arsenal",
+              "home": "Crystal Palace",
+              "away": "Arsenal",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
+              "time": "2026-12-28T02:00:00+07:00",
+              "time_label": "28/12 02:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
           "name": "VĐQG Bồ Đào Nha",
           "logo": "https://global-cdn.cdnx.tech/football/competition/944fcefc160f78322ddcc68ec995040e.png",
           "matches": [
@@ -2701,234 +2390,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 37,
-      "stream_count": 41,
+      "match_count": 29,
+      "stream_count": 30,
       "leagues": [
-        {
-          "name": "Belgian Pro League",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/a9eb31c940c541218492e72d24baddad.png",
-          "matches": [
-            {
-              "id": "mhd-match-vebo-y39mp1h68n29moj",
-              "title": "Oud-Heverlee Leuven vs KVC Westerlo",
-              "home": "Oud-Heverlee Leuven",
-              "away": "KVC Westerlo",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/3d0191f6fe1e152222e4b19b3cc9316a.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/d702c6992274d3c1d1dfc4c1b69ae932.png",
-              "time": "2026-12-27T00:15:00+07:00",
-              "time_label": "27/12 00:15",
-              "status": "Second Half",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vebo-4jwq2ghndj3vm0v",
-              "title": "Standard Liege vs Union Saint-Gilloise",
-              "home": "Standard Liege",
-              "away": "Union Saint-Gilloise",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/dcfd6a2671c5c5e09dd83daeb85feff9.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/b796af8f1a3f43d5d56f4a4255b87260.png",
-              "time": "2026-12-27T02:45:00+07:00",
-              "time_label": "27/12 02:45",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-vebo-4wyrn4h61nklq86",
-              "title": "Anderlecht vs Sint-Truidense",
-              "home": "Anderlecht",
-              "away": "Sint-Truidense",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/314b79b01ab66f6cc42c405b64791498.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/cd4b9f1063c75c9d151ccd545aed740c.png",
-              "time": "2026-12-27T19:30:00+07:00",
-              "time_label": "27/12 19:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vebo-l5ergph4j69lr8k",
-              "title": "Racing Genk vs KVSK Lommel",
-              "home": "Racing Genk",
-              "away": "KVSK Lommel",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/5df5c32d065db33b4ce978cd158a3fe8.png",
-              "time": "2026-12-27T22:00:00+07:00",
-              "time_label": "27/12 22:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vebo-ednm9whwl43vryo",
-              "title": "KAA Gent vs Royal Antwerp",
-              "home": "KAA Gent",
-              "away": "Royal Antwerp",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/59e9be1ed056bdc0025f6064316485fe.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/ddd8c6103c5ee746664405ab7a28bd8f.png",
-              "time": "2026-12-28T00:30:00+07:00",
-              "time_label": "28/12 00:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vebo-k82rekhgd478rep",
-              "title": "KV Mechelen vs Zulte-Waregem",
-              "home": "KV Mechelen",
-              "away": "Zulte-Waregem",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/709f693365f30926be88929adfeae9f9.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/1818ea30e1a1e461dd571d54e19962a0.png",
-              "time": "2026-12-28T01:15:00+07:00",
-              "time_label": "28/12 01:15",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Ngoại Hạng Anh",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
-          "matches": [
-            {
-              "id": "mhd-match-vebo-x7lm7phjde7pm2w",
-              "title": "Hull City vs Liverpool",
-              "home": "Hull City",
-              "away": "Liverpool",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/3ea224dc0d114b898a52b6bf2c525d29.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/b3df4496e857030cbd50532969bad9a6.png",
-              "time": "2026-12-27T00:30:00+07:00",
-              "time_label": "27/12 00:30",
-              "status": "Second Half",
-              "score": "0-1",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-vebo-k82rekhgd4xjrep",
-              "title": "Newcastle United vs Manchester City",
-              "home": "Newcastle United",
-              "away": "Manchester City",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/7d4b8f9a64624fa5bc64080b6f137780.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png",
-              "time": "2026-12-27T03:00:00+07:00",
-              "time_label": "27/12 03:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-vebo-318q66hxdp2dqo9",
-              "title": "Coventry City vs Chelsea",
-              "home": "Coventry City",
-              "away": "Chelsea",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/e498984443da45129524c96731153e82.png",
-              "time": "2026-12-27T21:00:00+07:00",
-              "time_label": "27/12 21:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vebo-ednm9whwl40wryo",
-              "title": "Manchester United vs Nottingham Forest",
-              "home": "Manchester United",
-              "away": "Nottingham Forest",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
-              "time": "2026-12-27T23:30:00+07:00",
-              "time_label": "27/12 23:30",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 2
-            },
-            {
-              "id": "mhd-match-vebo-jw2r09hkdv9orz8",
-              "title": "Crystal Palace vs Arsenal",
-              "home": "Crystal Palace",
-              "away": "Arsenal",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
-              "time": "2026-12-28T02:00:00+07:00",
-              "time_label": "28/12 02:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Scottish Premiership",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/01773553ef47b46962ac8cd7cc6b802d.png",
-          "matches": [
-            {
-              "id": "mhd-match-vebo-6ypq3nhvdp86md7",
-              "title": "Kilmarnock F.C. vs Rangers F.C.",
-              "home": "Kilmarnock F.C.",
-              "away": "Rangers F.C.",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/5da78e97ba945c99ab2f90ca5ce8f825.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/12f14e0545aae5398f0ee7d9ab3c8f7b.png",
-              "time": "2026-12-27T00:45:00+07:00",
-              "time_label": "27/12 00:45",
-              "status": "Half Time",
-              "score": "0-2",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "Israel Cup",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/55d826dc58a5ef261a6211e24fbfa397.png",
-          "matches": [
-            {
-              "id": "mhd-match-vebo-4jwq2ghgkkoym0v",
-              "title": "Beitar Jerusalem vs Ashdod MS",
-              "home": "Beitar Jerusalem",
-              "away": "Ashdod MS",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/93f67693ee0e5e8eb5176ec83749f84d.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/a0fa07d4cd85aa708a6e887bbc55270e.png",
-              "time": "2026-12-27T01:00:00+07:00",
-              "time_label": "27/12 01:00",
-              "status": "First Half",
-              "score": "1-0",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "The Botola Pro",
-          "logo": "https://global-cdn.cdnx.tech/football/competition/c997cac5e146bab6891fd0aef3b943f0.png",
-          "matches": [
-            {
-              "id": "mhd-match-vebo-x7lm7phj40p8m2w",
-              "title": "Maghrib Association Tetouan vs AS FAR Rabat",
-              "home": "Maghrib Association Tetouan",
-              "away": "AS FAR Rabat",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/5574d954eb871121c52d7b9f52a0d2c6.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/cded7b7cce01069ad7d13ebf14a03723.png",
-              "time": "2026-12-27T01:00:00+07:00",
-              "time_label": "27/12 01:00",
-              "status": "First Half",
-              "score": "0-1",
-              "stream_count": 1
-            },
-            {
-              "id": "mhd-match-vebo-2y8m4zh5lg1gql0",
-              "title": "CODM Meknes vs Maghreb Fez",
-              "home": "CODM Meknes",
-              "away": "Maghreb Fez",
-              "home_logo": "https://global-cdn.cdnx.tech/football/team/6b992da9528f0bc780cb842e291ba313.png",
-              "away_logo": "https://global-cdn.cdnx.tech/football/team/d54fa0898b3cfd7d1928173cc8af52e7.png",
-              "time": "2026-12-27T03:00:00+07:00",
-              "time_label": "27/12 03:00",
-              "status": "scheduled",
-              "score": "0-0",
-              "stream_count": 1
-            }
-          ]
-        },
         {
           "name": "Australia W-League",
           "logo": "https://global-cdn.cdnx.tech/football/competition/16e09c13832d48afbb8a542a8628ed1c.png",
@@ -3149,6 +2613,109 @@
           ]
         },
         {
+          "name": "Belgian Pro League",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/a9eb31c940c541218492e72d24baddad.png",
+          "matches": [
+            {
+              "id": "mhd-match-vebo-4wyrn4h61nklq86",
+              "title": "Anderlecht vs Sint-Truidense",
+              "home": "Anderlecht",
+              "away": "Sint-Truidense",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/314b79b01ab66f6cc42c405b64791498.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/cd4b9f1063c75c9d151ccd545aed740c.png",
+              "time": "2026-12-27T19:30:00+07:00",
+              "time_label": "27/12 19:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-vebo-l5ergph4j69lr8k",
+              "title": "Racing Genk vs KVSK Lommel",
+              "home": "Racing Genk",
+              "away": "KVSK Lommel",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/0c1fd660c61fbfae819c5e37ba0e1e45.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/5df5c32d065db33b4ce978cd158a3fe8.png",
+              "time": "2026-12-27T22:00:00+07:00",
+              "time_label": "27/12 22:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-vebo-ednm9whwl43vryo",
+              "title": "KAA Gent vs Royal Antwerp",
+              "home": "KAA Gent",
+              "away": "Royal Antwerp",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/59e9be1ed056bdc0025f6064316485fe.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/ddd8c6103c5ee746664405ab7a28bd8f.png",
+              "time": "2026-12-28T00:30:00+07:00",
+              "time_label": "28/12 00:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-vebo-k82rekhgd478rep",
+              "title": "KV Mechelen vs Zulte-Waregem",
+              "home": "KV Mechelen",
+              "away": "Zulte-Waregem",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/709f693365f30926be88929adfeae9f9.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/1818ea30e1a1e461dd571d54e19962a0.png",
+              "time": "2026-12-28T01:15:00+07:00",
+              "time_label": "28/12 01:15",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
+          "name": "Ngoại Hạng Anh",
+          "logo": "https://global-cdn.cdnx.tech/football/competition/ec6a685bcbc7413d9165918787e889fd.png",
+          "matches": [
+            {
+              "id": "mhd-match-vebo-318q66hxdp2dqo9",
+              "title": "Coventry City vs Chelsea",
+              "home": "Coventry City",
+              "away": "Chelsea",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/e498984443da45129524c96731153e82.png",
+              "time": "2026-12-27T21:00:00+07:00",
+              "time_label": "27/12 21:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            },
+            {
+              "id": "mhd-match-vebo-ednm9whwl40wryo",
+              "title": "Manchester United vs Nottingham Forest",
+              "home": "Manchester United",
+              "away": "Nottingham Forest",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
+              "time": "2026-12-27T23:30:00+07:00",
+              "time_label": "27/12 23:30",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 2
+            },
+            {
+              "id": "mhd-match-vebo-jw2r09hkdv9orz8",
+              "title": "Crystal Palace vs Arsenal",
+              "home": "Crystal Palace",
+              "away": "Arsenal",
+              "home_logo": "https://global-cdn.cdnx.tech/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
+              "away_logo": "https://global-cdn.cdnx.tech/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
+              "time": "2026-12-28T02:00:00+07:00",
+              "time_label": "28/12 02:00",
+              "status": "scheduled",
+              "score": "0-0",
+              "stream_count": 1
+            }
+          ]
+        },
+        {
           "name": "VĐQG Bồ Đào Nha",
           "logo": "https://global-cdn.cdnx.tech/football/competition/944fcefc160f78322ddcc68ec995040e.png",
           "matches": [
@@ -3274,29 +2841,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 1,
-      "stream_count": 1,
-      "leagues": [
-        {
-          "name": "bóng bánh",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-choangtv-11922",
-              "title": "Hull City vs Liverpool",
-              "home": "Hull City",
-              "away": "Liverpool",
-              "home_logo": "https://cdn-choangtv.com/img/logo/1798273673692_Screenshot 2026-12-26 152733.png",
-              "away_logo": "https://cdn-choangtv.com/img/logo/1798273685924_Screenshot 2026-12-02 163133.png",
-              "time": "2026-12-27T00:30:00+07:00",
-              "time_label": "27/12 00:30",
-              "status": "live",
-              "score": "0-1",
-              "stream_count": 1
-            }
-          ]
-        }
-      ]
+      "match_count": 0,
+      "stream_count": 0,
+      "leagues": []
     }
   ]
 }
