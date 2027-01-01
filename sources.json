@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:59:36.914663+00:00",
+  "updated_at": "2027-01-01T23:28:45.264281+00:00",
   "sources": [
     {
       "id": "chuoichientv",
@@ -11,117 +11,8 @@
       "stale": false,
       "error": "",
       "match_count": 20,
-      "stream_count": 144,
+      "stream_count": 126,
       "leagues": [
-        {
-          "name": "Saudi Pro League",
-          "logo": "https://media.chuoichientv.net/media/20251115_115638_6cd396bb.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "Al-Nassr vs Al-Hilal Saudi FC",
-              "home": "Al-Nassr",
-              "away": "Al-Hilal Saudi FC",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_133413_57842973.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_131436_f3e8c8f3.png",
-              "time": "2027-01-01T23:30:00+07:00",
-              "time_label": "01/01 23:30",
-              "status": "2h",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
-        {
-          "name": "Hạng Nhất Anh",
-          "logo": "https://media.chuoichientv.net/media/20251115_115505_8cdd60fb.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "Burnley vs Sheffield Utd",
-              "home": "Burnley",
-              "away": "Sheffield Utd",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130848_b02bcef0.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130850_9b44244e.png",
-              "time": "2027-01-02T00:30:00+07:00",
-              "time_label": "02/01 00:30",
-              "status": "1h",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
-        {
-          "name": "Ngoại Hạng Anh",
-          "logo": "https://media.chuoichientv.net/media/20251115_112438_ee162444.png",
-          "matches": [
-            {
-              "id": "",
-              "title": "Leeds vs Everton",
-              "home": "Leeds",
-              "away": "Everton",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125548_7d798d13.png",
-              "time": "2027-01-02T03:00:00+07:00",
-              "time_label": "02/01 03:00",
-              "status": "ns",
-              "score": "",
-              "stream_count": 9
-            },
-            {
-              "id": "",
-              "title": "Brighton vs Manchester United",
-              "home": "Brighton",
-              "away": "Manchester United",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125544_6dff7e1a.png",
-              "time": "2027-01-02T19:30:00+07:00",
-              "time_label": "02/01 19:30",
-              "status": "ns",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "",
-              "title": "Arsenal vs Ipswich",
-              "home": "Arsenal",
-              "away": "Ipswich",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "ns",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "",
-              "title": "Liverpool vs Coventry",
-              "home": "Liverpool",
-              "away": "Coventry",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130857_3064f92b.png",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "ns",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "",
-              "title": "Nottingham Forest vs Fulham",
-              "home": "Nottingham Forest",
-              "away": "Fulham",
-              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_9c96cd68.png",
-              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "ns",
-              "score": "",
-              "stream_count": 3
-            }
-          ]
-        },
         {
           "name": "NBA Nhà Nghề Mỹ",
           "logo": "https://media.chuoichientv.net/media/20251111_165138_415e18c4.png",
@@ -135,7 +26,7 @@
               "away_logo": "https://media.chuoichientv.net/media/20251111_181414_2f257a37.png",
               "time": "2027-01-02T05:00:00+07:00",
               "time_label": "02/01 05:00",
-              "status": "ns",
+              "status": "live",
               "score": "",
               "stream_count": 9
             },
@@ -290,6 +181,77 @@
           ]
         },
         {
+          "name": "Ngoại Hạng Anh",
+          "logo": "https://media.chuoichientv.net/media/20251115_112438_ee162444.png",
+          "matches": [
+            {
+              "id": "",
+              "title": "Brighton vs Manchester United",
+              "home": "Brighton",
+              "away": "Manchester United",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125544_6dff7e1a.png",
+              "time": "2027-01-02T19:30:00+07:00",
+              "time_label": "02/01 19:30",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "Arsenal vs Ipswich",
+              "home": "Arsenal",
+              "away": "Ipswich",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125551_1362c589.png",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "Liverpool vs Coventry",
+              "home": "Liverpool",
+              "away": "Coventry",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_130857_3064f92b.png",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "Nottingham Forest vs Fulham",
+              "home": "Nottingham Forest",
+              "away": "Fulham",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_9c96cd68.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_3735bd31.png",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "Bournemouth vs Aston Villa",
+              "home": "Bournemouth",
+              "away": "Aston Villa",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125545_e668d998.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png",
+              "time": "2027-01-03T00:30:00+07:00",
+              "time_label": "03/01 00:30",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            }
+          ]
+        },
+        {
           "name": "La Liga",
           "logo": "https://media.chuoichientv.net/media/20251115_113435_320106f9.png",
           "matches": [
@@ -324,6 +286,32 @@
               "status": "ns",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "AS Roma vs Frosinone",
+              "home": "AS Roma",
+              "away": "Frosinone",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125602_12e06f1d.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_133427_2c58ddc2.png",
+              "time": "2027-01-03T00:00:00+07:00",
+              "time_label": "03/01 00:00",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "",
+              "title": "Monza vs AC Milan",
+              "home": "Monza",
+              "away": "AC Milan",
+              "home_logo": "https://media.chuoichientv.net/media/uploads/20250623_125607_c0e38448.png",
+              "away_logo": "https://media.chuoichientv.net/media/uploads/20250623_125600_dcceb506.png",
+              "time": "2027-01-03T02:45:00+07:00",
+              "time_label": "03/01 02:45",
+              "status": "ns",
+              "score": "",
+              "stream_count": 3
             }
           ]
         }
@@ -338,183 +326,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 71,
-      "stream_count": 148,
+      "match_count": 89,
+      "stream_count": 182,
       "leagues": [
-        {
-          "name": "Saudi Professional League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Al Nassr vs Al Hilal",
-              "home": "Al Nassr",
-              "away": "Al Hilal",
-              "home_logo": "https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png",
-              "away_logo": "https://img.cltvap.cc/football/team/07a555616afab7be32e00150eacf4197.png",
-              "time": "2027-01-01T23:30:00+07:00",
-              "time_label": "01/01 23:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 4
-            }
-          ]
-        },
-        {
-          "name": "English Football League Championship",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Burnley vs Sheffield United",
-              "home": "Burnley",
-              "away": "Sheffield United",
-              "home_logo": "https://img.cltvap.cc/football/team/1091af5aa9fc4a30411785954edb9159.png",
-              "away_logo": "https://img.cltvap.cc/football/team/008437c93501963e6ca1b2450994007a.png",
-              "time": "2027-01-02T00:30:00+07:00",
-              "time_label": "02/01 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            }
-          ]
-        },
-        {
-          "name": "English Premier League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "",
-              "title": "Leeds United vs Everton",
-              "home": "Leeds United",
-              "away": "Everton",
-              "home_logo": "https://img.cltvap.cc/football/team/4aa578d66de64e7cb0d61073529bcb07.png",
-              "away_logo": "https://img.cltvap.cc/football/team/fdcff36e72474aa59d3c9f20afce7649.png",
-              "time": "2027-01-02T03:00:00+07:00",
-              "time_label": "02/01 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Brighton Hove Albion vs Manchester United",
-              "home": "Brighton Hove Albion",
-              "away": "Manchester United",
-              "home_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
-              "away_logo": "https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
-              "time": "2027-01-02T19:30:00+07:00",
-              "time_label": "02/01 19:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 4
-            },
-            {
-              "id": "",
-              "title": "Arsenal vs Ipswich Town",
-              "home": "Arsenal",
-              "away": "Ipswich Town",
-              "home_logo": "https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
-              "away_logo": "https://img.cltvap.cc/football/team/08a5f0316b334cf59f2f76e2266e90c3.png",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Brentford vs Crystal Palace",
-              "home": "Brentford",
-              "away": "Crystal Palace",
-              "home_logo": "https://img.cltvap.cc/football/team/f8798c222324463e80a40f1179a0e2b0.png",
-              "away_logo": "https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Liverpool vs Coventry City",
-              "home": "Liverpool",
-              "away": "Coventry City",
-              "home_logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
-              "away_logo": "https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Nottingham Forest vs Fulham",
-              "home": "Nottingham Forest",
-              "away": "Fulham",
-              "home_logo": "https://img.cltvap.cc/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
-              "away_logo": "https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Sunderland vs Hull City",
-              "home": "Sunderland",
-              "away": "Hull City",
-              "home_logo": "https://img.cltvap.cc/football/team/9b111ad58ebc40b6bbcc47414b204d87.png",
-              "away_logo": "https://img.cltvap.cc/football/team/3ea224dc0d114b898a52b6bf2c525d29.png",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Bournemouth AFC vs Aston Villa",
-              "home": "Bournemouth AFC",
-              "away": "Aston Villa",
-              "home_logo": "https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png",
-              "away_logo": "https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png",
-              "time": "2027-01-03T00:30:00+07:00",
-              "time_label": "03/01 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Chelsea vs Newcastle United",
-              "home": "Chelsea",
-              "away": "Newcastle United",
-              "home_logo": "https://img.cltvap.cc/football/team/e498984443da45129524c96731153e82.png",
-              "away_logo": "https://img.cltvap.cc/football/team/7d4b8f9a64624fa5bc64080b6f137780.png",
-              "time": "2027-01-03T21:00:00+07:00",
-              "time_label": "03/01 21:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 2
-            },
-            {
-              "id": "",
-              "title": "Manchester City vs Tottenham Hotspur",
-              "home": "Manchester City",
-              "away": "Tottenham Hotspur",
-              "home_logo": "https://img.cltvap.cc/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png",
-              "away_logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
-              "time": "2027-01-03T23:30:00+07:00",
-              "time_label": "03/01 23:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 4
-            }
-          ]
-        },
         {
           "name": "Australia A-League",
           "logo": "",
@@ -689,6 +503,19 @@
               "away_logo": "https://img.cltvap.cc/football/team/620580ad384044d097de6cc7c3a3cc45.png",
               "time": "2027-01-03T16:30:00+07:00",
               "time_label": "03/01 16:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "ISPE FC vs Ayeyawady united",
+              "home": "ISPE FC",
+              "away": "Ayeyawady united",
+              "home_logo": "https://img.cltvap.cc/football/team/47751f681935a504ad45c35e813c6baf.png",
+              "away_logo": "https://img.cltvap.cc/football/team/0fa22db02182e418b4982b5be594bdf9.png",
+              "time": "2027-01-04T16:30:00+07:00",
+              "time_label": "04/01 16:30",
               "status": "scheduled",
               "score": "",
               "stream_count": 2
@@ -931,6 +758,32 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Parma vs Napoli",
+              "home": "Parma",
+              "away": "Napoli",
+              "home_logo": "https://img.cltvap.cc/football/team/4bcaf303d62c48df9e94380c0d8981a2.png",
+              "away_logo": "https://img.cltvap.cc/football/team/9c738b85e092484ea03b3aab3fd68450.png",
+              "time": "2027-01-04T00:00:00+07:00",
+              "time_label": "04/01 00:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Bologna vs Juventus",
+              "home": "Bologna",
+              "away": "Juventus",
+              "home_logo": "https://img.cltvap.cc/football/team/de1764657d2642e0893928e7ed86a19c.png",
+              "away_logo": "https://img.cltvap.cc/football/team/3b1eace38b5847ab87a09bbdd885f1c4.png",
+              "time": "2027-01-04T02:45:00+07:00",
+              "time_label": "04/01 02:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
             }
           ]
         },
@@ -1002,6 +855,129 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "English Premier League",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Brighton Hove Albion vs Manchester United",
+              "home": "Brighton Hove Albion",
+              "away": "Manchester United",
+              "home_logo": "https://img.cltvap.cc/football/team/29083e9b799845be80570fa263aa5be7.png",
+              "away_logo": "https://img.cltvap.cc/football/team/85f3bc66effc4225b0efb602bb5e85e3.png",
+              "time": "2027-01-02T19:30:00+07:00",
+              "time_label": "02/01 19:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 4
+            },
+            {
+              "id": "",
+              "title": "Arsenal vs Ipswich Town",
+              "home": "Arsenal",
+              "away": "Ipswich Town",
+              "home_logo": "https://img.cltvap.cc/football/team/10ea668ae8bd495eba6759f5cbf51898.png",
+              "away_logo": "https://img.cltvap.cc/football/team/08a5f0316b334cf59f2f76e2266e90c3.png",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Brentford vs Crystal Palace",
+              "home": "Brentford",
+              "away": "Crystal Palace",
+              "home_logo": "https://img.cltvap.cc/football/team/f8798c222324463e80a40f1179a0e2b0.png",
+              "away_logo": "https://img.cltvap.cc/football/team/6c4a14d88b0c4ffc950b06ac67257e97.png",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Liverpool vs Coventry City",
+              "home": "Liverpool",
+              "away": "Coventry City",
+              "home_logo": "https://img.cltvap.cc/football/team/b3df4496e857030cbd50532969bad9a6.png",
+              "away_logo": "https://img.cltvap.cc/football/team/53e7ec5b7e144f6b8c52a49599dc37ef.png",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Nottingham Forest vs Fulham",
+              "home": "Nottingham Forest",
+              "away": "Fulham",
+              "home_logo": "https://img.cltvap.cc/football/team/8f05da8e406345e0a12aa11ea8ce6506.png",
+              "away_logo": "https://img.cltvap.cc/football/team/01ac732387904b048bc6982a4f45670f.png",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Sunderland vs Hull City",
+              "home": "Sunderland",
+              "away": "Hull City",
+              "home_logo": "https://img.cltvap.cc/football/team/9b111ad58ebc40b6bbcc47414b204d87.png",
+              "away_logo": "https://img.cltvap.cc/football/team/3ea224dc0d114b898a52b6bf2c525d29.png",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Bournemouth AFC vs Aston Villa",
+              "home": "Bournemouth AFC",
+              "away": "Aston Villa",
+              "home_logo": "https://img.cltvap.cc/football/team/932f872b378d4c9280f2f898b8c42905.png",
+              "away_logo": "https://img.cltvap.cc/football/team/42703a6d65494454a252c12de6606767.png",
+              "time": "2027-01-03T00:30:00+07:00",
+              "time_label": "03/01 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Chelsea vs Newcastle United",
+              "home": "Chelsea",
+              "away": "Newcastle United",
+              "home_logo": "https://img.cltvap.cc/football/team/e498984443da45129524c96731153e82.png",
+              "away_logo": "https://img.cltvap.cc/football/team/7d4b8f9a64624fa5bc64080b6f137780.png",
+              "time": "2027-01-03T21:00:00+07:00",
+              "time_label": "03/01 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Manchester City vs Tottenham Hotspur",
+              "home": "Manchester City",
+              "away": "Tottenham Hotspur",
+              "home_logo": "https://img.cltvap.cc/football/team/ec2c30faf28746e7b60788b56ae1b6e3.png",
+              "away_logo": "https://img.cltvap.cc/football/team/25f7ecf7a7274adfad2f458d1cca63d2.png",
+              "time": "2027-01-03T23:30:00+07:00",
+              "time_label": "03/01 23:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 4
             }
           ]
         },
@@ -1086,6 +1062,45 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Malaga vs Elche CF",
+              "home": "Malaga",
+              "away": "Elche CF",
+              "home_logo": "https://img.cltvap.cc/football/team/57c2f658f8e348b985018c6d65c8caa0.png",
+              "away_logo": "https://img.cltvap.cc/football/team/8ac0fa63d0d04be984b6f7ca57d854e1.png",
+              "time": "2027-01-04T00:30:00+07:00",
+              "time_label": "04/01 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Racing Santander vs Athletic Club",
+              "home": "Racing Santander",
+              "away": "Athletic Club",
+              "home_logo": "https://img.cltvap.cc/football/team/0747bed6010b493bbb243d7aaeb7e4a0.png",
+              "away_logo": "https://img.cltvap.cc/football/team/42d190d177fc45e18272cffb515a86da.png",
+              "time": "2027-01-04T00:30:00+07:00",
+              "time_label": "04/01 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "RC Celta vs RC Deportivo",
+              "home": "RC Celta",
+              "away": "RC Deportivo",
+              "home_logo": "https://img.cltvap.cc/football/team/4cae02e963f046f381c25a5d16039d0b.png",
+              "away_logo": "https://img.cltvap.cc/football/team/90b7d421e20d46f5b1c9913504c67ed0.png",
+              "time": "2027-01-04T03:00:00+07:00",
+              "time_label": "04/01 03:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
             }
           ]
         },
@@ -1154,6 +1169,45 @@
               "away_logo": "https://img.cltvap.cc/football/team/a2f731e9147f64082f22b9a561425308.png",
               "time": "2027-01-03T22:15:00+07:00",
               "time_label": "03/01 22:15",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "UD Las Palmas vs Tenerife",
+              "home": "UD Las Palmas",
+              "away": "Tenerife",
+              "home_logo": "https://img.cltvap.cc/football/team/eff9bb17ae54a84068dfc3b9f1f628cb.png",
+              "away_logo": "https://img.cltvap.cc/football/team/c816a7cc7ab1eb6dcce3fb4408acd320.png",
+              "time": "2027-01-04T00:30:00+07:00",
+              "time_label": "04/01 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Real Oviedo vs Castellon",
+              "home": "Real Oviedo",
+              "away": "Castellon",
+              "home_logo": "https://img.cltvap.cc/football/team/21551996567bcd206ee574043d509a84.png",
+              "away_logo": "https://img.cltvap.cc/football/team/ff7fc9b2fbb5adb548b62c8a1d342d16.png",
+              "time": "2027-01-04T00:30:00+07:00",
+              "time_label": "04/01 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "RCD Mallorca vs Sporting Gijon",
+              "home": "RCD Mallorca",
+              "away": "Sporting Gijon",
+              "home_logo": "https://img.cltvap.cc/football/team/fdef90456d2a2eee09976c558457aec7.png",
+              "away_logo": "https://img.cltvap.cc/football/team/fc749b5065db363497b7d93c966b0a51.png",
+              "time": "2027-01-04T03:00:00+07:00",
+              "time_label": "04/01 03:00",
               "status": "scheduled",
               "score": "",
               "stream_count": 2
@@ -1286,6 +1340,19 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "RC Lens vs Paris Saint Germain",
+              "home": "RC Lens",
+              "away": "Paris Saint Germain",
+              "home_logo": "https://img.cltvap.cc/football/team/3a5b0e69dab94560a31b0d2ff025eab9.png",
+              "away_logo": "https://img.cltvap.cc/football/team/52b1faac01114db59798b5191df5c925.png",
+              "time": "2027-01-04T02:45:00+07:00",
+              "time_label": "04/01 02:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
             }
           ]
         },
@@ -1337,6 +1404,19 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Vitoria Guimaraes vs Rio Ave",
+              "home": "Vitoria Guimaraes",
+              "away": "Rio Ave",
+              "home_logo": "https://img.cltvap.cc/football/team/ad97b71fe0d8df0e60f7c534fee24132.png",
+              "away_logo": "https://img.cltvap.cc/football/team/e83b163c8501f897012bcc29adfae2b9.png",
+              "time": "2027-01-04T03:30:00+07:00",
+              "time_label": "04/01 03:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
             }
           ]
         },
@@ -1375,6 +1455,172 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Star City Football Club vs Sabah FC",
+              "home": "Star City Football Club",
+              "away": "Sabah FC",
+              "home_logo": "https://img.cltvap.cc/football/team/27d74dd45a5374da142edbe28bef2235.png",
+              "away_logo": "https://img.cltvap.cc/football/team/6793db4ef5830c24f59b143704abadb1.png",
+              "time": "2027-01-04T20:00:00+07:00",
+              "time_label": "04/01 20:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Portuguese Cup",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Gil Vicente vs Sporting Braga",
+              "home": "Gil Vicente",
+              "away": "Sporting Braga",
+              "home_logo": "https://img.cltvap.cc/football/team/6a2005d20c872db3173d2bf995768055.png",
+              "away_logo": "https://img.cltvap.cc/football/team/1fe75f826dab40e6e89cbe961c7e9116.png",
+              "time": "2027-01-04T01:00:00+07:00",
+              "time_label": "04/01 01:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Algerian Ligue Professionnelle 1",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "MC Alger vs CR Belouizdad",
+              "home": "MC Alger",
+              "away": "CR Belouizdad",
+              "home_logo": "https://img.cltvap.cc/football/team/eb20b43a3e12a15bb8e10d8deb15fd0d.png",
+              "away_logo": "https://img.cltvap.cc/football/team/005354bbbc335bf27e951685ad852b24.png",
+              "time": "2027-01-04T02:00:00+07:00",
+              "time_label": "04/01 02:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "ES Setif vs USM Alger",
+              "home": "ES Setif",
+              "away": "USM Alger",
+              "home_logo": "https://img.cltvap.cc/football/team/992f94f20f0b09f361394f3564698ce3.png",
+              "away_logo": "https://img.cltvap.cc/football/team/c268a705e5937fc3a874cbf5dca1b885.png",
+              "time": "2027-01-04T23:45:00+07:00",
+              "time_label": "04/01 23:45",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Costa Rica Primera Division",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Deportivo Saprissa vs CS Cartagines",
+              "home": "Deportivo Saprissa",
+              "away": "CS Cartagines",
+              "home_logo": "https://img.cltvap.cc/football/team/9d9f49c182f05d684f38fbb480eba34b.png",
+              "away_logo": "https://img.cltvap.cc/football/team/9699f5f6a3261c965e09361142dbbdc9.png",
+              "time": "2027-01-04T05:00:00+07:00",
+              "time_label": "04/01 05:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Saudi Arabia Division 1",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Al-Raed SFC vs Al-Orobah FC",
+              "home": "Al-Raed SFC",
+              "away": "Al-Orobah FC",
+              "home_logo": "https://img.cltvap.cc/football/team/93cb3602a997b8de2f0a671f32ff5c6f.png",
+              "away_logo": "https://img.cltvap.cc/football/team/6b326376b7791573f27a88fe9e9942a7.png",
+              "time": "2027-01-04T19:25:00+07:00",
+              "time_label": "04/01 19:25",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Al-Jandal vs Al Najma(KSA)",
+              "home": "Al-Jandal",
+              "away": "Al Najma(KSA)",
+              "home_logo": "https://img.cltvap.cc/football/team/fd5aee9ffe07250e37324ffc26a296a3.png",
+              "away_logo": "https://img.cltvap.cc/football/team/fde877e452f79f75955ad4e4f326c654.png",
+              "time": "2027-01-04T19:35:00+07:00",
+              "time_label": "04/01 19:35",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            },
+            {
+              "id": "",
+              "title": "Al Okhdood vs Al-Tai",
+              "home": "Al Okhdood",
+              "away": "Al-Tai",
+              "home_logo": "https://img.cltvap.cc/football/team/47edbc8776467d4a14314c82b25344ab.png",
+              "away_logo": "https://img.cltvap.cc/football/team/fdf42dd465f17ab274ec8a74cb4ef4e2.png",
+              "time": "2027-01-04T19:50:00+07:00",
+              "time_label": "04/01 19:50",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Indian League Division 1",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Nagaland vs Rajasthan United FC",
+              "home": "Nagaland",
+              "away": "Rajasthan United FC",
+              "home_logo": "https://img.cltvap.cc/football/team/0d3bb2d6888675737416820204aa951f.png",
+              "away_logo": "https://img.cltvap.cc/football/team/19ec1494454de9b2f61bdf76bdaf5838.png",
+              "time": "2027-01-04T20:00:00+07:00",
+              "time_label": "04/01 20:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
+            }
+          ]
+        },
+        {
+          "name": "Egyptian Premier League",
+          "logo": "",
+          "matches": [
+            {
+              "id": "",
+              "title": "Pyramids FC vs El Mokawloon El Arab",
+              "home": "Pyramids FC",
+              "away": "El Mokawloon El Arab",
+              "home_logo": "https://img.cltvap.cc/football/team/0c750c05518db78eeabc97fb11574fed.png",
+              "away_logo": "https://img.cltvap.cc/football/team/d2ba8945533ebbda0bcccf6cf21a4bd4.png",
+              "time": "2027-01-04T22:00:00+07:00",
+              "time_label": "04/01 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 2
             }
           ]
         }
@@ -1390,169 +1636,8 @@
       "stale": false,
       "error": "",
       "match_count": 100,
-      "stream_count": 332,
+      "stream_count": 325,
       "leagues": [
-        {
-          "name": "Giải Vô địch quốc gia Ả-rập Xê-út",
-          "logo": "https://img.cltvap.cc/football/competition/9115e93d22380b87e231573b0a796f27.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-9gklzi1xe1dfm7x",
-              "title": "Al-Nassr vs Al Hilal",
-              "home": "Al-Nassr",
-              "away": "Al Hilal",
-              "home_logo": "https://img.cltvap.cc/football/team/0d9975f7e846a1ecb099f4cd62d1b8f7.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/07a555616afab7be32e00150eacf4197.png!w80",
-              "time": "2027-01-01T23:30:00+07:00",
-              "time_label": "01/01 23:30",
-              "status": "live",
-              "score": "",
-              "stream_count": 7
-            }
-          ]
-        },
-        {
-          "name": "Championship",
-          "logo": "https://img.cltvap.cc/football/competition/349caefc8ea220e4e840776502a67d90.png!w80",
-          "matches": [
-            {
-              "id": "mhd-match-8lk2dirl59oiz73",
-              "title": "CLB Burnley vs CLB Sheffield United",
-              "home": "CLB Burnley",
-              "away": "CLB Sheffield United",
-              "home_logo": "https://img.cltvap.cc/football/team/1091af5aa9fc4a30411785954edb9159.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/008437c93501963e6ca1b2450994007a.png!w80",
-              "time": "2027-01-02T00:30:00+07:00",
-              "time_label": "02/01 00:30",
-              "status": "live",
-              "score": "",
-              "stream_count": 4
-            }
-          ]
-        },
-        {
-          "name": "Giải bóng đá Ngoại hạng Anh",
-          "logo": "https://img.cltvap.cc/football/competition/https://oss-logo-hk.oss-accelerate.aliyuncs.com/admin/image/admin/5MlF58WMTJOmYkjkSjhtKQ.png",
-          "matches": [
-            {
-              "id": "mhd-match-527r3i4xznwu47e",
-              "title": "CLB Leeds United vs Everton",
-              "home": "CLB Leeds United",
-              "away": "Everton",
-              "home_logo": "https://img.cltvap.cc/football/team/1d7680c902207ad6cc3a40bc5125bdf5.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/9592d1e0be6375b9e6c5ef169b7aa864.png!w80",
-              "time": "2027-01-02T03:00:00+07:00",
-              "time_label": "02/01 03:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 6
-            },
-            {
-              "id": "mhd-match-o17pjiomdj3hy7j",
-              "title": "Brighton & Hove Albion FC vs Manchester United",
-              "home": "Brighton & Hove Albion FC",
-              "away": "Manchester United",
-              "home_logo": "https://img.cltvap.cc/football/team/9b43a690d5a09f1e319f036821e8e1d3.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/d39ce586fd7278342dde33b3090b3f75.png!w80",
-              "time": "2027-01-02T19:30:00+07:00",
-              "time_label": "02/01 19:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 6
-            },
-            {
-              "id": "mhd-match-vrqwni45jgdu4qn",
-              "title": "Sunderland vs CLB Hull City",
-              "home": "Sunderland",
-              "away": "CLB Hull City",
-              "home_logo": "https://img.cltvap.cc/football/team/957bdc50c307e2a9b526b34b3792da1a.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/262691204102d2200797f0ac34efb316.png!w80",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-m2q15izx3pgce76",
-              "title": "Arsenal vs CLB Ipswich Town",
-              "home": "Arsenal",
-              "away": "CLB Ipswich Town",
-              "home_logo": "https://img.cltvap.cc/football/team/d6f5debc456da1119256ab66462ab510.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/cec3eaaa5271c1f2f036469593ecbcd8.png!w80",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-edq09il1z4lfeqx",
-              "title": "Liverpool vs CLB Coventry City",
-              "home": "Liverpool",
-              "away": "CLB Coventry City",
-              "home_logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/759f19ccaecadd33a5c09b535e543410.png!w80",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-oj7x9ixjln9i47g",
-              "title": "Câu lạc bộ bóng đá Brentford vs Crystal Palace",
-              "home": "Câu lạc bộ bóng đá Brentford",
-              "away": "Crystal Palace",
-              "home_logo": "https://img.cltvap.cc/football/team/60f1c7788be3148a370dbf59f914abfe.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/42396d18444156e640c37476c2b41b93.png!w80",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-jek33i8rwvwc9ko",
-              "title": "Câu lạc bộ Bóng đá Nottingham Forest vs Câu lạc bộ bóng đá Fulham",
-              "home": "Câu lạc bộ Bóng đá Nottingham Forest",
-              "away": "Câu lạc bộ bóng đá Fulham",
-              "home_logo": "https://img.cltvap.cc/football/team/62572999d107f777efa4aeb907443527.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/29982511f1ea861967c3e6478d6a8a68.png!w80",
-              "time": "2027-01-02T22:00:00+07:00",
-              "time_label": "02/01 22:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 3
-            },
-            {
-              "id": "mhd-match-zrkn6i4gwvnhwql",
-              "title": "Câu lạc bộ bóng đá Bournemouth vs Aston Villa",
-              "home": "Câu lạc bộ bóng đá Bournemouth",
-              "away": "Aston Villa",
-              "home_logo": "https://img.cltvap.cc/football/team/240b30d333c97d293752ab7afd77ccd6.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/a3c32d6a906083118cac2cb796edaab3.png!w80",
-              "time": "2027-01-03T00:30:00+07:00",
-              "time_label": "03/01 00:30",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 6
-            },
-            {
-              "id": "mhd-match-9gklzi1ed4psm7x",
-              "title": "Chelsea vs Câu lạc bộ bóng đá Newcastle United",
-              "home": "Chelsea",
-              "away": "Câu lạc bộ bóng đá Newcastle United",
-              "home_logo": "https://img.cltvap.cc/football/team/b365ad0e85e2b1bcbf63f7a0f2f70a79.png!w80",
-              "away_logo": "https://img.cltvap.cc/football/team/5dbe320855e3ba772dbce54f940c6fa5.png!w80",
-              "time": "2027-01-03T21:00:00+07:00",
-              "time_label": "03/01 21:00",
-              "status": "scheduled",
-              "score": "",
-              "stream_count": 9
-            }
-          ]
-        },
         {
           "name": "Hiệp hội Bóng rổ Quốc gia",
           "logo": "https://img.cltvap.cc/basketball/competition/061f5ab5b1a975fc1004529ec3f11fca.png!w80",
@@ -1566,9 +1651,9 @@
               "away_logo": "https://img.cltvap.cc/basketball/team/5305d1a7b721b5bef418041eff53ba82.png!w80",
               "time": "2027-01-02T05:00:00+07:00",
               "time_label": "02/01 05:00",
-              "status": "scheduled",
+              "status": "live",
               "score": "",
-              "stream_count": 3
+              "stream_count": 4
             },
             {
               "id": "mhd-match-edq0esdro9niekx",
@@ -1756,7 +1841,7 @@
               "time_label": "02/01 11:00",
               "status": "scheduled",
               "score": "",
-              "stream_count": 6
+              "stream_count": 3
             },
             {
               "id": "mhd-match-jek33i8468of9ko",
@@ -1872,7 +1957,7 @@
               "time_label": "02/01 12:50",
               "status": "scheduled",
               "score": "",
-              "stream_count": 6
+              "stream_count": 3
             },
             {
               "id": "mhd-match-xvkjoi8e2plb879",
@@ -2202,6 +2287,19 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "mhd-match-vmqy9iye5zxsgk9",
+              "title": "Thể Công - Viettel vs Bà Rịa Vũng Tàu",
+              "home": "Thể Công - Viettel",
+              "away": "Bà Rịa Vũng Tàu",
+              "home_logo": "https://img.cltvap.cc/football/team/840e2d7165cf2a34ec6c65a1fd9b58a9.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/5e40ed1f6779e1fcfb55c259e36746da.png!w80",
+              "time": "2027-01-03T19:15:00+07:00",
+              "time_label": "03/01 19:15",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
             }
           ]
         },
@@ -2344,6 +2442,129 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            }
+          ]
+        },
+        {
+          "name": "Giải bóng đá Ngoại hạng Anh",
+          "logo": "https://img.cltvap.cc/football/competition/https://oss-logo-hk.oss-accelerate.aliyuncs.com/admin/image/admin/5MlF58WMTJOmYkjkSjhtKQ.png",
+          "matches": [
+            {
+              "id": "mhd-match-o17pjiomdj3hy7j",
+              "title": "Brighton & Hove Albion FC vs Manchester United",
+              "home": "Brighton & Hove Albion FC",
+              "away": "Manchester United",
+              "home_logo": "https://img.cltvap.cc/football/team/9b43a690d5a09f1e319f036821e8e1d3.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/d39ce586fd7278342dde33b3090b3f75.png!w80",
+              "time": "2027-01-02T19:30:00+07:00",
+              "time_label": "02/01 19:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 6
+            },
+            {
+              "id": "mhd-match-vrqwni45jgdu4qn",
+              "title": "Sunderland vs CLB Hull City",
+              "home": "Sunderland",
+              "away": "CLB Hull City",
+              "home_logo": "https://img.cltvap.cc/football/team/957bdc50c307e2a9b526b34b3792da1a.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/262691204102d2200797f0ac34efb316.png!w80",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-m2q15izx3pgce76",
+              "title": "Arsenal vs CLB Ipswich Town",
+              "home": "Arsenal",
+              "away": "CLB Ipswich Town",
+              "home_logo": "https://img.cltvap.cc/football/team/d6f5debc456da1119256ab66462ab510.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/cec3eaaa5271c1f2f036469593ecbcd8.png!w80",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-edq09il1z4lfeqx",
+              "title": "Liverpool vs CLB Coventry City",
+              "home": "Liverpool",
+              "away": "CLB Coventry City",
+              "home_logo": "https://img.cltvap.cc/football/team/1cb3d08adac0e2dc1c4f10429d055bfe.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/759f19ccaecadd33a5c09b535e543410.png!w80",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-oj7x9ixjln9i47g",
+              "title": "Câu lạc bộ bóng đá Brentford vs Crystal Palace",
+              "home": "Câu lạc bộ bóng đá Brentford",
+              "away": "Crystal Palace",
+              "home_logo": "https://img.cltvap.cc/football/team/60f1c7788be3148a370dbf59f914abfe.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/42396d18444156e640c37476c2b41b93.png!w80",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-jek33i8rwvwc9ko",
+              "title": "Câu lạc bộ Bóng đá Nottingham Forest vs Câu lạc bộ bóng đá Fulham",
+              "home": "Câu lạc bộ Bóng đá Nottingham Forest",
+              "away": "Câu lạc bộ bóng đá Fulham",
+              "home_logo": "https://img.cltvap.cc/football/team/62572999d107f777efa4aeb907443527.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/29982511f1ea861967c3e6478d6a8a68.png!w80",
+              "time": "2027-01-02T22:00:00+07:00",
+              "time_label": "02/01 22:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
+            },
+            {
+              "id": "mhd-match-zrkn6i4gwvnhwql",
+              "title": "Câu lạc bộ bóng đá Bournemouth vs Aston Villa",
+              "home": "Câu lạc bộ bóng đá Bournemouth",
+              "away": "Aston Villa",
+              "home_logo": "https://img.cltvap.cc/football/team/240b30d333c97d293752ab7afd77ccd6.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/a3c32d6a906083118cac2cb796edaab3.png!w80",
+              "time": "2027-01-03T00:30:00+07:00",
+              "time_label": "03/01 00:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 6
+            },
+            {
+              "id": "mhd-match-9gklzi1ed4psm7x",
+              "title": "Chelsea vs Câu lạc bộ bóng đá Newcastle United",
+              "home": "Chelsea",
+              "away": "Câu lạc bộ bóng đá Newcastle United",
+              "home_logo": "https://img.cltvap.cc/football/team/b365ad0e85e2b1bcbf63f7a0f2f70a79.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/5dbe320855e3ba772dbce54f940c6fa5.png!w80",
+              "time": "2027-01-03T21:00:00+07:00",
+              "time_label": "03/01 21:00",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 9
+            },
+            {
+              "id": "mhd-match-69759ige4lxfgk2",
+              "title": "Câu lạc bộ bóng đá thành phố Manchester vs Câu lạc bộ Tottenham Hotspur",
+              "home": "Câu lạc bộ bóng đá thành phố Manchester",
+              "away": "Câu lạc bộ Tottenham Hotspur",
+              "home_logo": "https://img.cltvap.cc/football/team/c4a6528a2ee147b99c9885ef24385a4e.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/8b22ab4041e666b996a2d96f20dea707.png!w80",
+              "time": "2027-01-03T23:30:00+07:00",
+              "time_label": "03/01 23:30",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 9
             }
           ]
         },
@@ -2751,6 +2972,19 @@
               "status": "scheduled",
               "score": "",
               "stream_count": 3
+            },
+            {
+              "id": "mhd-match-j374oi0ylpjtgqo",
+              "title": "Paris FC vs Le Havre",
+              "home": "Paris FC",
+              "away": "Le Havre",
+              "home_logo": "https://img.cltvap.cc/football/team/83a982f8219a768e7cd29d1ac765b199.png!w80",
+              "away_logo": "https://img.cltvap.cc/football/team/8fd50a53dad5ea4fd2d32bd3ce727f58.png!w80",
+              "time": "2027-01-03T23:15:00+07:00",
+              "time_label": "03/01 23:15",
+              "status": "scheduled",
+              "score": "",
+              "stream_count": 3
             }
           ]
         },
@@ -2835,48 +3069,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 2,
-      "stream_count": 2,
-      "leagues": [
-        {
-          "name": "Saudi Professional League",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-3glrw7hn8en5qdy",
-              "title": "Al Nassr vs Al Hilal",
-              "home": "Al Nassr",
-              "away": "Al Hilal",
-              "home_logo": "https://imgts.sportpulseapiz.com/football/team/318q66hoklkqo9j/image/small",
-              "away_logo": "https://imgts.sportpulseapiz.com/football/team/kdj2ryohw6wq1zp/image/small",
-              "time": "2027-01-01T23:30:00+07:00",
-              "time_label": "01/01 23:30",
-              "status": "live",
-              "score": "",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "English Football League Championship",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-1l4rjnh90ze1m7v",
-              "title": "Burnley vs Sheffield United",
-              "home": "Burnley",
-              "away": "Sheffield United",
-              "home_logo": "https://imgts.sportpulseapiz.com/football/team/l965mkyh954r1ge/image/small",
-              "away_logo": "https://imgts.sportpulseapiz.com/football/team/z8yomo4hjx1q0j6/image/small",
-              "time": "2027-01-02T00:30:00+07:00",
-              "time_label": "02/01 00:30",
-              "status": "live",
-              "score": "",
-              "stream_count": 1
-            }
-          ]
-        }
-      ]
+      "match_count": 0,
+      "stream_count": 0,
+      "leagues": []
     },
     {
       "id": "luongson",
@@ -3531,48 +3726,9 @@
       "ok": true,
       "stale": false,
       "error": "",
-      "match_count": 2,
-      "stream_count": 2,
-      "leagues": [
-        {
-          "name": "phi bip",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-choangtv-12132",
-              "title": "JAMES ARANAS vs ALEX (7,9,10)",
-              "home": "JAMES ARANAS",
-              "away": "ALEX (7,9,10)",
-              "home_logo": "https://cdn-choangtv.com/img/logo/1798819141401_Screenshot 2026-11-24 165734.png",
-              "away_logo": "https://cdn-choangtv.com/img/logo/1798819143071_Screenshot 2026-11-24 165734.png",
-              "time": "2027-01-01T22:58:00+07:00",
-              "time_label": "01/01 22:58",
-              "status": "live",
-              "score": "12-11",
-              "stream_count": 1
-            }
-          ]
-        },
-        {
-          "name": "phi bịp",
-          "logo": "",
-          "matches": [
-            {
-              "id": "mhd-match-choangtv-12133",
-              "title": "Ado vs Raymond",
-              "home": "Ado",
-              "away": "Raymond",
-              "home_logo": "https://cdn-choangtv.com/img/logo/1798820311287_Screenshot 2026-11-24 165734.png",
-              "away_logo": "https://cdn-choangtv.com/img/logo/1798820313662_Screenshot 2026-11-24 165734.png",
-              "time": "2027-01-02T00:25:00+07:00",
-              "time_label": "02/01 00:25",
-              "status": "live",
-              "score": "7-5",
-              "stream_count": 1
-            }
-          ]
-        }
-      ]
+      "match_count": 0,
+      "stream_count": 0,
+      "leagues": []
     }
   ]
 }
